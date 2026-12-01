@@ -12,6 +12,7 @@ const safelist = [
   'i-ri-archive-line',
   'i-ri-price-tag-3-line',
   'i-ri-folder-line',
+  'i-ri-book-open-line',
   'i-ri-search-line',
   'i-ri-heart-line',
   'i-ri-cloud-line',
@@ -49,6 +50,11 @@ export default defineValaxyConfig<UserThemeConfig>({
         text: '分类',
         link: '/categories',
         icon: 'i-ri-folder-line',
+      },
+      {
+        text: '系列',
+        link: '/collections/',
+        icon: 'i-ri-book-open-line',
       },
       {
         text: '标签',
