@@ -1,6 +1,7 @@
 ---
 title: 论文CLERC实验部分
 layout: post-ai
+draft: true
 katex: true
 tags:
   - essay

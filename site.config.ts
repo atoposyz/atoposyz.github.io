@@ -56,5 +56,6 @@ export default defineSiteConfig({
     time_warning: false,
   },
 
+  codeHeightLimit: 360,
   lastUpdated: true,
 })

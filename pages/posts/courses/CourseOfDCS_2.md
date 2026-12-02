@@ -2,6 +2,10 @@
 from: ["/posts/CourseOfDCS_2","/posts/CourseOfDCS_2/index"]
 id: "https://atoposyz.github.io/posts/CourseOfDCS_2"
 title: 分布计算系统笔记——第二章 进程通信
+layout: post-ai
+aiDisclosure:
+  enabled: true
+  details: RPC 时序图由 AI 根据本节内容整理。
 date: 2024-11-25 20:25:11
 updated: 2024-11-25 20:25:11
 katex: true
@@ -143,6 +147,19 @@ int shmdt(const void *shmaddr);
 #### 远程过程调用（RPC）
 
 远程过程的调用者发出远程过程调用后被阻塞等待返回值,而不象阻塞的报文传递那样等待的仅仅是一个应答。
+
+```mermaid
+sequenceDiagram
+    participant Client as 调用进程
+    participant Server as 远程服务进程
+    Client->>Server: 发送调用请求和参数
+    activate Server
+    Note over Client: 等待执行结果
+    Server->>Server: 执行远程过程
+    Server-->>Client: 返回执行结果
+    deactivate Server
+    Note over Client: 继续执行
+```
 
 ![](https://github.com/atoposyz/picx-images-hosting/raw/master/image.64dvzfgr5e.webp)
 

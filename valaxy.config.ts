@@ -1,6 +1,7 @@
 import { defineValaxyConfig } from 'valaxy'
 import type { UserThemeConfig } from 'valaxy-theme-yun'
 import { addonComponents } from 'valaxy-addon-components'
+import { addonMermaid } from 'valaxy-addon-mermaid'
 // import { addonMeting } from 'valaxy-addon-meting'
 
 // add icons what you will need
@@ -136,6 +137,7 @@ export default defineValaxyConfig<UserThemeConfig>({
   },
   addons: [
     addonComponents(),
+    addonMermaid(),
     // addonMeting({
     //   global: true,
     //   /** @see https://github.com/metowolf/MetingJS */

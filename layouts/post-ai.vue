@@ -46,15 +46,14 @@ const disclosureText = computed(() => {
           <YunMainHeaderAfter />
         </template>
 
-        <template v-if="disclosureText" #main-content-before>
-          <aside class="ai-disclosure" aria-label="AI 生成披露">
-            <p class="ai-disclosure-title">AI 生成披露</p>
-            <p class="ai-disclosure-details">{{ disclosureText }}</p>
-          </aside>
-        </template>
-
         <template #main-content-after>
-          <YunMainContentAfter />
+          <div class="post-disclosures">
+            <YunMainContentAfter />
+            <aside v-if="disclosureText" class="ai-disclosure" aria-label="AI 生成披露">
+              <p class="ai-disclosure-title">AI 生成披露</p>
+              <p class="ai-disclosure-details">{{ disclosureText }}</p>
+            </aside>
+          </div>
         </template>
 
         <template v-if="collection" #main-nav>
@@ -73,23 +72,37 @@ const disclosureText = computed(() => {
 
 <style scoped>
 .ai-disclosure {
-  margin-block-end: 1.25rem;
-  padding: 0.875rem 1rem;
-  border: 1px solid var(--yun-surface-line);
-  border-inline-start: 0.2rem solid var(--va-c-primary);
+  margin-block: 1rem;
+  padding: 0.875rem 1.125rem;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   border-radius: var(--va-card-border-radius, 0.5rem);
-  background-color: var(--va-c-bg-alt);
-  color: var(--va-c-text);
+  background-color: var(--va-c-bg-dark);
+  color: var(--va-c-text-2);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.post-disclosures > :deep(.post-copyright:has(+ .ai-disclosure)) {
+  margin-block-end: 0;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.post-disclosures > :deep(.post-copyright + .ai-disclosure) {
+  margin-block-start: 0;
+  border-block-start: 0;
+  border-start-start-radius: 0;
+  border-start-end-radius: 0;
 }
 
 .ai-disclosure-title {
   margin: 0;
-  font-weight: 700;
+  color: var(--va-c-text);
+  font-weight: 600;
 }
 
 .ai-disclosure-details {
   margin: 0.375rem 0 0;
-  line-height: 1.65;
   overflow-wrap: anywhere;
   white-space: pre-line;
 }

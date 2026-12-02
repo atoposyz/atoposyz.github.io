@@ -4,7 +4,7 @@ You can override valaxy/theme layouts here.
 
 ## 文章 AI 生成披露
 
-在文章的 frontmatter 中选择 `post-ai` 版式，再开启 `aiDisclosure.enabled`。披露会显示在文章标题信息与正文之间。
+在文章的 frontmatter 中选择 `post-ai` 版式，再开启 `aiDisclosure.enabled`。披露会显示在正文末尾，与 CC 声明共用一个区域。关闭版权声明时，AI 披露会单独显示。
 
 ```yaml
 ---
