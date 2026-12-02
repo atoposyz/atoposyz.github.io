@@ -31,6 +31,11 @@ meta:
         <span class="link-title">动画格子</span>
         <span class="link-desc">动画生涯个人喜好表</span>
       </a>
+      <RouterLink to="/moments/" class="quick-link-card moments-link">
+        <span class="link-icon i-ri-chat-3-line" aria-hidden="true" />
+        <span class="link-title">说说</span>
+        <span class="link-desc">日常感想与随手拍</span>
+      </RouterLink>
     </div>
   </div>
 </template>
@@ -87,6 +92,10 @@ meta:
   box-shadow: 0 8px 25px rgba(255, 107, 157, 0.2);
   border-color: rgba(255, 107, 157, 0.5);
   background: rgba(255, 255, 255, 0.95);
+}
+
+.moments-link {
+  grid-column: 1 / -1;
 }
 
 .link-icon {

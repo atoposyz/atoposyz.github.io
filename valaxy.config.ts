@@ -14,6 +14,7 @@ const safelist = [
   'i-ri-price-tag-3-line',
   'i-ri-folder-line',
   'i-ri-book-open-line',
+  'i-ri-chat-3-line',
   'i-ri-search-line',
   'i-ri-heart-line',
   'i-ri-cloud-line',
@@ -56,6 +57,11 @@ export default defineValaxyConfig<UserThemeConfig>({
         text: '系列',
         link: '/collections/',
         icon: 'i-ri-book-open-line',
+      },
+      {
+        text: '说说',
+        link: '/moments/',
+        icon: 'i-ri-chat-3-line',
       },
       {
         text: '标签',
