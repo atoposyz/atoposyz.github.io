@@ -6,8 +6,8 @@ export default defineCollection({
   description: '代管组内服务器集群的相关笔记',
   collapse: false,
   items: [
-    { title: '目录与概述', link: '/posts/gpu-cluster/server-ops-00-index.md' },
-    { title: '第一章 单机管理', link: '/posts/gpu-cluster/server-ops-01-single.md' },
-    { title: '第二章 NIS 和 NFS', link: '/posts/gpu-cluster/server-ops-02-nisnfs.md' },
+    { title: '目录与概述', link: '/posts/gpu-cluster/server-ops-00-index' },
+    { title: '第一章 单机管理', link: '/posts/gpu-cluster/server-ops-01-single' },
+    { title: '第二章 NIS 和 NFS', link: '/posts/gpu-cluster/server-ops-02-nisnfs' },
   ],
 })
