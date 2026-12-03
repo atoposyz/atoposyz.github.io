@@ -1,9 +1,9 @@
 import { defineCollection } from 'valaxy'
 
 export default defineCollection({
-  key: 'distributed-computing',
-  title: '分布计算系统笔记',
-  description: '按章节整理的分布计算系统课程笔记，附备考重点。',
+  key: 'gpu-cluster',
+  title: '服务器运维笔记',
+  description: '代管组内服务器集群的相关笔记',
   collapse: false,
   items: [
     { title: '目录与概述', link: '/posts/gpu-cluster/server-ops-00-index.md' },
