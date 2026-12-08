@@ -1,5 +1,6 @@
 ---
 title: 服务器运维笔记01 单机管理
+date: '2026-12-02T17:39:04+08:00'
 katex: true
 tags:
   - Linux

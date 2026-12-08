@@ -57,5 +57,6 @@ export default defineSiteConfig({
   },
 
   codeHeightLimit: 360,
-  lastUpdated: true,
+  orderBy: 'date',
+  lastUpdated: false,
 })

@@ -1,5 +1,6 @@
 ---
 title: 服务器运维笔记00 目录与概述
+date: '2026-11-26T17:03:14+08:00'
 katex: true
 tags:
   - Linux

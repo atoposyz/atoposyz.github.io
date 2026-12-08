@@ -1,5 +1,6 @@
 ---
 title: 服务器运维笔记02 NIS 和 NFS
+date: '2026-12-03T16:46:00+08:00'
 katex: true
 tags:
   - Linux
