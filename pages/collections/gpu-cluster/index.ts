@@ -8,6 +8,7 @@ export default defineCollection({
   items: [
     { title: '目录与概述', link: '/posts/gpu-cluster/server-ops-00-index' },
     { title: '第一章 单机管理', link: '/posts/gpu-cluster/server-ops-01-single' },
-    { title: '第二章 NIS 和 NFS', link: '/posts/gpu-cluster/server-ops-02-nisnfs' },
+    { title: '第二章 集群用户管理和共享存储', link: '/posts/gpu-cluster/server-ops-02-nisnfs' },
+    { title: '第三章 作业调度与资源管理系统', link: '/posts/gpu-cluster/server-ops-03-slurm' },
   ],
 })
