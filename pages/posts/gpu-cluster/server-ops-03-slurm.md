@@ -442,26 +442,28 @@ ProctrackType=proctrack/cgroup
 TaskPlugin=task/cgroup,task/affinity
 ```
 
-然后在计算节点的 /etc/pam.d/sshd 的适当位置加入：
+然后在计算节点的 `/etc/pam.d/sshd` 的适当位置加入：
 ```ini
 account required pam_slurm_adopt.so action_no_jobs=deny action_adopt_failure=deny action_generic_failure=deny
 ```
 
-此外还需要确保 SSH 启用了 UsePAM，检查其他 PAM 模块是否提前结束账户检查，并处理 pam_systemd 与 pam_slurm_adopt 的冲突。
+此外还需要确保 SSH 启用了 UsePAM，检查其他 PAM 模块是否提前结束账户检查，并处理 `pam_systemd` 与 `pam_slurm_adopt` 的冲突。
 
 ### 管理员与特殊项目白名单
 
-However，管理员需要在任何时候都能进入节点，不然就不是管理员了。另外，在超高优先级的实验室项目中，不得不放行项目人员进入节点施工。这类项目需要在多个计算节点之间进行 SSH 通信，因此不能完全遵循普通用户的访问限制。因此需要一个白名单文件 `/etc/security/slurm-adopt-admins`：
+However，管理员需要在任何时候都能进入节点，不然就不是管理员了。另外，在超高优先级的实验室项目中，不得不放行项目人员进入节点施工。这类项目需要在多个计算节点之间进行 SSH 通信，因此不能完全遵循普通用户的访问限制。因此需要一个白名单文件。在 `/etc/pam.d/sshd` 中，将白名单检查置于 `pam_slurm_adopt` 之前：
 ```ini
 account sufficient pam_listfile.so item=user sense=allow onerr=fail file=/etc/security/slurm-adopt-admins
 account required pam_slurm_adopt.so action_no_jobs=deny action_adopt_failure=deny action_generic_failure=deny
 ```
-示例内容：
+其中，sufficient 表示在此前没有必要检查失败的情况下，若用户匹配白名单，则直接通过 PAM 账户检查，不再执行后续的 pam_slurm_adopt；否则继续执行 Slurm 作业检查。
+
+创建白名单文件 `/etc/security/slurm-adopt-admins`，每行填写一个允许豁免的用户名，例如：
 ```ini
 admin
 project_user
 ```
-然后修改权限为 `root`、`600`。
+然后修改权限为 `root`、`600`。此后，只需修改白名单文件即可动态调整特殊用户的节点访问权限，无须重新修改 PAM 配置或重启 SSH 服务。
 
 ## 登录节点资源保护
 
