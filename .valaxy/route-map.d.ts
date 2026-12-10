@@ -66,13 +66,6 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/anime-grid/': RouteRecordInfo<
-      '/anime-grid/',
-      '/anime-grid',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
     '/anxiary/': RouteRecordInfo<
       '/anxiary/',
       '/anxiary',
@@ -604,14 +597,6 @@ declare module 'vue-router/auto-routes' {
     'pages/about/site.md': {
       routes:
         | '/about/site'
-      views:
-        | never
-      pathParamNames:
-        | never
-    }
-    'pages/anime-grid/index.md': {
-      routes:
-        | '/anime-grid/'
       views:
         | never
       pathParamNames:

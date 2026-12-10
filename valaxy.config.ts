@@ -113,7 +113,7 @@ export default defineValaxyConfig<UserThemeConfig>({
       },
       {
         name: '动画格子',
-        url: '/anime-grid/',
+        url: 'https://atoposyz.github.io/AnimeTierList/grid/',
         icon: 'i-ri-layout-grid-line',
         color: '#ffc468',
       },

@@ -26,7 +26,7 @@ meta:
         <span class="link-title">友链</span>
         <span class="link-desc">我的小伙伴们</span>
       </a>
-      <a href="/anime-grid/" class="quick-link-card">
+      <a href="https://atoposyz.github.io/AnimeTierList/grid/" class="quick-link-card">
         <span class="link-icon">🎬</span>
         <span class="link-title">动画格子</span>
         <span class="link-desc">动画生涯个人喜好表</span>
