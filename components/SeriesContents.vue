@@ -39,12 +39,18 @@ const firstItem = computed(() => items.value[0])
     </div>
 
     <div v-if="items.length" class="series-reading-list">
-      <h2>阅读目录 <span>{{ items.length }} 篇</span></h2>
+      <h2>
+        阅读目录
+        <span>共 {{ items.length }} 篇</span>
+      </h2>
       <ol class="chapter-list" role="list">
-        <li v-for="item in items" :key="item.href">
+        <li v-for="(item, index) in items" :key="item.href">
           <component :is="item.component" v-bind="item.linkProps" class="chapter-link">
-            <span>{{ item.title }}</span>
-            <span aria-hidden="true">→</span>
+            <span class="chapter-main">
+              <span class="chapter-index">{{ String(index + 1).padStart(2, '0') }}</span>
+              <span class="chapter-title">{{ item.title }}</span>
+            </span>
+            <span class="chapter-arrow" aria-hidden="true">→</span>
           </component>
         </li>
       </ol>
@@ -59,42 +65,64 @@ const firstItem = computed(() => items.value[0])
 }
 
 .series-intro {
-  padding: clamp(1rem, 3vw, 1.5rem);
-  border: 1px solid var(--va-c-divider);
-  border-radius: 1rem;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--va-c-primary) 11%, var(--va-c-bg-alt)), var(--va-c-bg-alt) 78%);
+  padding: clamp(1.1rem, 3vw, 1.55rem);
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  border-radius: 1.1rem;
+  background:
+    radial-gradient(320px circle at 0% 0%, rgba(var(--va-c-primary-rgb), 0.13), transparent 72%),
+    var(--deco-surface-glass);
+  box-shadow: var(--yun-card-shadow);
 }
 
 .series-intro p {
-  margin: 0 0 0.875rem;
+  margin: 0 0 1rem;
   color: var(--va-c-text-2);
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 .series-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem 0.75rem;
+  gap: 0.6rem 0.75rem;
 }
 
 .series-start,
 .series-all {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  min-block-size: 2.75rem;
-  padding: 0.5rem 0.85rem;
-  border: 1px solid transparent;
-  border-radius: 0.65rem;
-  color: var(--va-c-text);
+  gap: 0.45rem;
+  min-block-size: 2.55rem;
+  padding: 0.48rem 1rem;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  border-radius: 999px;
+  font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
 }
 
 .series-start {
-  border-color: color-mix(in srgb, var(--va-c-primary) 38%, var(--va-c-divider));
-  background: color-mix(in srgb, var(--va-c-primary) 20%, var(--va-c-bg-alt));
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--va-c-primary), #C084FC);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.25);
+}
+
+.series-start:hover {
+  transform: translateY(-1px);
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(var(--va-c-primary-rgb), 0.35);
+}
+
+.series-all {
+  background: var(--va-c-bg);
+  color: var(--va-c-text);
+}
+
+.series-all:hover {
+  border-color: var(--va-c-primary);
+  color: var(--va-c-primary);
 }
 
 .series-reading-list h2 {
@@ -103,7 +131,7 @@ const firstItem = computed(() => items.value[0])
   align-items: baseline;
   justify-content: space-between;
   gap: 0.4rem;
-  margin: 0 0 0.8rem;
+  margin: 0 0 0.9rem;
   font-family: var(--va-font-serif);
   font-size: 1.25rem;
   font-weight: 700;
@@ -111,16 +139,19 @@ const firstItem = computed(() => items.value[0])
 }
 
 .series-reading-list h2 span {
-  color: var(--va-c-text-2);
+  padding: 0.14rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(var(--va-c-primary-rgb), 0.1);
+  color: var(--va-c-primary);
   font-family: var(--va-font-sans);
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-size: 0.8rem;
+  font-weight: 600;
 }
 
 .chapter-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.65rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -135,26 +166,75 @@ const firstItem = computed(() => items.value[0])
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.625rem;
-  min-block-size: 2.85rem;
-  padding: 0.55rem 0.75rem;
-  border: 1px solid var(--va-c-divider);
-  border-radius: 0.65rem;
-  background: var(--va-c-bg-alt);
+  gap: 0.65rem;
+  min-block-size: 3rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  border-radius: 0.85rem;
+  background: var(--deco-surface-glass);
   color: var(--va-c-text);
   text-decoration: none;
   overflow-wrap: anywhere;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
 }
 
-.series-start:hover,
-.series-all:hover,
+.chapter-main {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.chapter-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 8px;
+  background: rgba(var(--va-c-primary-rgb), 0.11);
+  color: var(--va-c-primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.chapter-title {
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.chapter-arrow {
+  color: var(--va-c-text-3);
+  flex-shrink: 0;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
 .chapter-link:hover {
-  border-color: var(--va-c-primary);
-  background: color-mix(in srgb, var(--va-c-primary) 12%, var(--va-c-bg-alt));
+  transform: translateY(-2px);
+  border-color: rgba(var(--va-c-primary-rgb), 0.5);
+  background: var(--deco-surface-glass-hover);
+  box-shadow: var(--yun-card-shadow);
+}
+
+.chapter-link:hover .chapter-arrow {
+  color: var(--va-c-primary);
+  transform: translateX(3px);
 }
 
 .series-contents a:focus-visible {
   outline: 2px solid var(--va-c-primary);
   outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .series-start,
+  .series-all,
+  .chapter-link,
+  .chapter-arrow {
+    transition: none;
+    transform: none;
+  }
 }
 </style>

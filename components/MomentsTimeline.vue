@@ -75,8 +75,11 @@ onMounted(loadMoments)
 <template>
   <section class="moments" aria-label="说说时间线" :aria-busy="loading">
     <header class="moments-header">
-      <p>日常感想与随手拍</p>
-      <a :href="adminUrl" class="moments-action">
+      <div class="moments-intro">
+        <p class="moments-desc">日常感想与随手拍</p>
+        <span v-if="moments.length" class="moments-count">已加载 {{ moments.length }} 条</span>
+      </div>
+      <a :href="adminUrl" target="_blank" rel="noopener noreferrer" class="moments-action primary">
         <span class="i-ri-edit-line" aria-hidden="true" />
         写说说
       </a>
@@ -85,7 +88,10 @@ onMounted(loadMoments)
     <ol v-if="moments.length" class="moments-list">
       <li v-for="moment in moments" :key="moment.id" class="moment" :class="{ pinned: moment.pinned }">
         <div class="moment-meta">
-          <time :datetime="moment.publishedAt">{{ publishedAt.format(new Date(moment.publishedAt)) }}</time>
+          <time :datetime="moment.publishedAt">
+            <span class="i-ri-time-line" aria-hidden="true" />
+            {{ publishedAt.format(new Date(moment.publishedAt)) }}
+          </time>
           <span v-if="moment.pinned" class="moment-pin">
             <span class="i-ri-pushpin-2-line" aria-hidden="true" />
             置顶
@@ -119,14 +125,18 @@ onMounted(loadMoments)
     </ol>
 
     <div v-if="failed" class="moments-status" role="status">
-      <p>说说暂时加载失败。</p>
+      <p>说说暂时加载失败，可能是网络波动或服务端休眠中。</p>
       <button type="button" class="moments-action" @click="loadMoments">
-        重试
+        重新加载
       </button>
     </div>
-    <p v-else-if="!loaded" class="moments-status" role="status">
-      正在加载说说…
-    </p>
+    <div v-else-if="!loaded" class="moments-skeleton" role="status" aria-label="正在加载说说">
+      <div v-for="n in 3" :key="n" class="skeleton-card">
+        <div class="skeleton-line short" />
+        <div class="skeleton-line long" />
+        <div class="skeleton-line medium" />
+      </div>
+    </div>
     <p v-else-if="!moments.length" class="moments-status" role="status">
       目前还没有说说。
     </p>
@@ -150,66 +160,118 @@ onMounted(loadMoments)
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding-block-end: 1.25rem;
+  margin-block-end: 1.25rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  background: var(--deco-surface-glass);
 }
 
-.moments-header p,
-.moments-status {
+.moments-intro {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.moments-desc {
   margin: 0;
   color: var(--va-c-text-2);
+  font-size: 0.92rem;
+}
+
+.moments-count {
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(var(--va-c-primary-rgb), 0.11);
+  color: var(--va-c-primary);
+  font-size: 0.76rem;
+  font-weight: 600;
 }
 
 .moments-action {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.45rem 0.8rem;
-  border: 1px solid var(--va-c-divider);
-  border-radius: 0.7rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  border-radius: 999px;
   background: var(--va-c-bg);
   color: var(--va-c-text);
-  font-size: 0.875rem;
+  font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
-.moments-action:hover:not(:disabled),
+.moments-action.primary {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--va-c-primary), #C084FC);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.25);
+}
+
+.moments-action.primary:hover {
+  transform: translateY(-1px);
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(var(--va-c-primary-rgb), 0.35);
+}
+
+.moments-action:hover:not(:disabled):not(.primary),
 .moments-action:focus-visible {
   border-color: var(--va-c-primary);
+  color: var(--va-c-primary);
 }
 
 .moments-action:disabled {
-  opacity: 0.65;
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 .moments-list {
   display: grid;
-  gap: 1rem;
-  margin: 0 0 0 0.35rem;
-  padding: 0 0 0 1.1rem;
-  border-inline-start: 1px solid var(--va-c-divider);
+  gap: 1.05rem;
+  margin: 0 0 0 0.45rem;
+  padding: 0 0 0 1.25rem;
+  border-inline-start: 2px solid rgba(var(--va-c-primary-rgb), 0.22);
   list-style: none;
 }
 
 .moment {
   position: relative;
   margin: 0;
-  padding: clamp(0.85rem, 3vw, 1.35rem);
-  border: 1px solid var(--va-c-divider);
-  border-radius: 0.875rem;
-  background: var(--va-c-bg-alt);
+  padding: clamp(0.95rem, 3vw, 1.35rem);
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  border-radius: 1rem;
+  background: var(--deco-surface-glass);
+  box-shadow: var(--yun-card-shadow);
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.moment:hover {
+  border-color: rgba(var(--va-c-primary-rgb), 0.4);
+  box-shadow: var(--yun-card-hover-shadow);
 }
 
 .moment::before {
   position: absolute;
   inset-block-start: 1.35rem;
-  inset-inline-start: -1.36rem;
-  inline-size: 0.45rem;
-  block-size: 0.45rem;
-  border: 1px solid var(--va-c-primary);
+  inset-inline-start: -1.62rem;
+  inline-size: 0.6rem;
+  block-size: 0.6rem;
+  border: 2px solid var(--va-c-primary);
   border-radius: 50%;
   background: var(--va-c-bg);
+  box-shadow: 0 0 0 3px rgba(var(--va-c-primary-rgb), 0.14);
   content: '';
+}
+
+.moment.pinned {
+  border-color: rgba(var(--va-c-primary-rgb), 0.35);
+  background:
+    radial-gradient(280px circle at 100% 0%, rgba(var(--va-c-primary-rgb), 0.1), transparent 70%),
+    var(--deco-surface-glass);
 }
 
 .moment.pinned::before {
@@ -220,31 +282,42 @@ onMounted(loadMoments)
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
   gap: 0.4rem 0.8rem;
   color: var(--va-c-text-2);
   font-size: 0.8125rem;
 }
 
+.moment-meta time {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
 .moment-pin {
   display: inline-flex;
   align-items: center;
-  gap: 0.2rem;
-  color: var(--va-c-text);
+  gap: 0.22rem;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(var(--va-c-primary-rgb), 0.13);
+  color: var(--va-c-primary);
+  font-size: 0.76rem;
   font-weight: 600;
 }
 
 .moment-text {
-  margin: 0.6rem 0 0;
+  margin: 0.65rem 0 0;
   overflow-wrap: anywhere;
-  line-height: 1.75;
+  line-height: 1.8;
   white-space: pre-wrap;
 }
 
 .moment-images {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.5rem;
-  margin-block-start: 0.8rem;
+  gap: 0.55rem;
+  margin-block-start: 0.85rem;
 }
 
 .moment-images[data-image-count='1'] {
@@ -259,7 +332,7 @@ onMounted(loadMoments)
 .moment-images a {
   display: block;
   overflow: hidden;
-  border-radius: 0.5rem;
+  border-radius: 0.65rem;
 }
 
 .moment-images img {
@@ -269,14 +342,82 @@ onMounted(loadMoments)
   margin: 0;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  transition: transform 260ms ease;
+}
+
+.moment-images a:hover img {
+  transform: scale(1.04);
 }
 
 .moments-status {
-  padding-block: 1rem 0.5rem;
+  margin: 0;
+  padding-block: 1.25rem 0.5rem;
+  color: var(--va-c-text-2);
   text-align: center;
 }
 
 .moments-status p {
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.75rem;
+}
+
+.moments-skeleton {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.skeleton-card {
+  display: grid;
+  gap: 0.65rem;
+  padding: 1.15rem;
+  border-radius: 1rem;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  background: var(--deco-surface-glass);
+}
+
+.skeleton-line {
+  height: 0.85rem;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    rgba(var(--va-c-primary-rgb), 0.08) 25%,
+    rgba(var(--va-c-primary-rgb), 0.16) 50%,
+    rgba(var(--va-c-primary-rgb), 0.08) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
+
+.skeleton-line.short {
+  width: 35%;
+}
+
+.skeleton-line.medium {
+  width: 68%;
+}
+
+.skeleton-line.long {
+  width: 92%;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moments-action,
+  .moment,
+  .moment-images img {
+    transition: none;
+    transform: none;
+  }
+
+  .skeleton-line {
+    animation: none;
+  }
 }
 </style>

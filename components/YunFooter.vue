@@ -8,13 +8,13 @@ import YunFooter from 'valaxy-theme-yun/components/YunFooter.vue'
     <!-- 自定义页脚内容 -->
     <div class="custom-footer-content">
       <div class="beian-links">
-        <a href="https://icp.gov.moe/?keyword=20240313" target="_blank" rel="noopener" class="beian-link">
-          <img class="beian-icon" src="https://icp.gov.moe/images/gov.svg" alt="">
+        <a href="https://icp.gov.moe/?keyword=20240313" target="_blank" rel="noopener noreferrer" class="beian-link">
+          <img class="beian-icon" src="https://icp.gov.moe/images/gov.svg" alt="" width="18" height="18" loading="lazy">
           萌ICP备20240313号
         </a>
-        <span class="beian-divider">|</span>
-        <a href="https://travel.moe/go.html" title="异次元之旅-跃迁-我们一起去萌站成员的星球旅行吧！" target="_blank" rel="noopener" class="beian-link travel-link">
-          <img class="beian-icon" src="https://travel.moe/images/icon/icon64green.png" alt="">
+        <span class="beian-divider" aria-hidden="true">·</span>
+        <a href="https://travel.moe/go.html" title="异次元之旅-跃迁-我们一起去萌站成员的星球旅行吧！" target="_blank" rel="noopener noreferrer" class="beian-link travel-link">
+          <img class="beian-icon" src="https://travel.moe/images/icon/icon64green.png" alt="" width="18" height="18" loading="lazy">
           异次元之旅
         </a>
       </div>

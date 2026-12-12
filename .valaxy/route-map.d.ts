@@ -87,9 +87,37 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/collections/': RouteRecordInfo<
+      '/collections/',
+      '/collections',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/collections/distributed-computing/': RouteRecordInfo<
+      '/collections/distributed-computing/',
+      '/collections/distributed-computing',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/collections/gpu-cluster/': RouteRecordInfo<
+      '/collections/gpu-cluster/',
+      '/collections/gpu-cluster',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/links/': RouteRecordInfo<
       '/links/',
       '/links',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/moments/': RouteRecordInfo<
+      '/moments/',
+      '/moments',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -216,6 +244,41 @@ declare module 'vue-router/auto-routes' {
     '/posts/courses/CourseOfISP': RouteRecordInfo<
       '/posts/courses/CourseOfISP',
       '/posts/courses/CourseOfISP',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/posts/gpu-cluster/server-ops-00-index': RouteRecordInfo<
+      '/posts/gpu-cluster/server-ops-00-index',
+      '/posts/gpu-cluster/server-ops-00-index',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/posts/gpu-cluster/server-ops-00-templete': RouteRecordInfo<
+      '/posts/gpu-cluster/server-ops-00-templete',
+      '/posts/gpu-cluster/server-ops-00-templete',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/posts/gpu-cluster/server-ops-01-single': RouteRecordInfo<
+      '/posts/gpu-cluster/server-ops-01-single',
+      '/posts/gpu-cluster/server-ops-01-single',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/posts/gpu-cluster/server-ops-02-nisnfs': RouteRecordInfo<
+      '/posts/gpu-cluster/server-ops-02-nisnfs',
+      '/posts/gpu-cluster/server-ops-02-nisnfs',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/posts/gpu-cluster/server-ops-03-slurm': RouteRecordInfo<
+      '/posts/gpu-cluster/server-ops-03-slurm',
+      '/posts/gpu-cluster/server-ops-03-slurm',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -626,9 +689,41 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
+    'pages/collections/index.md': {
+      routes:
+        | '/collections/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/collections/distributed-computing/index.md': {
+      routes:
+        | '/collections/distributed-computing/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/collections/gpu-cluster/index.md': {
+      routes:
+        | '/collections/gpu-cluster/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
     'pages/links/index.md': {
       routes:
         | '/links/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/moments/index.md': {
+      routes:
+        | '/moments/'
       views:
         | never
       pathParamNames:
@@ -658,7 +753,7 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'node_modules/.pnpm/valaxy-theme-yun@1.6.0_magi_35944d0256fbe67f0f4fd50e2d057dc0/node_modules/valaxy-theme-yun/pages/posts/index.vue': {
+    'pages/posts/index.vue': {
       routes:
         | '/posts/'
       views:
@@ -773,6 +868,46 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/courses/CourseOfISP.md': {
       routes:
         | '/posts/courses/CourseOfISP'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/gpu-cluster/server-ops-00-index.md': {
+      routes:
+        | '/posts/gpu-cluster/server-ops-00-index'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/gpu-cluster/server-ops-00-templete.md': {
+      routes:
+        | '/posts/gpu-cluster/server-ops-00-templete'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/gpu-cluster/server-ops-01-single.md': {
+      routes:
+        | '/posts/gpu-cluster/server-ops-01-single'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/gpu-cluster/server-ops-02-nisnfs.md': {
+      routes:
+        | '/posts/gpu-cluster/server-ops-02-nisnfs'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/gpu-cluster/server-ops-03-slurm.md': {
+      routes:
+        | '/posts/gpu-cluster/server-ops-03-slurm'
       views:
         | never
       pathParamNames:

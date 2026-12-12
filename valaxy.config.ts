@@ -13,12 +13,25 @@ const safelist = [
   'i-ri-archive-line',
   'i-ri-price-tag-3-line',
   'i-ri-folder-line',
+  'i-ri-folder-2-line',
   'i-ri-book-open-line',
   'i-ri-chat-3-line',
   'i-ri-search-line',
   'i-ri-heart-line',
   'i-ri-cloud-line',
   'i-ri-sakura-line',
+  'i-ri-cpu-line',
+  'i-ri-genderless-line',
+  'i-ri-layout-grid-line',
+  'i-ri-layout-row-fill',
+  'i-ri-edit-line',
+  'i-ri-pushpin-2-line',
+  'i-ri-arrow-right-line',
+  'i-ri-arrow-right-up-line',
+  'i-ri-sparkling-2-line',
+  'i-ri-time-line',
+  'i-ri-compass-3-line',
+  'i-ri-information-line',
 ]
 
 /**
@@ -44,13 +57,18 @@ export default defineValaxyConfig<UserThemeConfig>({
 
     nav: [
       {
+        text: '文章',
+        link: '/posts/',
+        icon: 'i-ri-article-line',
+      },
+      {
         text: '归档',
-        link: '/archives',
+        link: '/archives/',
         icon: 'i-ri-archive-line',
       },
       {
         text: '分类',
-        link: '/categories',
+        link: '/categories/',
         icon: 'i-ri-folder-line',
       },
       {
@@ -65,17 +83,17 @@ export default defineValaxyConfig<UserThemeConfig>({
       },
       {
         text: '标签',
-        link: '/tags',
+        link: '/tags/',
         icon: 'i-ri-price-tag-3-line',
       },
       {
         text: '关于',
-        link: '/about',
+        link: '/about/',
         icon: 'i-ri-user-line',
       },
       {
         text: '友链',
-        link: '/links',
+        link: '/links/',
         icon: 'i-ri-links-line',
       },
       {
@@ -102,14 +120,20 @@ export default defineValaxyConfig<UserThemeConfig>({
       {
         name: '我的小伙伴们',
         url: '/links/',
-        icon: 'i-ri-genderless-line',
-        color: 'dodgerblue',
+        icon: 'i-ri-links-line',
+        color: '#60a5fa',
       },
       {
-        name: '喜欢的女孩子',
-        url: '/girls/',
-        icon: 'i-ri-women-line',
-        color: 'hotpink',
+        name: '日常说说',
+        url: '/moments/',
+        icon: 'i-ri-chat-3-line',
+        color: '#FF6B9D',
+      },
+      {
+        name: '专题系列',
+        url: '/collections/',
+        icon: 'i-ri-book-open-line',
+        color: '#C084FC',
       },
       {
         name: '动画格子',
@@ -121,7 +145,7 @@ export default defineValaxyConfig<UserThemeConfig>({
         name: '动画分组',
         url: 'https://atoposyz.github.io/AnimeTierList/',
         icon: 'i-ri-layout-row-fill',
-        color: '#b8ff45',
+        color: '#55bb8a',
       },
     ],
 

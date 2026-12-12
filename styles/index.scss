@@ -1,10 +1,11 @@
 /* ============================================
  * Anime / 二次元 Theme - Global Styles
  * Sakura Pink × Soft Purple × Sky Blue
+ * Tailored for valaxy-theme-yun v1.6.0
  * ============================================ */
 
 /* ============================================
- * Scrollbar
+ * Scrollbar & Selection
  * ============================================ */
 ::-webkit-scrollbar {
   width: 6px;
@@ -16,33 +17,17 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 107, 157, 0.25);
-  border-radius: 3px;
-  transition: background 0.3s;
+  background: rgba(var(--va-c-primary-rgb), 0.28);
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 107, 157, 0.5);
+  background: rgba(var(--va-c-primary-rgb), 0.55);
 }
 
-html.dark ::-webkit-scrollbar-thumb {
-  background: rgba(255, 133, 179, 0.2);
-}
-
-html.dark ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 133, 179, 0.4);
-}
-
-/* ============================================
- * Selection
- * ============================================ */
 ::selection {
-  background: rgba(255, 107, 157, 0.25);
+  background: rgba(var(--va-c-primary-rgb), 0.24);
   color: var(--va-c-text);
-}
-
-html.dark ::selection {
-  background: rgba(255, 133, 179, 0.3);
 }
 
 /* ============================================
@@ -51,8 +36,8 @@ html.dark ::selection {
 #yun-banner {
   background: linear-gradient(
     180deg,
-    rgba(255, 179, 209, 0.15) 0%,
-    rgba(255, 245, 248, 0.05) 50%,
+    rgba(255, 179, 209, 0.18) 0%,
+    rgba(192, 132, 252, 0.06) 52%,
     transparent 100%
   );
 }
@@ -60,189 +45,192 @@ html.dark ::selection {
 html.dark #yun-banner {
   background: linear-gradient(
     180deg,
-    rgba(192, 132, 252, 0.06) 0%,
-    rgba(26, 21, 32, 0.02) 50%,
+    rgba(192, 132, 252, 0.09) 0%,
+    rgba(255, 133, 179, 0.04) 50%,
     transparent 100%
   );
 }
 
 /* ============================================
- * Post Cards (on /posts/ page)
+ * Cards & Post Cards
  * ============================================ */
 .yun-card {
-  border-radius: 16px !important;
-  box-shadow: 0 4px 20px rgba(255, 107, 157, 0.06);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: var(--va-card-border-radius, 1rem) !important;
+  border-color: var(--yun-surface-line);
+  box-shadow: var(--yun-card-shadow);
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease,
+    border-color 240ms ease;
 }
 
-.yun-card:hover {
-  box-shadow: 0 8px 30px rgba(255, 107, 157, 0.15);
-  transform: translateY(-2px);
+.post-card-wrapper.yun-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(var(--va-c-primary-rgb), 0.38);
+  box-shadow: var(--yun-card-hover-shadow);
 }
 
-html.dark .yun-card {
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
-}
-
-html.dark .yun-card:hover {
-  box-shadow: 0 8px 30px rgba(255, 107, 157, 0.1);
-}
-
-/* Post card cover images */
 .yun-card .cover {
-  border-radius: 12px 0 0 12px;
+  border-radius: 14px 0 0 14px;
 }
 
-/* Post card title link */
+.post-title-link {
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+
 .post-title-link:hover {
-  opacity: 0.85;
-  transform: scale(1.02);
+  opacity: 0.88;
+  transform: translateY(-1px);
 }
 
-/* ============================================
- * Post List spacing
- * ============================================ */
 .yun-post-list {
   gap: 1.25rem !important;
 }
 
 /* ============================================
- * Navigation Bar
+ * Page Header (Archives / Categories / Tags / Pages)
  * ============================================ */
-.yun-nav {
-  background: rgba(255, 245, 248, 0.85);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 107, 157, 0.06);
+.post-header {
+  position: relative;
+  padding-block: 0.35rem 0.6rem;
 }
 
-html.dark .yun-nav {
-  background: rgba(26, 21, 32, 0.85);
-  border-bottom-color: rgba(255, 107, 157, 0.04);
+.post-header .post-title {
+  letter-spacing: 0.02em;
 }
 
-.yun-nav a:hover {
-  color: var(--va-c-primary) !important;
-  background: rgba(255, 107, 157, 0.06);
-  border-radius: 8px;
+.post-header .post-title .icon {
+  color: var(--va-c-primary);
+  opacity: 0.92 !important;
+}
+
+/* ============================================
+ * Categories, Tags & Archives Polish
+ * ============================================ */
+.category-list .category-list-item a:hover,
+.post-collapse .post-item:hover .post-title {
+  color: var(--va-c-primary);
+}
+
+.post-collapse .post-item {
+  border-radius: 10px;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.post-collapse .post-item:hover {
+  background-color: rgba(var(--va-c-primary-rgb), 0.06);
+}
+
+.post-tag {
+  border-radius: 999px !important;
+  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.post-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(var(--va-c-primary-rgb), 0.18);
+}
+
+/* ============================================
+ * Pagination
+ * ============================================ */
+.pagination .page-number {
+  border-radius: 10px;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.pagination .page-number:hover {
+  transform: translateY(-1px);
 }
 
 /* ============================================
  * Footer
  * ============================================ */
 .yun-footer {
-  border-top: 1px solid rgba(255, 107, 157, 0.06);
-}
-
-/* Footer gradient - pink/purple instead of blue */
-.yun-footer-gradient {
-  background: linear-gradient(
-    to right,
-    rgba(255, 107, 157, 0.1) 0%,
-    rgba(192, 132, 252, 0.08) 50%,
-    rgba(103, 232, 249, 0.06) 100%
-  ) !important;
-}
-
-html.dark .yun-footer-gradient {
-  background: linear-gradient(
-    to right,
-    rgba(255, 133, 179, 0.04) 0%,
-    rgba(192, 132, 252, 0.04) 50%,
-    rgba(103, 232, 249, 0.03) 100%
-  ) !important;
+  border-top: 1px solid rgba(var(--va-c-primary-rgb), 0.12);
 }
 
 /* ============================================
- * Page Header (archive/categories/tags)
+ * Back to Top Button (Yun 1.6 real selector)
  * ============================================ */
-.yun-page-header {
-  border-radius: 12px;
+.back-to-top.yun-icon-btn {
+  color: var(--va-c-primary);
 }
 
-.yun-page-header-gradient {
-  background: linear-gradient(
-    to right,
-    rgba(255, 107, 157, 0.1) 0%,
-    rgba(192, 132, 252, 0.06) 100%
-  ) !important;
+.back-to-top.yun-icon-btn.show:hover::before {
+  border-color: rgba(var(--va-c-primary-rgb), 0.45);
+  box-shadow: var(--deco-glow-pink);
 }
 
 /* ============================================
- * Code Blocks
+ * Markdown Content Typography & Elements
  * ============================================ */
+.markdown-body {
+  line-height: 1.8;
+}
+
+.markdown-body blockquote {
+  border-left: 3px solid var(--va-c-primary) !important;
+  background: rgba(var(--va-c-primary-rgb), 0.05);
+  border-radius: 0 10px 10px 0;
+  padding: 0.75rem 1.1rem;
+}
+
+.markdown-body hr {
+  border-color: rgba(var(--va-c-primary-rgb), 0.18);
+}
+
+.markdown-body table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.markdown-body img {
+  border-radius: 10px;
+}
+
 div[class*="language-"],
 pre[class*="language-"] {
   border-radius: 12px !important;
 }
 
-/* Inline code */
 :not(pre) > code {
-  background: rgba(255, 107, 157, 0.08);
+  background: rgba(var(--va-c-primary-rgb), 0.09);
   color: var(--va-c-primary-dark);
-  border-radius: 4px;
-  padding: 0.15em 0.4em;
+  border-radius: 5px;
+  padding: 0.15em 0.42em;
+  font-size: 0.88em;
 }
 
 html.dark :not(pre) > code {
-  background: rgba(255, 133, 179, 0.1);
+  background: rgba(var(--va-c-primary-rgb), 0.13);
   color: var(--va-c-primary-light);
 }
 
 /* ============================================
- * Links (global)
+ * Global Links & Reduced Motion
  * ============================================ */
 a {
-  transition: all 0.15s ease;
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
 }
 
-a:hover {
-  color: var(--va-c-primary);
-}
-
-/* ============================================
- * Blockquotes
- * ============================================ */
-.markdown-body blockquote {
-  border-left: 3px solid var(--va-c-primary) !important;
-  background: rgba(255, 107, 157, 0.04);
-  border-radius: 0 8px 8px 0;
-}
-
-html.dark .markdown-body blockquote {
-  background: rgba(255, 133, 179, 0.04);
-}
-
-/* ============================================
- * Horizontal Rules
- * ============================================ */
-.markdown-body hr {
-  border-color: rgba(255, 107, 157, 0.15);
-}
-
-/* ============================================
- * Back to Top Button
- * ============================================ */
-.yun-back-to-top {
-  background: linear-gradient(135deg, var(--va-c-primary), #C084FC) !important;
-  border-radius: 50% !important;
-  box-shadow: 0 0 20px rgba(255, 107, 157, 0.3);
-  transition: all 0.3s ease;
-}
-
-.yun-back-to-top:hover {
-  transform: scale(1.1);
-  box-shadow: 0 0 30px rgba(255, 107, 157, 0.4);
-}
-
-/* ============================================
- * Responsive Tweaks
- * ============================================ */
 @media (max-width: 768px) {
   .yun-card .cover {
-    border-radius: 12px 12px 0 0;
+    border-radius: 14px 14px 0 0;
   }
 
   .yun-post-list {
     gap: 1rem !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yun-card,
+  .post-card-wrapper.yun-card:hover,
+  .post-title-link,
+  .post-tag,
+  .post-collapse .post-item {
+    transition: none !important;
+    transform: none !important;
   }
 }

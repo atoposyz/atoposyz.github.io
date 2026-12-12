@@ -7,7 +7,7 @@ export default defineSiteConfig({
   subtitle: '生活本就是奇迹与日常的结合体',
   author: {
     name: 'Atoposyz',
-    avatar: 'https://raw.githubusercontent.com/atoposyz/atoposyz.github.io/Valaxy-dev/public/atoposyz.jpg',
+    avatar: '/atoposyz.jpg',
     status: {
       emoji: '🌸',
       message: '平凡地走下去吧',

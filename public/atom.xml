@@ -1,43 +1,100 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://atoposyz.github.io/</id>
-    <title>Atoposyz</title>
-    <updated>2026-06-29T13:09:40.199Z</updated>
+    <title>拓扑星序</title>
+    <updated>2026-12-12T13:43:11.575Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Atoposyz</name>
-        <email>i@valaxy.site</email>
-        <uri>https://valaxy.site</uri>
     </author>
     <link rel="alternate" href="https://atoposyz.github.io/"/>
     <link rel="self" href="https://atoposyz.github.io/atom.xml"/>
-    <subtitle>Atoposyz 的个人博客 - 记录 OI 竞赛、数学思考、动漫热爱与生活点滴</subtitle>
-    <logo>https://raw.githubusercontent.com/atoposyz/atoposyz.github.io/Valaxy-dev/public/atoposyz.jpg</logo>
+    <subtitle>Atoposyz 的个人博客</subtitle>
+    <logo>https://atoposyz.github.io/atoposyz.jpg</logo>
     <icon>https://atoposyz.github.io/favicon.svg</icon>
     <rights>CC BY-NC-SA 4.0 2026 © Atoposyz</rights>
     <entry>
+        <title type="html"><![CDATA[服务器运维笔记03 作业调度与资源管理系统]]></title>
+        <id>https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm</id>
+        <link href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm"/>
+        <updated>2026-12-07T09:20:09.000Z</updated>
+        <summary type="html"><![CDATA[Slurm 是一款开源的工作负载管理器，旨在高效管理几乎任何工作负载，并在超大规模环境下提供经过验证的吞吐量。它采用由控制器、节点和分区组成的分层结构，根据策略和资源分配作业，从而优化工作负载分布，最大化集群利用率，并确保高效执行作业。—— NVIDIA Slurm 的使用来自用户们的真实需求。随着 NIS 和 NFS…]]></summary>
+        <content type="html"><![CDATA[<blockquote>
+<p>Slurm 是一款开源的工作负载管理器，旨在高效管理几乎任何工作负载，并在超大规模环境下提供经过验证的吞吐量。它采用由控制器、节点和分区组成的分层结构，根据策略和资源分配作业，从而优化工作负载</p>
+</blockquote>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Atoposyz</name>
+        </author>
+        <published>2026-12-07T09:20:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[服务器运维笔记02 NIS 和 NFS]]></title>
+        <id>https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs</id>
+        <link href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs"/>
+        <updated>2026-12-03T08:46:00.000Z</updated>
+        <summary type="html"><![CDATA[在管理多个服务器之后，面对更多用户使用服务器的需求，要在每一台机器维护用户信息时一件非常麻烦的事情；同时，用户也不希望自己的数据只能在一台机器上使用。面对多台性能相同的机器，用户有选择机器登录并完成任务的需求。此时，多用户管理系统与存储共享系统就成为了运维服务器的迫切需要。 多用户管理系统与共享存储均是在老师协助下推荐并使用的。 直接注入domainname，即 jlu.nis ，编写完成后使用…]]></summary>
+        <content type="html"><![CDATA[<blockquote>
+<p>在管理多个服务器之后，面对更多用户使用服务器的需求，要在每一台机器维护用户信息时一件非常麻烦的事情；同时，用户也不希望自己的数据只能在一台机器上使用。面对多台性能相同的机器，用户有选择机器登录</p>
+</blockquote>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Atoposyz</name>
+        </author>
+        <published>2026-12-03T08:46:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[服务器运维笔记01 单机管理]]></title>
+        <id>https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single</id>
+        <link href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single"/>
+        <updated>2026-12-02T09:39:04.000Z</updated>
+        <summary type="html"><![CDATA[对服务器的管理不可能一开始就是完全体，在最开始被授予职责时，只是作为独立使用机器的超级用户，面对百废待兴的原始机器，需要为最初的需求做原始的设计。 $Linux$ 包含若干版本，一般可以分为两大类：桌面版本与服务器版本。这两类最大的区别在于是否有图形化界面。一般来说，要在服务器上使用 $Linux$，应选择服务器版本。 服务器版本包括不同的发行版，其中使用最多的版本曾经是…]]></summary>
+        <content type="html"><![CDATA[<blockquote>
+<p>对服务器的管理不可能一开始就是完全体，在最开始被授予职责时，只是作为独立使用机器的超级用户，面对百废待兴的原始机器，需要为最初的需求做原始的设计。</p>
+</blockquote>
+<h2>Linux 的升级与安装</h2>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Atoposyz</name>
+        </author>
+        <published>2026-12-02T09:39:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[服务器运维笔记00 目录与概述]]></title>
+        <id>https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index</id>
+        <link href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index"/>
+        <updated>2026-11-26T09:03:14.000Z</updated>
+        <summary type="html"><![CDATA[服务器的管理与运维是一门技术活。从2年前接到老师交给我的服务器管理任务后，我便开始了学习之路（在若干错误与事故中）。在2026年年末之际，我将运维故事与经验去敏后整理为一系列笔记。 运维笔记主要包括一系列在使用过程中真实遇到的问题与解决方案，并且尽量按照某种内在的联系排序。 主题 笔记范围 --- --- 账户与权限 账户生命周期、用户组和共享目录权限 存储与备份 文件系统、备份和恢复验证 GPU…]]></summary>
+        <content type="html"><![CDATA[<p>服务器的管理与运维是一门技术活。从2年前接到老师交给我的服务器管理任务后，我便开始了学习之路（在若干错误与事故中）。在2026年年末之际，我将运维故事与经验去敏后整理为一系列笔记。</p>
+<p>运维笔记</p>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index</a> 阅读全文。</p>]]></content>
+        <author>
+            <name>Atoposyz</name>
+        </author>
+        <published>2026-11-26T09:03:14.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[体系结构A会错误注入分析论文全集 (2021-2025)]]></title>
         <id>https://atoposyz.github.io/posts/CCF-Arch-Fault-Injection-Survey-2021-2025</id>
-        <link href="https://atoposyz.github.io/posts/CCF-Arch-Fault-Injection-Survey-2021-2025"/>
+        <link href="https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025"/>
         <updated>2026-06-29T20:48:22.000Z</updated>
         <summary type="html"><![CDATA[CCF 体系结构 A 类 10 个会议 2021-2025 年错误注入分析论文全集，含 Fault Space 缩减与加速专题。通过 CCF API 关键词检索 + 6800 篇标题人工扫描 + LLM 判定，最终筛选 100 篇核心 + 8 篇边界论文，每篇附 DOI 直链。]]></summary>
         <content type="html"><![CDATA[<blockquote>
 <p><strong>数据源</strong>: <a href="https://ccf.atom.im/">CCF 2026 第七版推荐目录</a> → 体系结构/并行与分布计算/存储系统 A 类 10 个会议<br>
 <strong>检索方式</strong>:</p>
 </blockquote>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CCF-Arch-Fault-Injection-Survey-2021-2025" target="_blank">https://atoposyz.github.io/posts/CCF-Arch-Fault-Injection-Survey-2021-2025</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025" target="_blank">https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2026-06-29T20:48:22.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[容错系统复习]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfFaultTorrence</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfFaultTorrence"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence"/>
         <updated>2025-06-16T19:07:56.000Z</updated>
+        <summary type="html"><![CDATA[什么是马尔科夫过程？马尔科夫过程满足泊松分布的前提是什么？ 什么是拜占庭错误？什么是拜占庭一致性？ z(t), f(t), R(t), F(t)是什么，有什么关系？为什么z(t)描述部件故障比f(t)好？ 码距与检错数和纠错数什么关系？检错和纠错的基本原理是什么？ 可修复性对可靠性和可用性有什么作用？ 什么是同步时钟协议？举例说明同步时钟协议的必要性。…]]></summary>
         <content type="html"><![CDATA[<h2>往年题库</h2>
 <h3>一、简答</h3>
 <ol>
@@ -45,19 +102,18 @@
 <li>什么是拜占庭错误？什么是拜占庭一致性？</li>
 <li>**z(t), f(t)</li>
 </ol>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfFaultTorrence" target="_blank">https://atoposyz.github.io/posts/CourseOfFaultTorrence</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2025-06-16T19:07:56.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[信息安全原理复习重点]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfISP</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfISP"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfISP"/>
         <updated>2024-12-05T16:28:55.000Z</updated>
+        <summary type="html"><![CDATA[什么是ECB？ ECB安全吗？为什么？ 什么是CBC？ CBC安全吗？为什么？ 什么是彩虹表？ 攻击者怎么用彩虹表攻击？ 如何防御？ 用户想访问A网站，攻击者使用以下方式诱导A访问假网站会发生什么： 攻击者沿用A网站的数字证书； 攻击者创建一个假证书； 攻击者使用自己网站的真实证书。 timestamp和lifetime对于安全有用吗？为什么？ 攻击者仿造ticket去欺骗TGS可行吗？…]]></summary>
         <content type="html"><![CDATA[<h2>2024年信息安全原理真题</h2>
 <h3>ECB</h3>
 <ol>
@@ -70,38 +126,36 @@
 <ol>
 <li></li>
 </ol>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfISP" target="_blank">https://atoposyz.github.io/posts/CourseOfISP</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfISP" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfISP</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-12-05T16:28:55.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统备考重点]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_highlight</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_highlight"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight"/>
         <updated>2024-12-02T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在公开密钥加密方法中，A向B发送保密数据，A应该选择B的保密密钥加密数据 在使用公开密钥加密方法实现数字签名时，A向B发送签名报文，A应该选择A的保密密钥对数据签名 在分布式文件系统中，“关闭时写”适合UNIX语义，“立即写”适合对话语义 对于某个多副本文件，为了有利于读操作，应分配较大的读定额（NR）和较小的写定额（NW） 分布式文件系统的事务处理语义可以通过加锁的方式来实现…]]></summary>
         <content type="html"><![CDATA[<h2>2024期末真题</h2>
 <h3>判断题（2*5）</h3>
 <ol>
 <li>在公开密钥加密方法中，A向B发送保密数据，A应该选择B的保密密钥加密数据</li>
 <li>在使用公开密钥加密方法实现数字签名时，A向B发</li>
 </ol>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_highlight" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_highlight</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-12-02T12:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第十章 分布式共享存储器]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_10</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_10"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_10"/>
         <updated>2024-11-29T22:25:00.000Z</updated>
+        <summary type="html"><![CDATA[复习真是一种享受啊，很喜欢这种大段文字从视网膜穿过的感觉 要飞天了，好爽 分布式共享存储器系统是分布式操作系统中的一个资源管理部件，它在没有物理上共享的存储器的分布式操作系统中实现了共享存储器模式。这种共享存储器模式在分布式系统中提供了一个可供系统内所有节点所共享的虚拟地址空间。程序设计者可以像使用传统的存储器一样使用该虚拟地址空间。这种物理上分布逻辑上共享的存储器就叫做分布式共享存储器(Dist…]]></summary>
         <content type="html"><![CDATA[<blockquote>
 <p>复习真是一种享受啊，很喜欢这种大段文字从视网膜穿过的感觉</p>
 <p>要飞天了，好爽</p>
@@ -109,127 +163,120 @@
 <h2>基本概念（？）</h2>
 <h3>什么是分布式共享存储器</h3>
 <p>分布式共享存储器系统是分布式操作系</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_10" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_10</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_10" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_10</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-29T22:25:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第九章 分布式调度]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_9</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_9"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_9"/>
         <updated>2024-11-29T20:30:00.000Z</updated>
+        <summary type="html"><![CDATA[什么东西啊，前半段还挺好看，后半段长篇大论根本看不懂 其他分类方法： 非抢先式的(non-preemptive)和抢先式的(preemptive)。对非抢先式的调度算法，一个进程开始执行后就不能中断。在抢先式调度算法中，进程可以中断，从一个处理机上移走，到另一个处理机上继续执行。…]]></summary>
         <content type="html"><![CDATA[<blockquote>
 <p>什么东西啊，前半段还挺好看，后半段长篇大论根本看不懂</p>
 </blockquote>
 <h2>调度算法概述</h2>
 <h3>分类</h3>
 <p>![](<a href="https://github.com/atoposyz/picx-images">https://github.com/atoposyz/picx-images</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_9" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_9</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_9" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_9</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-29T20:30:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第八章 分布式文件系统]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_8</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_8"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_8"/>
         <updated>2024-11-28T21:00:00.000Z</updated>
+        <summary type="html"><![CDATA[分布式文件系统的顾客、服务员和存储设备分散在各机器上，因此服务活动必须跨越网络完成； 存储设备不是单一的集中的数据存储器，而是有多个独立的存储设备； 分布式文件系统的具体配置和实现可以有很大不同，有的服务员运行在专用的机器上，有的机器既是服务员又是顾客。 总之，分布式文件系统的特点是系统中的顾客和服务员具有自治性和多重性。…]]></summary>
         <content type="html"><![CDATA[<h3>分布式文件系统的特点</h3>
 <ol>
 <li>分布式文件系统的顾客、服务员和存储设备分散在各机器上，因此服务活动必须跨越网络完成；</li>
 <li>存储设备不是单一的集中的数据存储器，而是有多个独立的存储设备</li>
 </ol>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_8" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_8</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_8" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_8</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-28T21:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第七章 分布式数据管理]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_7</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_7"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_7"/>
         <updated>2024-11-28T20:25:00.000Z</updated>
+        <summary type="html"><![CDATA[对一个数据项所进行的任何读操作所返回的值总是对该数据项最近一次进行写操作的结果 读的顺序要都一样？ 没看明白想表达什么意思 一个进程中的所有写操作能够以它在该进程中出现的顺序被所有其他进程看见。但是不同进程中的写操作在不同的进程看来具有不同的顺序 处理机一致性模型：FIFO基础上不同进程对同一数据的写的顺序也被其他进程看到 访问与数据存储有关的同步变量时，必须遵守顺序一致性模型；…]]></summary>
         <content type="html"><![CDATA[<h2>数据一致性模型</h2>
 <h3>严格一致性</h3>
 <p>对一个数据项所进行的任何读操作所返回的值总是对该数据项最近一次进行写操作的结果</p>
 <h3>顺序一致性（可线性化一致性）</h3>
 <p>![](ht</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_7" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_7</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_7" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_7</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-28T20:25:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第六章 容错技术]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_6</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_6"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_6"/>
         <updated>2024-11-27T20:20:00.000Z</updated>
+        <summary type="html"><![CDATA[错误分为暂时性、间歇性、永久性 磁盘镜像：一对磁盘 RAID（廉价磁盘冗余阵列）：位交错技术将数据分布到多个磁盘中 当一个处理器失效，最可能的是它不进行任何不正确的操作，并且简单地停止运行，这样的处理器被称为故障—停止处理器，一个故障—停止处理器由多个处理器组成。 要么一套操作全做完，要么一个都不要做…]]></summary>
         <content type="html"><![CDATA[<p>错误分为暂时性、间歇性、永久性</p>
 <h2>容错建立在冗余上</h2>
 <h3>坚固存储器</h3>
 <p>磁盘镜像：一对磁盘</p>
 <p>RAID（廉价磁盘冗余阵列）：位交错技术将数据分布到多个磁盘中</p>
 <h3></h3>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_6" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_6</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_6" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_6</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-27T20:20:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第五章 死锁]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_5</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_5"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_5"/>
         <updated>2024-11-27T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[互斥、不可剥夺的资源分配、占有并等待、循环等待 等待图：i->j，i等待j用完资源 资源分配图：进程指向资源，意思是请求资源；资源指向进程，意思是分配给了这个进程 指向资源的进程 改为指向 该资源指向的进程 预防(prevent)死锁。通过限制请求，保证四个死锁条件中至少有一个不能发生，从而预防死锁。…]]></summary>
         <content type="html"><![CDATA[<h2>死锁</h2>
 <h3>条件</h3>
 <p>互斥、不可剥夺的资源分配、占有并等待、循环等待</p>
 <h3>图模型</h3>
 <p><strong>等待图</strong>：i-&gt;j，i等待j用完资源</p>
 <p><strong>资源分配图</strong>：进程指向资源</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_5" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_5</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_5" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_5</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-27T20:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[雪夜随想]]></title>
         <id>https://atoposyz.github.io/posts/MemoryOfSnow</id>
-        <link href="https://atoposyz.github.io/posts/MemoryOfSnow"/>
+        <link href="https://atoposyz.github.io/posts/records/MemoryOfSnow"/>
         <updated>2024-11-27T00:07:07.000Z</updated>
+        <summary type="html"><![CDATA[昨天淅淅沥沥的，今日终于穿上了银装。我上午漫步清湖，晚上绕五月花广场转悠。有人说我喜欢挨冻，但他说的不对，我也喜欢被淋。 学期初，老师鼓励大家投稿《我与吉大的100天》，研究生是新的生活，自然有人愿意分享与吉大的初遇，我却是新瓶里的旧酒，憋不出半个好字。…]]></summary>
         <content type="html"><![CDATA[<p>昨天淅淅沥沥的，今日终于穿上了银装。我上午漫步清湖，晚上绕五月花广场转悠。有人说我喜欢挨冻，但他说的不对，我也喜欢被淋。</p>
 <p>学期初，老师鼓励大家投稿《我与吉大的100天》，研究生是新的生活，自</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/MemoryOfSnow" target="_blank">https://atoposyz.github.io/posts/MemoryOfSnow</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/records/MemoryOfSnow" target="_blank">https://atoposyz.github.io/posts/records/MemoryOfSnow</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-27T00:07:07.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第四章 同步和互斥]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_4</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_4"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_4"/>
         <updated>2024-11-26T20:25:00.000Z</updated>
+        <summary type="html"><![CDATA[全集中管理方式：所有资源都由一个服务员管理； 集中分布管理方式：一个资源由一个服务员管理； 全分布管理方式：一个资源是由多个服务员共同管理。 同步点：为了达到合作，各个进程在执行的过程中必须存在若干点，超过这些点时，一个进程在另一个进程执行完某一活动前不能继续执行，这些点称为这两个进程之间的同步点。…]]></summary>
         <content type="html"><![CDATA[<h2>资源管理</h2>
 <ul>
 <li>全集中管理方式：所有资源都由一个服务员管理；</li>
@@ -237,206 +284,191 @@
 <li>全分布管理方式：一个资源是由多个服务员共同管理。</li>
 </ul>
 <h2>同</h2>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_4" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_4</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_4" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_4</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-26T20:25:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第三章 命名和保护]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_3</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_3"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_3"/>
         <updated>2024-11-26T20:10:30.000Z</updated>
+        <summary type="html"><![CDATA[地址：一个特殊类型的名字，它用来指出一个实体的访问点 标识符：标识符与实体一一对应，对一个对象进行操作或访问时，往往需要将它的标识符变换为它的地址，变换的过程中需要用到变换表，这个变换表叫做上下文（content） 名字：相对名字、绝对名字…]]></summary>
         <content type="html"><![CDATA[<h2>命名</h2>
 <h3>名字两种形式：地址、标识符</h3>
 <ul>
 <li>地址：一个特殊类型的名字，它用来指出一个实体的访问点</li>
 <li>标识符：标识符与实体一一对应，对一个对象进行操作或访问时，往往需要将它</li>
 </ul>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_3" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_3</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_3" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_3</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-26T20:10:30.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第二章 进程通信]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_2</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_2"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_2"/>
         <updated>2024-11-25T20:25:11.000Z</updated>
+        <summary type="html"><![CDATA[信号、管道、命名管道、消息队列、信号灯、共享内存、内存映像 无名管道只能在有亲缘关系的进程之间使用(例如父进程和子进程，子进程和子进程)，并且与创建无名管道的进程一起存在。 命名管道作为拥有文件访问权限的目录入口而存在，所以它们可以在彼此无关的进程之间使用。 队列中的消息能够以随意的顺序进行检索，因为可以通过消息的类型把消息从队列中检索出来 凭空出现的qid, length…]]></summary>
         <content type="html"><![CDATA[<h2>同节点进程通信</h2>
 <p>信号、管道、命名管道、消息队列、信号灯、共享内存、内存映像</p>
 <h3>管道</h3>
 <h4>无名管道</h4>
 <p>无名管道只能在有亲缘关系的进程之间使用(例如父进程和子进</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_2" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_2</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_2" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_2</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-25T20:25:11.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[分布计算系统笔记——第一章 绪论]]></title>
         <id>https://atoposyz.github.io/posts/CourseOfDCS_1</id>
-        <link href="https://atoposyz.github.io/posts/CourseOfDCS_1"/>
+        <link href="https://atoposyz.github.io/posts/courses/CourseOfDCS_1"/>
         <updated>2024-11-25T20:22:26.000Z</updated>
+        <summary type="html"><![CDATA[随着分布计算系统资源的增多，其他用户也希望加入系统，共享其资源。这些新的系统往往同原有系统中现有的硬件和软件不同。 由于硬件性能的提高和其价格的下降，当扩充一个分布计算系统时，人们往往会选择新型的计算机系统，而不是选择已有的设备类型。 把不同的硬件和软件系统结合在一起，整个系统可以得到较高的性能价格比。在这样的系统中，如果配置一些专门为某种目的设计的具有特殊系统结构的处理器，则普通的计算机也可以共…]]></summary>
         <content type="html"><![CDATA[<h3>为什么分布计算系统的异构性不可避免？</h3>
 <ol>
 <li>随着分布计算系统资源的增多，其他用户也希望加入系统，共享其资源。这些新的系统往往同原有系统中现有的硬件和软件不同。</li>
 <li>由于硬件性能</li>
 </ol>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/CourseOfDCS_1" target="_blank">https://atoposyz.github.io/posts/CourseOfDCS_1</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_1" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_1</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-11-25T20:22:26.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[FPGA快速实践]]></title>
         <id>https://atoposyz.github.io/posts/FPGA_start</id>
-        <link href="https://atoposyz.github.io/posts/FPGA_start"/>
+        <link href="https://atoposyz.github.io/posts/notes/FPGA_start"/>
         <updated>2024-10-08T21:54:00.000Z</updated>
+        <summary type="html"><![CDATA[以导入一个开源的脉动阵列为例 新建项目，选板型如下图所示，family选zynq-7000，package选clg-400，speed选-2，然后选最后一个，也就是xc7z020clg400-2 主界面中选择add sources 选择设计文件，导入src即可 这个地方搜索tcl run prj.tcl tcl文件包含了若干指令，可以完成设置模块和连线等操作 完成后点击左边open block…]]></summary>
         <content type="html"><![CDATA[<h2>快速启动一个可用的脉动阵列</h2>
 <p>以导入一个<a href="https://github.com/Buck008/Transformer-Accelerator-Based-on-FPGA">开源的脉动阵列</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/FPGA_start" target="_blank">https://atoposyz.github.io/posts/FPGA_start</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/FPGA_start" target="_blank">https://atoposyz.github.io/posts/notes/FPGA_start</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-10-08T21:54:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[观洛天依无限共鸣演唱会线下观演会有感]]></title>
         <id>https://atoposyz.github.io/posts/LuoTianyi_Concert2024</id>
-        <link href="https://atoposyz.github.io/posts/LuoTianyi_Concert2024"/>
+        <link href="https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024"/>
         <updated>2024-10-07T23:54:12.000Z</updated>
+        <summary type="html"><![CDATA[今天是看洛天依演唱会的线下观演会的日子，虽然我没有钱去上海看真正的演唱会，但12周年的录播，想在线下和大家一起看。我很害怕，害怕和不认识的同好说话，害怕看演唱会没有感觉，害怕自己对于洛天依的喜爱渐渐消失而不自知。中午肚子很痛，心想无论如何一定要先看完再去医院，但是洗完头打扮好出门后，却一点也不痛了。找影院找了很久，最后在群友的帮助下找到了。一位老师塞给我3个她自制的小卡片，影院的staff给我发周…]]></summary>
         <content type="html"><![CDATA[<p>![Image_1728313043275](<a href="https://github.com/atoposyz/picx-images-hosting/raw/master/Image_1728313043">https://github.com/atoposyz/picx-images-hosting/raw/master/Image_1728313043</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/LuoTianyi_Concert2024" target="_blank">https://atoposyz.github.io/posts/LuoTianyi_Concert2024</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024" target="_blank">https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-10-07T23:54:12.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[《四月是你的谎言》补番记录与观后感]]></title>
         <id>https://atoposyz.github.io/posts/YourLifeInApril</id>
-        <link href="https://atoposyz.github.io/posts/YourLifeInApril"/>
+        <link href="https://atoposyz.github.io/posts/records/YourLifeInApril"/>
         <updated>2024-09-03T22:26:00.000Z</updated>
+        <summary type="html"><![CDATA[以下记录中H为Hocriser，Y为笔者，部分聊天记录有删改与整理。 Y:看四谎不敢开弹幕 第一集还开弹幕来着 结果看op的时候感觉要被透光了 H:没事，主打感情渲染 大部分人应该都被透过 Y:我没被透 弹幕评论区都没看 结局是啥我也不知道 最多猜一个 在天降帮助下成功战胜心理阴影 偏王道热血吧 就是可能青梅有点惨 唉，体育生 现在要看第六集 H:还真是青梅体育生 才看6集 赶紧看 态度不端正…]]></summary>
         <content type="html"><![CDATA[<h2>观影记录（与HocRiser）</h2>
 <p>以下记录中<code>H</code>为Hocriser，<code>Y</code>为笔者，部分聊天记录有删改与整理。</p>
 <h3>1-5集</h3>
 <blockquote>
 <p>Y:看四谎不敢开弹幕<br>第一集还开弹</p>
 </blockquote>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/YourLifeInApril" target="_blank">https://atoposyz.github.io/posts/YourLifeInApril</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/records/YourLifeInApril" target="_blank">https://atoposyz.github.io/posts/records/YourLifeInApril</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-09-03T22:26:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[科研日记 2024.08.27]]></title>
         <id>https://atoposyz.github.io/posts/DiaryOfKeyan240827</id>
-        <link href="https://atoposyz.github.io/posts/DiaryOfKeyan240827"/>
+        <link href="https://atoposyz.github.io/posts/records/DiaryOfKeyan240827"/>
         <updated>2024-08-27T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本来是买了一个本子来写日记的，但上个学期写了那么几天日记，就再也没碰过那个本子了，现在想来，已经好几个月了。倘若再打开那个本子，中间空着的俩月的经历可补不完。 暑假里虽然每天都往计算机楼跑，也不是在做科研，而是在做我的blog。现在这个网站虽然和之前用的主题看起来一样，但是已经从Hexo换到了Valaxy。假如我当时没有选择这个主题，是不是也就没有换的必要了…]]></summary>
         <content type="html"><![CDATA[<p>本来是买了一个本子来写日记的，但上个学期写了那么几天日记，就再也没碰过那个本子了，现在想来，已经好几个月了。倘若再打开那个本子，中间空着的俩月的经历可补不完。</p>
 <p>暑假里虽然每天都往计算机楼跑，</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/DiaryOfKeyan240827" target="_blank">https://atoposyz.github.io/posts/DiaryOfKeyan240827</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/records/DiaryOfKeyan240827" target="_blank">https://atoposyz.github.io/posts/records/DiaryOfKeyan240827</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2024-08-27T23:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[2023动画年度盘点]]></title>
         <id>https://atoposyz.github.io/posts/anime2023</id>
-        <link href="https://atoposyz.github.io/posts/anime2023"/>
+        <link href="https://atoposyz.github.io/posts/anime/anime2023"/>
         <updated>2023-12-23T22:33:00.000Z</updated>
         <summary type="html"><![CDATA[今年的动画盘点！]]></summary>
         <content type="html"><![CDATA[<h3>动画盘点表</h3>
 <p><img src="https://github.com/atoposyz/picx-images-hosting/raw/master/image.8kzzfjw54t.webp" alt=""></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/anime2023" target="_blank">https://atoposyz.github.io/posts/anime2023</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/anime/anime2023" target="_blank">https://atoposyz.github.io/posts/anime/anime2023</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2023-12-23T22:33:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[参与项目]]></title>
         <id>https://atoposyz.github.io/posts/github</id>
-        <link href="https://atoposyz.github.io/posts/github"/>
+        <link href="https://atoposyz.github.io/posts/website/github"/>
         <updated>2023-07-10T09:53:33.000Z</updated>
+        <summary type="html"><![CDATA[炸飞机 微信小程序-电影购票平台(private) DSD-human motione prediction system DSD-嵌入式组 个人博客系统(private) c#横版避障小游戏]]></summary>
         <content type="html"><![CDATA[<p><a href="https://github.com/briocheKJ/BombPlane">炸飞机</a></p>
 <p><a href="https://github.com/OldCaptainWZJ/MovieApp">微信小程序-电影购票平台</a>(private)</p>
 <p><a href="https://github.com/michro/DSD/wiki">DSD-human motione prediction system</a></p>
 <p><a href="https://github.com/DSD-PIrates/DSD-PIrates.github.io">DSD-嵌入式组</a></p>
 <p><a href="https://github.com/GGN-2015/HocLog">个人博客系统</a>(private)</p>
 <p><a href="https://github.com/atoposyz/BlockDodge">c#横版避障小游戏</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/github" target="_blank">https://atoposyz.github.io/posts/github</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/website/github" target="_blank">https://atoposyz.github.io/posts/website/github</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2023-07-10T09:53:33.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[本网站的建站故事]]></title>
         <id>https://atoposyz.github.io/posts/website</id>
-        <link href="https://atoposyz.github.io/posts/website"/>
+        <link href="https://atoposyz.github.io/posts/website/website"/>
         <updated>2023-07-08T22:21:00.000Z</updated>
         <summary type="html"><![CDATA[本网站的前生今世。]]></summary>
         <content type="html"><![CDATA[<h2>前身</h2>
 <p>2023年在分布式软件开发（DSD）课中，我负责我组<strong>全部</strong>的小组网站建设，使用<code>Github Pages</code>几乎完全手写了一个静态博客网站，包括主页、文章列表页、文章详情页，</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/website" target="_blank">https://atoposyz.github.io/posts/website</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/website/website" target="_blank">https://atoposyz.github.io/posts/website/website</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2023-07-08T22:21:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Huffman-Zip]]></title>
         <id>https://atoposyz.github.io/posts/Huffman-Zip</id>
-        <link href="https://atoposyz.github.io/posts/Huffman-Zip"/>
+        <link href="https://atoposyz.github.io/posts/notes/Huffman-Zip"/>
         <updated>2021-07-25T22:37:41.000Z</updated>
         <content type="html"><![CDATA[<pre><code class="language-cpp">#include &lt;cstdio&gt;
 #include &lt;cstring&gt;
 #include &lt;string&gt;
 #include &lt;queue&gt;
 #include &lt;vect</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Huffman-Zip" target="_blank">https://atoposyz.github.io/posts/Huffman-Zip</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/Huffman-Zip" target="_blank">https://atoposyz.github.io/posts/notes/Huffman-Zip</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2021-07-25T22:37:41.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[上机实验二解题报告]]></title>
         <id>https://atoposyz.github.io/posts/Lab-Report-2</id>
-        <link href="https://atoposyz.github.io/posts/Lab-Report-2"/>
+        <link href="https://atoposyz.github.io/posts/solutions/Lab-Report-2"/>
         <updated>2021-04-23T13:49:25.000Z</updated>
+        <summary type="html"><![CDATA[根据递推公式求 $f(n)$ 本题需要多次查询数列项的值，因此不能每次从头开始查询，这会大大浪费时间 本题我在递归求解的过程中，将查询过的值存起来。当下一次需要这个值时可以直接调用，而不是递归求解。 此处因为查询的值在 $int$ 范围内，$num$ 数组存不下，所以我手动限制在了 $1e6$ 左右，不过很明显，数据并没有达到这么大，不然就会爆栈了 使用三元组计算两矩阵之差…]]></summary>
         <content type="html"><![CDATA[<h1>上机实验二解题报告</h1>
 <h2>T1数列查询</h2>
 <blockquote>
@@ -444,259 +476,242 @@
 </blockquote>
 <p>本题需要多次查询数列项的值，因此不能每次从头开始查询，这会大大浪费时间</p>
 <p>本题我在递归求解的过程</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Lab-Report-2" target="_blank">https://atoposyz.github.io/posts/Lab-Report-2</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/solutions/Lab-Report-2" target="_blank">https://atoposyz.github.io/posts/solutions/Lab-Report-2</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2021-04-23T13:49:25.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[第七讲 宋词：婉约之曲与豪放之声]]></title>
         <id>https://atoposyz.github.io/posts/College-Literature</id>
-        <link href="https://atoposyz.github.io/posts/College-Literature"/>
+        <link href="https://atoposyz.github.io/posts/notes/College-Literature"/>
         <updated>2020-11-30T18:17:00.000Z</updated>
-        <content type="html"><![CDATA[<h1>刘永</h1>
+        <summary type="html"><![CDATA[东南形胜，三吴都会，钱塘自古繁华。烟柳画桥，风帘翠幕，参差十万人家。云树绕堤沙，怒涛卷霜雪，天堑无涯。市列珠玑，户盈罗绮，竞豪奢。 重湖叠巘清嘉，有三秋桂子，十里荷花。羌管弄晴，菱歌泛夜，嬉嬉钓叟莲娃。千骑拥高牙，乘醉听箫鼓，吟赏烟霞。异日图将好景，归去凤池夸。 黄金榜上，偶失龙头望。明代暂遗贤，如何向。未遂风云便，争不恣狂荡。何须论得丧？才子词人，自是白衣卿相。…]]></summary>
+        <content type="html"><![CDATA[<h1>柳永</h1>
 <h2>望海潮</h2>
 <blockquote>
 <p>东南形胜，三吴都会，钱塘自古繁华。烟柳画桥，风帘翠幕，参差十万人家。云树绕堤沙，怒涛卷霜雪，天堑无涯。市列珠玑，户盈罗绮，竞豪奢。<br>
 重湖叠巘清嘉，有三</p>
 </blockquote>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/College-Literature" target="_blank">https://atoposyz.github.io/posts/College-Literature</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/College-Literature" target="_blank">https://atoposyz.github.io/posts/notes/College-Literature</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2020-11-30T18:17:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[P2024 食物链]]></title>
         <id>https://atoposyz.github.io/posts/Solution-P2024</id>
-        <link href="https://atoposyz.github.io/posts/Solution-P2024"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Solution-P2024"/>
         <updated>2019-11-13T18:27:00.000Z</updated>
         <content type="html"><![CDATA[<pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;cstdio&gt;
 #include &lt;cstring&gt;
 #include &lt;cmath&gt;
 #include &lt;cs</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Solution-P2024" target="_blank">https://atoposyz.github.io/posts/Solution-P2024</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P2024" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P2024</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-13T18:27:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[11.13模拟赛总结]]></title>
         <id>https://atoposyz.github.io/posts/11.13-Simulation-Contest-Summary</id>
-        <link href="https://atoposyz.github.io/posts/11.13-Simulation-Contest-Summary"/>
+        <link href="https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary"/>
         <updated>2019-11-13T10:56:17.000Z</updated>
+        <summary type="html"><![CDATA[初读试题，第一题曾经做过，是一个小模拟，第二题的子任务十分有做头，第三题的问题描述很好看，部分分给得眼花缭乱，给人一种“云深不知处”的感觉，令人无从下手，叹息连连。 模拟，还好做，殊不知这是暴风雨前的宁静 T2给的子任务让人有一种很想做下去的欲望，没想到越做越不能自拔，第一次打了200+行数的代码，颇有一种要把所有的子任务A了的感觉 幸亏第五个子任务不会了，不然就停不下来了…]]></summary>
         <content type="html"><![CDATA[<h1>论2016NOIP对我的打击</h1>
 <h2>时间分配</h2>
 <p>初读试题，第一题曾经做过，是一个小模拟，第二题的子任务十分有做头，第三题的问题描述很好看，部分分给得眼花缭乱，给人一种“云深不知处”的</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/11.13-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/11.13-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-13T10:56:17.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[11.12模拟赛总结]]></title>
         <id>https://atoposyz.github.io/posts/11.12-Simulation-Contest-Summary</id>
-        <link href="https://atoposyz.github.io/posts/11.12-Simulation-Contest-Summary"/>
+        <link href="https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary"/>
         <updated>2019-11-12T17:20:03.000Z</updated>
+        <summary type="html"><![CDATA[略读三道题目，T1是之前做过的题目，也基本忘得差不多了，T2是关于字符串的问题，大概好几个月没碰到这种题了，T3是树上的问题，难度较大 因此决定前一个小时做T1和对拍，再一个小时搞T2，搞不动就拿部分分，剩下一小时十分钟搞T3，最后二十分钟检查 本题因为要保证最小值最大，应使用二分 对跳跃距离二分，check移走的岩石 问题…]]></summary>
         <content type="html"><![CDATA[<h2>时间分配</h2>
 <p>略读三道题目，T1是之前做过的题目，也基本忘得差不多了，T2是关于字符串的问题，大概好几个月没碰到这种题了，T3是树上的问题，难度较大</p>
 <p>因此决定前一个小时做T1和对拍，</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/11.12-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/11.12-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-12T17:20:03.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[题解 P2661 【信息传递】]]></title>
         <id>https://atoposyz.github.io/posts/Solution-P2661</id>
-        <link href="https://atoposyz.github.io/posts/Solution-P2661"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Solution-P2661"/>
         <updated>2019-11-12T07:09:11.000Z</updated>
+        <summary type="html"><![CDATA[这里给大家介绍一种奇怪的做法，为什么奇怪呢，因为这玩意儿又不像并查集，又不像拓扑序 （其实是我模拟赛的时候先想的拓扑序，又想的并查集，然后一步步改成了现在这个样子） 首先，我们通过题目，发现这是一个有向非联通图，且每个点有且仅有一条出边。 其次，答案只会存在于以下两种情况中 图一 图二 一般我们使用拓扑序时，是要从入度为 $0$ 的点开始遍历，但是显然下面这张图不会被遍历到，那如果从入度为 $1$…]]></summary>
         <content type="html"><![CDATA[<p>这里给大家介绍一种奇怪的做法，为什么奇怪呢，因为这玩意儿又不像并查集，又不像拓扑序</p>
 <p>（<s>其实是我模拟赛的时候先想的拓扑序，又想的并查集，然后一步步改成了现在这个样子</s>）</p>
 <h2>思路</h2>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Solution-P2661" target="_blank">https://atoposyz.github.io/posts/Solution-P2661</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P2661" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P2661</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-12T07:09:11.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[11.11模拟赛总结]]></title>
         <id>https://atoposyz.github.io/posts/11.11-Simulation-Contest-Summary</id>
-        <link href="https://atoposyz.github.io/posts/11.11-Simulation-Contest-Summary"/>
+        <link href="https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary"/>
         <updated>2019-11-11T17:17:19.000Z</updated>
+        <summary type="html"><![CDATA[博客园 初步读题，T1做过，T2一看是个图，但不是最小生成树或者最短路问题，看起来比较简单，T3大模拟，那就先做完T1T2剩下的时间搞T3 一个简单模拟，之前也当过例题讲过，比较简单 在纸上稍微画了画，一个点只有一个出边，而且有解的图只有以下两种 所以考虑先从入读为0的点遍历，遍历完了之后再从入度为1的点遍历，取最小值就好了 一开始打了 $O(n^2)$…]]></summary>
         <content type="html"><![CDATA[<h1>这篇文章又名斗地主战记</h1>
 <p><a href="https://www.cnblogs.com/xuanfly/p/11836858.html">博客园</a></p>
 <h2>时间分配</h2>
 <p>初步读题，T1做过，T2一看</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/11.11-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/11.11-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-11T17:17:19.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[11.9模拟赛总结]]></title>
         <id>https://atoposyz.github.io/posts/11.9-Simulation-Contest-Summary</id>
-        <link href="https://atoposyz.github.io/posts/11.9-Simulation-Contest-Summary"/>
+        <link href="https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary"/>
         <updated>2019-11-09T14:40:45.000Z</updated>
+        <summary type="html"><![CDATA[首先略读了三道题，发现二三题还有做过的感觉，但是基本忘记怎么做了，第二题只记得“逆序对”三个字，第三题只隐隐约约地感觉自己做过。于是决定先做第一题，再试着做做第二题，第三题准备拿取部分分 读完题目，总有冥冥的感觉指引着我（学数论学疯了），这很有可能是个数论题 0到n绕成一个圈，明显是取模操作，$10^k$ 次操作,$0<k<10^9$，明显是快速幂 大概手一推，求出公式 $$…]]></summary>
         <content type="html"><![CDATA[<h1>11.9模拟赛总结</h1>
 <h3><a href="https://www.cnblogs.com/xuanfly/p/11825767.html">博客园</a></h3>
 <h2>做题思路</h2>
 <p>首先略读了三道题，发</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/11.9-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/11.9-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-09T14:40:45.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[扩展欧几里得（exgcd模板）]]></title>
         <id>https://atoposyz.github.io/posts/exgcd</id>
-        <link href="https://atoposyz.github.io/posts/exgcd"/>
+        <link href="https://atoposyz.github.io/posts/high-school/exgcd"/>
         <updated>2019-11-08T21:54:00.000Z</updated>
         <content type="html"><![CDATA[<h2><a href="https://www.luogu.org/problem/P1082">洛谷P1082</a></h2>
 <h1>Code</h1>
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/exgcd" target="_blank">https://atoposyz.github.io/posts/exgcd</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/exgcd" target="_blank">https://atoposyz.github.io/posts/high-school/exgcd</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-08T21:54:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[发糖果（拓扑排序模板）]]></title>
         <id>https://atoposyz.github.io/posts/Distributing-Candies</id>
-        <link href="https://atoposyz.github.io/posts/Distributing-Candies"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Distributing-Candies"/>
         <updated>2019-11-08T21:51:00.000Z</updated>
+        <summary type="html"><![CDATA[#发糖果 打成]]></summary>
         <content type="html"><![CDATA[<p>#<a href="http://oj.ipoweru.cn/problem/23300">发糖果</a></p>
 <h2>Code</h2>
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;cs</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Distributing-Candies" target="_blank">https://atoposyz.github.io/posts/Distributing-Candies</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Distributing-Candies" target="_blank">https://atoposyz.github.io/posts/high-school/Distributing-Candies</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-08T21:51:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[高斯消元]]></title>
         <id>https://atoposyz.github.io/posts/Gaussian-Elimination</id>
-        <link href="https://atoposyz.github.io/posts/Gaussian-Elimination"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Gaussian-Elimination"/>
         <updated>2019-11-08T09:09:48.000Z</updated>
+        <summary type="html"><![CDATA[消元法是将方程组中的一方程的未知数用含有另一未知数的代数式表示，并将其带入到另一方程中，这就消去了一未知数，得到一解；或将方程组中的一方程倍乘某个常数加到另外一方程中去，也可达到消去一未知数的母的。消元法主要用于二元一次方程组的求解。 例一：利用消元法求解二元一次线性方程组： $$ \begin{aligned} 4x+y & =100 \ x-y&=100 \ \end{aligned} $$…]]></summary>
         <content type="html"><![CDATA[<h1>消元法及高斯消元法思想</h1>
 <h2>消元法说明</h2>
 <p>消元法是将方程组中的一方程的未知数用含有另一未知数的代数式表示，并将其带入到另一方程中，这就消去了一未知数，得到一解；或将方程组中的一方程</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Gaussian-Elimination" target="_blank">https://atoposyz.github.io/posts/Gaussian-Elimination</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Gaussian-Elimination" target="_blank">https://atoposyz.github.io/posts/high-school/Gaussian-Elimination</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-08T09:09:48.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[又一次求助]]></title>
         <id>https://atoposyz.github.io/posts/Another-Request</id>
-        <link href="https://atoposyz.github.io/posts/Another-Request"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Another-Request"/>
         <updated>2019-11-08T08:35:32.000Z</updated>
+        <summary type="html"><![CDATA[&]]></summary>
         <content type="html"><![CDATA[<h2>被两位大佬帮忙的感觉</h2>
 <p><img src="https://cdn.luogu.com.cn/upload/image_hosting/8h72b5cc.png" alt=""></p>
 <p>&amp;</p>
 <p>![](https</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Another-Request" target="_blank">https://atoposyz.github.io/posts/Another-Request</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Another-Request" target="_blank">https://atoposyz.github.io/posts/high-school/Another-Request</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-08T08:35:32.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[关于我]]></title>
         <id>https://atoposyz.github.io/posts/aboutme</id>
-        <link href="https://atoposyz.github.io/posts/aboutme"/>
+        <link href="https://atoposyz.github.io/posts/high-school/aboutme"/>
         <updated>2019-11-08T06:16:00.000Z</updated>
+        <summary type="html"><![CDATA[一枚濒临退役的身坚志残的高三自闭选手。 喜欢二次元，喜欢中文VOCALOID. 平常给他人带来的印象是傻（某班长评）和总是在笑 千万不要问18级的学长学姐关于我的其它信息，别信。 哦对了如果你是19级以后的，那么我肯定是 $AFO$ 了（$Away\;From\;OI$）,简单说一下下阶段的动态吧…]]></summary>
         <content type="html"><![CDATA[<p>一枚濒临退役的身坚志残的高三自闭选手。</p>
 <p>喜欢二次元，喜欢中文VOCALOID.</p>
 <blockquote>
 <p>平常给他人带来的印象是傻（某班长评）和总是在笑</p>
 </blockquote>
 <p>千万不要问18级的学长学姐关于我的</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/aboutme" target="_blank">https://atoposyz.github.io/posts/aboutme</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/aboutme" target="_blank">https://atoposyz.github.io/posts/high-school/aboutme</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-08T06:16:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[全概率公式]]></title>
         <id>https://atoposyz.github.io/posts/Total-Probability-Theorem</id>
-        <link href="https://atoposyz.github.io/posts/Total-Probability-Theorem"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem"/>
         <updated>2019-11-07T17:24:01.000Z</updated>
+        <summary type="html"><![CDATA[先举个例子，小张从家到公司上班总共有三条路可以直达（如下图），但是每条路每天拥堵的可能性不太一样，由于路的远近不同，选择每条路的概率如下： $P(L_1)=0.5,P(L_2)=0.3,P(L_3)=0.2$]]></summary>
         <content type="html"><![CDATA[<h2>引例</h2>
 <p>先举个例子，小张从家到公司上班总共有三条路可以直达（如下图），但是每条路每天拥堵的可能性不太一样，由于路的远近不同，选择每条路的概率如下：</p>
 <p>$P(L_1)=0.5,P(L_2)=0.3,P(L_3)=0.2$</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Total-Probability-Theorem" target="_blank">https://atoposyz.github.io/posts/Total-Probability-Theorem</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem" target="_blank">https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-07T17:24:01.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Xuan_Fly Loves Math]]></title>
         <id>https://atoposyz.github.io/posts/Xuan-Fly-Loves-Math</id>
-        <link href="https://atoposyz.github.io/posts/Xuan-Fly-Loves-Math"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math"/>
         <updated>2019-11-05T18:47:11.000Z</updated>
+        <summary type="html"><![CDATA[标程如下： 来自：$\mathcal{FYQ}$ 另有本人的程序： 请自主选择好理解的程序阅读]]></summary>
         <content type="html"><![CDATA[<p>标程如下：</p>
 <pre><code class="language-cpp">#include&lt;bits/stdc++.h&gt;
 #define ll long long
 using namespace std;
 ll a,b;
 doubl</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Xuan-Fly-Loves-Math" target="_blank">https://atoposyz.github.io/posts/Xuan-Fly-Loves-Math</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math" target="_blank">https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-05T18:47:11.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Pollar Rho算法]]></title>
         <id>https://atoposyz.github.io/posts/Pollard-Rho-Algorithm</id>
-        <link href="https://atoposyz.github.io/posts/Pollard-Rho-Algorithm"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm"/>
         <updated>2019-11-03T18:41:10.000Z</updated>
+        <summary type="html"><![CDATA[## 算法简介 ## 算法流程]]></summary>
         <content type="html"><![CDATA[<h1>Pollar Rho算法</h1>
 <ul>
 <li>
@@ -704,19 +719,18 @@ doubl</code></pre>
 </li>
 </ul>
 <p>![QQ截图20191103183659.png](<a href="https://i.loli.net/2019/11/03/d7QX3ihSUON">https://i.loli.net/2019/11/03/d7QX3ihSUON</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Pollard-Rho-Algorithm" target="_blank">https://atoposyz.github.io/posts/Pollard-Rho-Algorithm</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm" target="_blank">https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-03T18:41:10.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[解方程]]></title>
         <id>https://atoposyz.github.io/posts/Solving-Equations</id>
-        <link href="https://atoposyz.github.io/posts/Solving-Equations"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Solving-Equations"/>
         <updated>2019-11-03T06:25:45.000Z</updated>
+        <summary type="html"><![CDATA[## 前置知识 对于一个 $x$ 和模数 $p$，我们设 $x=kp+b$，则 $x≡b\,(\mod p)$，同时 $f(x)≡f(b)\,(\mod p)$ . 因此，我们得出如下结论： 在模p的情况下，$f(x)=0$ 的必要条件是 $f(x \mod p)=0$. 在模数足够大或者对多个数取模的情况下，若 $f(x \mod p)=0$， 则 $f(x)=0$…]]></summary>
         <content type="html"><![CDATA[<h1><a href="https://www.luogu.org/problem/P2312">P2312 解方程</a></h1>
 <ul>
 <li>
@@ -726,279 +740,260 @@ doubl</code></pre>
 <ol>
 <li>对于一个 $x$ 和模数 $p$，我们设 $x=k</li>
 </ol>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Solving-Equations" target="_blank">https://atoposyz.github.io/posts/Solving-Equations</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solving-Equations" target="_blank">https://atoposyz.github.io/posts/high-school/Solving-Equations</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-03T06:25:45.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[秦九韶算法]]></title>
         <id>https://atoposyz.github.io/posts/Horner-Algorithm</id>
-        <link href="https://atoposyz.github.io/posts/Horner-Algorithm"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Horner-Algorithm"/>
         <updated>2019-11-01T21:54:15.000Z</updated>
+        <summary type="html"><![CDATA[实例： 解方程]]></summary>
         <content type="html"><![CDATA[<pre><code class="language-cpp">#include&lt;bits/stdc++.h&gt;
 #define N 1001
 using namespace std;
 int n,x,a[N],mod;
 int main</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Horner-Algorithm" target="_blank">https://atoposyz.github.io/posts/Horner-Algorithm</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Horner-Algorithm" target="_blank">https://atoposyz.github.io/posts/high-school/Horner-Algorithm</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-11-01T21:54:15.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[LaTeX 字体语法总结]]></title>
         <id>https://atoposyz.github.io/posts/LaTeX-Font-Syntax-Summary</id>
-        <link href="https://atoposyz.github.io/posts/LaTeX-Font-Syntax-Summary"/>
+        <link href="https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary"/>
         <updated>2019-10-31T06:27:53.000Z</updated>
+        <summary type="html"><![CDATA[$\mathcal{Using}$ $\color{purple}\LaTeX$ \mathfrak{} $\mathfrak{mathfrak1234}$ \mathrm{} $\mathrm{mathrm1234}$ \mathcal{} $\mathcal{mathcal1234}$ \mathbb{}(大写字母和小写k) $\mathbb{MATHBBk123456}$ \mathit{}]]></summary>
         <content type="html"><![CDATA[<p>$\mathcal{Using}$ $\color{purple}\LaTeX$</p>
 <p>\mathfrak{}</p>
 <p>$\mathfrak{mathfrak1234}$</p>
 <p>\mathrm{}</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/LaTeX-Font-Syntax-Summary" target="_blank">https://atoposyz.github.io/posts/LaTeX-Font-Syntax-Summary</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-31T06:27:53.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[模板练习]]></title>
         <id>https://atoposyz.github.io/posts/Template-Practice</id>
-        <link href="https://atoposyz.github.io/posts/Template-Practice"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Template-Practice"/>
         <updated>2019-10-30T19:38:34.000Z</updated>
+        <summary type="html"><![CDATA[打成]]></summary>
         <content type="html"><![CDATA[<p><img src="https://cdn.luogu.com.cn/upload/image_hosting/v8msk1oq.png" alt=""></p>
 <h2>拓扑排序</h2>
 <h3>[发糖果](<a href="http://oj">http://oj</a>.</h3>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Template-Practice" target="_blank">https://atoposyz.github.io/posts/Template-Practice</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Template-Practice" target="_blank">https://atoposyz.github.io/posts/high-school/Template-Practice</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-30T19:38:34.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[模拟赛总结]]></title>
         <id>https://atoposyz.github.io/posts/Simulation-Contest-Summary</id>
-        <link href="https://atoposyz.github.io/posts/Simulation-Contest-Summary"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary"/>
         <updated>2019-10-30T17:34:52.000Z</updated>
+        <summary type="html"><![CDATA[$\color{navy}{written}$ $\color{navy}{with}$ $\LaTeX $ $\&$ $ \mathcal{Markdown}$ 一看就知道是个模拟题，直接按照题意模拟，而且数据范围不大，模拟可行，$\color{green}{A}$了 当时还没有背过图上的算法，就向先暴力，至少拿 $30$ 分再说 使用 $DFS$ 遍历，每遍历到一个点，来两个…]]></summary>
         <content type="html"><![CDATA[<h2>$\mathcal{XuanFly's}$ 模拟赛总结</h2>
 <p>$\color{navy}{written}$ $\color{navy}{with}$ $\LaTeX $ $&amp;$ $ \m</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-30T17:34:52.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Apple Tree 2]]></title>
         <id>https://atoposyz.github.io/posts/apple-tree-2</id>
-        <link href="https://atoposyz.github.io/posts/apple-tree-2"/>
+        <link href="https://atoposyz.github.io/posts/high-school/apple-tree-2"/>
         <updated>2019-10-07T20:21:57.000Z</updated>
+        <summary type="html"><![CDATA[有一颗 $n$ 个节点的苹果树，最初每个节点上都有 $1$ 个苹果，并且每个节点在操作的过程中只会处在有 $1$ 个苹果和没有苹果两种状态之一。 有 $m$ 个操作，操作分为三种： 发动丰收魔法：令节点 $u$ 为根的子树中所有没有苹果的节点全部长出 个苹果。 摘下苹果吃：令节点 $u$ 为根的子树中所有有苹果的节点的苹果全部消失。 统计苹果个数：统计节点 $u$ 为根的子树中苹果的个数。…]]></summary>
         <content type="html"><![CDATA[<h2>题目描述</h2>
 <p>有一颗 $n$ 个节点的苹果树，最初每个节点上都有 $1$ 个苹果，并且每个节点在操作的过程中只会处在有 $1$ 个苹果和没有苹果两种状态之一。</p>
 <p>有 $m$ 个操作，操作分</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/apple-tree-2" target="_blank">https://atoposyz.github.io/posts/apple-tree-2</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/apple-tree-2" target="_blank">https://atoposyz.github.io/posts/high-school/apple-tree-2</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-07T20:21:57.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[线段树与树状数组]]></title>
         <id>https://atoposyz.github.io/posts/Segment-Tree-and-Fenwick-Tree</id>
-        <link href="https://atoposyz.github.io/posts/Segment-Tree-and-Fenwick-Tree"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree"/>
         <updated>2019-10-06T22:08:50.000Z</updated>
         <content type="html"><![CDATA[<h1><a href="https://www.luogu.org/problem/P3372">【模板】线段树 1</a></h1>
 <h2>区间加法+求和</h2>
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #incl</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Segment-Tree-and-Fenwick-Tree" target="_blank">https://atoposyz.github.io/posts/Segment-Tree-and-Fenwick-Tree</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree" target="_blank">https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-06T22:08:50.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[ST表]]></title>
         <id>https://atoposyz.github.io/posts/ST-Table</id>
-        <link href="https://atoposyz.github.io/posts/ST-Table"/>
+        <link href="https://atoposyz.github.io/posts/high-school/ST-Table"/>
         <updated>2019-10-03T10:14:22.000Z</updated>
+        <summary type="html"><![CDATA[一开始你有一个空序列，和 $m$ 个操作，每个操作为以下三种之一： I $x$, 在序列尾部插入一个数 $x$ （$0 < x \leq 10^6$）。 Q $l r$，询问区间 $[l , r]$ 的最小值，保证区间合法。 D ，删除序列尾部的数，保证删除时序列不为空。 输入共 $m + 1$ 行。 第一行，一个正整数 $m$（$m \leq 5× 10^5$）。 接下来 $m$…]]></summary>
         <content type="html"><![CDATA[<h1>对数组操作</h1>
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;cstdio&gt;
 #include &lt;cstring&gt;
 #include &lt;cmath&gt;
 #</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/ST-Table" target="_blank">https://atoposyz.github.io/posts/ST-Table</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/ST-Table" target="_blank">https://atoposyz.github.io/posts/high-school/ST-Table</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-03T10:14:22.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[疾病管理]]></title>
         <id>https://atoposyz.github.io/posts/Disease-Manangement</id>
-        <link href="https://atoposyz.github.io/posts/Disease-Manangement"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Disease-Manangement"/>
         <updated>2019-10-02T16:52:42.000Z</updated>
+        <summary type="html"><![CDATA[有 $N$ 头牛，它们可能患有 $D$ 种病，现在从这些牛中选出若干头来，但选出来的牛患病的集合中不过超过 $K$ 种病。 输入格式 从标准输入读入数据。 第一行输入三个正整数 $N(N \leq 1000)$、$D(D \leq 15)$和$ K(K \leq D)$。 接下来 $N$ 行，每行先输入一个整数 $a_i (a_i \leq D)$，然后输入 $D$ 个正整数 $b_{ij}…]]></summary>
         <content type="html"><![CDATA[<h1><a href="http://oj.ipoweru.cn/problem/24112">Disease Manangement 疾病管理</a></h1>
 <h2>题面如下</h2>
 <p>有 $N$ 头牛，它们可能患有 $D$</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Disease-Manangement" target="_blank">https://atoposyz.github.io/posts/Disease-Manangement</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Disease-Manangement" target="_blank">https://atoposyz.github.io/posts/high-school/Disease-Manangement</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-10-02T16:52:42.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[错误集锦]]></title>
         <id>https://atoposyz.github.io/posts/Common-Mistakes</id>
-        <link href="https://atoposyz.github.io/posts/Common-Mistakes"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Common-Mistakes"/>
         <updated>2019-09-12T21:24:26.000Z</updated>
+        <summary type="html"><![CDATA[误打成 e[200005]少打了一个 0 对于 50% 的数据， $n \le 10 , m \le 45$。 对于 100% 的数据， $n \le 100 , m \le 4500$ ，任意一条边的权值 c 是正整数且 $1 \leqslant c \leqslant 1000$ 。 所有数据中保证给出的无向图连通，且任意两个结点之间的最短路径数目不超过 $10^{10}$。…]]></summary>
         <content type="html"><![CDATA[<h1><a href="http://oj.ipoweru.cn/problem/23300">发糖果</a></h1>
 <pre><code class="language-cpp">	while(hd &lt; tail) {
 		int u = q[hd++];
-</code></pre>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Common-Mistakes" target="_blank">https://atoposyz.github.io/posts/Common-Mistakes</a> 阅读全文。</p>]]></content>
+		</code></pre>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Common-Mistakes" target="_blank">https://atoposyz.github.io/posts/high-school/Common-Mistakes</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-09-12T21:24:26.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[题解链接 使用 Ctrl + F 查找]]></title>
         <id>https://atoposyz.github.io/posts/Solution-Link</id>
-        <link href="https://atoposyz.github.io/posts/Solution-Link"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Solution-Link"/>
         <updated>2019-08-31T11:52:58.000Z</updated>
+        <summary type="html"><![CDATA[加权并查集 线段树 树状数组（并查集优化） 简化]]></summary>
         <content type="html"><![CDATA[<h1><a href="https://www.luogu.org/blog/XTZORZ/solution-p2024">P2024 [NOI2001]食物链</a></h1>
 <ul>
 <li>加权并查集</li>
 </ul>
 <h1>[P4198 楼房</h1>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Solution-Link" target="_blank">https://atoposyz.github.io/posts/Solution-Link</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-Link" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-Link</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-31T11:52:58.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[题解 P4155 【[SCOI2015]国旗计划】]]></title>
         <id>https://atoposyz.github.io/posts/Solution-P4155</id>
-        <link href="https://atoposyz.github.io/posts/Solution-P4155"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Solution-P4155"/>
         <updated>2019-08-30T11:38:08.000Z</updated>
+        <summary type="html"><![CDATA[被老师布置作业的我（蒟蒻）无助地翻开题解，只见大佬们又是template又是namespace的，看得我一脸懵，被迫学习了一篇CSDN的题解，现说一说些微的体会来加深自己的印象 本文灵感来自于CSDN @jerome_wei 首先环上的问题我们一般改成链来做，其主要方法是输入完数据后再复制一遍加到原数组后面 另外我们使用struct定义每个士兵的编号以及奔袭区间 关于上文中的sort…]]></summary>
         <content type="html"><![CDATA[<p>被老师布置作业的我（蒟蒻）无助地翻开题解，只见大佬们又是<code>template</code>又是<code>namespace</code>的，看得我一脸懵，被迫学习了一篇<code>CSDN</code>的题解，现说一说些微的体会来加深<s>自己的</s>印象</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Solution-P4155" target="_blank">https://atoposyz.github.io/posts/Solution-P4155</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P4155" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P4155</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-30T11:38:08.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[树的遍历——DFS与BFS]]></title>
         <id>https://atoposyz.github.io/posts/Tree-Traversal-DFS-and-BFS</id>
-        <link href="https://atoposyz.github.io/posts/Tree-Traversal-DFS-and-BFS"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS"/>
         <updated>2019-08-28T16:45:21.000Z</updated>
+        <summary type="html"><![CDATA[给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 DFS 与一次 BFS。 从标准输入读入数据。 第一行输入一个正整数 $n$（$1 \leq n \leq 200000$），代表这棵树的节点数目。 接下来 $ n-1 $ 行（行编号从 $ 1 $ 至 $ n-1 $），第 $i$ 行输入一个正整数 $ a_i $（$ 0…]]></summary>
         <content type="html"><![CDATA[<h2>A.树的遍历</h2>
 <h3>题目描述</h3>
 <p>给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 <strong>DFS</strong> 与一次 *</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Tree-Traversal-DFS-and-BFS" target="_blank">https://atoposyz.github.io/posts/Tree-Traversal-DFS-and-BFS</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS" target="_blank">https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-28T16:45:21.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[背包问题]]></title>
         <id>https://atoposyz.github.io/posts/Knapsack-Problem</id>
-        <link href="https://atoposyz.github.io/posts/Knapsack-Problem"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Knapsack-Problem"/>
         <updated>2019-08-27T19:16:24.000Z</updated>
+        <summary type="html"><![CDATA[题目描述 Description 你有一个容量为 $M$ 的背包，和 $N$ 种物品。 每种物品都有三个属性，$v_i,w_i,c_i$，分别表示这种物品的体积、价值和件数。 你的任务是，从这些所给物品中，选出若干件，其体积之和不能超过背包容量，并且使所选物品的权值的和最大。 输入描述 Input Description 第一行两个整数$N,M$ 接下来 $N$…]]></summary>
         <content type="html"><![CDATA[<h2><a href="http://codevs.cn/problem/5429/">多重背包</a></h2>
 <p><strong>题目描述 Description</strong></p>
 <p>你有一个容量为 $M$ 的背包，和 $N$ 种物品。</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Knapsack-Problem" target="_blank">https://atoposyz.github.io/posts/Knapsack-Problem</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Knapsack-Problem" target="_blank">https://atoposyz.github.io/posts/high-school/Knapsack-Problem</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-27T19:16:24.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[我继续吃柠檬]]></title>
         <id>https://atoposyz.github.io/posts/Keep-Eating-Lemons</id>
-        <link href="https://atoposyz.github.io/posts/Keep-Eating-Lemons"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons"/>
         <updated>2019-08-27T17:42:41.000Z</updated>
+        <summary type="html"><![CDATA[————二维偏序 柠檬树上有 n 颗柠檬，编号从 1 到 n，每一颗柠檬都具有美感 $a_i$ 和酸度 $b_i$ 两个属性。 现在我想从树上摘柠檬吃，设每颗柠檬能带给我的快乐值为 $e_i$，$e_i$ 等于除了柠檬 i 自身以外，美感和酸度均不大于柠檬 i 的柠檬数量，即： $e_i=\sum_j1$，其中 $1\leq j \leq n$ 且 $i \neq j$ 且 $a_j \leq…]]></summary>
         <content type="html"><![CDATA[<h2><a href="http://oj.ipoweru.cn/problem/22606">#22606. 我继续吃柠檬</a></h2>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Keep-Eating-Lemons" target="_blank">https://atoposyz.github.io/posts/Keep-Eating-Lemons</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons" target="_blank">https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-27T17:42:41.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[_rqy's Code Style for OI]]></title>
         <id>https://atoposyz.github.io/posts/RQYsCodeStyle4OI</id>
-        <link href="https://atoposyz.github.io/posts/RQYsCodeStyle4OI"/>
+        <link href="https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI"/>
         <updated>2019-08-26T21:09:05.000Z</updated>
+        <summary type="html"><![CDATA[原文 _rqy's Code Style for OI 本文介绍 的OI中的代码规范。其来源主要为 的长期积累及参考 代码规范、 的规范。 Inspired by Menci’s Code Sytle for OI]]></summary>
         <content type="html"><![CDATA[<p><a href="https://rqy.moe/uncategorized/rqy-s-Code-Style-for-OI/">原文 _rqy's Code Style for OI</a></p>
 <p>本文介绍<code>_rqy</code>的OI中的代码规范。其来源主要为<code>_rqy</code>的长期积累及参考<code>Google</code>代码规范、<code>Menci</code>的规范。</p>
 <p>Inspired by <a href="https://oi.men.ci/code-style-oi/">Menci’s Code Sytle for OI</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/RQYsCodeStyle4OI" target="_blank">https://atoposyz.github.io/posts/RQYsCodeStyle4OI</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI" target="_blank">https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-26T21:09:05.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[最大矩形面积]]></title>
         <id>https://atoposyz.github.io/posts/Maximal-Rectangle-Area</id>
-        <link href="https://atoposyz.github.io/posts/Maximal-Rectangle-Area"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area"/>
         <updated>2019-08-26T14:44:50.000Z</updated>
+        <summary type="html"><![CDATA[题目描述 给出一个柱形统计图，图中有n个项目，它的每个项目的宽度是1， 高度为$h_i$。 求这个柱形图中的最大面积的长方形。 输入格式 从标准输入读入数据。 输入共两行。 第一行一个正整数 $n(\leq 10^6)$。 第二行 $n$ 个正整数，第 $i$ 个数为 $h_i$（$\leq10^6$） ，两个数之间用空格隔开。 输出格式 输出到标准输出。 输出一行，一个数，表示答案。 样例输入…]]></summary>
         <content type="html"><![CDATA[<h2><a href="http://oj.ipoweru.cn/problem/22510">最大矩形面积</a></h2>
 <p>题目描述<br>
 给出一个柱形统计图，图中有n个项目，它的每个项目的宽度是1， 高度为$h_i$。</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Maximal-Rectangle-Area" target="_blank">https://atoposyz.github.io/posts/Maximal-Rectangle-Area</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area" target="_blank">https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-26T14:44:50.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[OI旅程]]></title>
         <id>https://atoposyz.github.io/posts/OItravel</id>
-        <link href="https://atoposyz.github.io/posts/OItravel"/>
+        <link href="https://atoposyz.github.io/posts/high-school/OItravel"/>
         <updated>2019-08-22T21:32:22.000Z</updated>
         <summary type="html"><![CDATA[我的OI之旅。]]></summary>
         <content type="html"><![CDATA[<p>2019.7.29 21:05</p>
@@ -1006,48 +1001,44 @@ int main</code></pre>
 <hr>
 <p>2019.8.19 21:09</p>
 <p>![艰难的一步](<a href="https://cdn.luogu.com.cn">https://cdn.luogu.com.cn</a></p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/OItravel" target="_blank">https://atoposyz.github.io/posts/OItravel</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/OItravel" target="_blank">https://atoposyz.github.io/posts/high-school/OItravel</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-22T21:32:22.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[题解 P1011 【车站】]]></title>
         <id>https://atoposyz.github.io/posts/Solution-P1011</id>
-        <link href="https://atoposyz.github.io/posts/Solution-P1011"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Solution-P1011"/>
         <updated>2019-08-20T22:07:29.000Z</updated>
+        <summary type="html"><![CDATA[蒟蒻的第一篇题解 教你怎样打表 这一道题目其实是个数学题，也不是很难，我们可以先在草稿纸上写一下 用（x,y）代表a和b的系数 1 2 3 4 5 6 :----------: :----------: :----------: :----------: :----------: :----------: :----------: 上车u （1,0） （0,1） （1,1） （1,2） （2,3）…]]></summary>
         <content type="html"><![CDATA[<p>蒟蒻的第一篇题解</p>
 <p><strong><s>教你怎样打表</s></strong></p>
 <p>这一道题目其实是个数学题，也不是很难，我们可以先在草稿纸上写一下</p>
 <p>用（x,y）代表a和b的系数</p>
 <p>|  | 1 | 2 |</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Solution-P1011" target="_blank">https://atoposyz.github.io/posts/Solution-P1011</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P1011" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P1011</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2019-08-20T22:07:29.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[个人简介 高中版]]></title>
         <id>https://atoposyz.github.io/posts/Personal-Bio-High-School-Version</id>
-        <link href="https://atoposyz.github.io/posts/Personal-Bio-High-School-Version"/>
+        <link href="https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version"/>
         <updated>2018-10-31T18:00:11.000Z</updated>
+        <summary type="html"><![CDATA[$\large\textit{AFO}$ 了 弱小，可怜，又无助，还退役了的蒟蒻 惨 xuanfly 惨 十年OI一场空，两黑两紫见祖宗 《西江月·证明》 即得易见平凡，仿照上例显然。留作习题答案略，读者自证不难。 反之亦然同理，推论自然成立。略去过程QED，由上可知证毕。 大佬传送门 Fructose ---------&---------非常人 Yang____…]]></summary>
         <content type="html"><![CDATA[<p>$\large\textit{AFO}$ 了</p>
 <p>弱小，可怜，又无助，还退役了的蒟蒻</p>
 <p>惨 xuanfly 惨</p>
 <p>十年OI一场空，两黑两紫见祖宗</p>
 <p>《西江月·证明》</p>
 <p>即得易见平</p>
-<br/><p>访问 <a href="https://atoposyz.github.io/posts/Personal-Bio-High-School-Version" target="_blank">https://atoposyz.github.io/posts/Personal-Bio-High-School-Version</a> 阅读全文。</p>]]></content>
+<br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version" target="_blank">https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version</a> 阅读全文。</p>]]></content>
         <author>
             <name>Atoposyz</name>
-            <email>i@valaxy.site</email>
-            <uri>https://valaxy.site</uri>
         </author>
         <published>2018-10-31T18:00:11.000Z</published>
     </entry>

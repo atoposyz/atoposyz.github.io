@@ -6,32 +6,44 @@
 :root {
   /* === Primary Palette (Sakura Pink) === */
   --va-c-primary: #FF6B9D;
+  --va-c-primary-rgb: 255, 107, 157;
   --va-c-primary-light: #FF85B3;
   --va-c-primary-lighter: #FFB3D1;
   --va-c-primary-dark: #E05585;
   --va-c-primary-darker: #C04070;
+  --va-c-link: #E85A8C;
+  --va-c-link-hover: #FF6B9D;
+
+  /* === Surface & Card Overrides === */
+  --va-card-border-radius: 1rem;
+  --yun-surface-line: rgba(255, 107, 157, 0.16);
+  --yun-card-shadow: 0 4px 20px rgba(255, 107, 157, 0.07), 0 1px 3px rgba(30, 20, 40, 0.04);
+  --yun-card-hover-shadow: 0 10px 30px rgba(255, 107, 157, 0.16), 0 2px 8px rgba(192, 132, 252, 0.08);
+  --yun-focus-color: #FF6B9D;
 
   /* === Yun Theme Overrides === */
-  --yun-c-cloud: #FFD1E0;
+  --yun-c-cloud: #FFE4EE;
   --yun-home-hero-name-background: linear-gradient(120deg, #FF6B9D 30%, #C084FC);
   --yun-home-hero-image-background-image: linear-gradient(-45deg, #FF6B9D 40%, #C084FC 60%, #67E8F9 100%);
 
   /* === Banner Overrides === */
   --banner-line-color: #FF85B3;
   --banner-char-color: #FF6B9D;
-  --banner-char-bg-color: rgba(255, 255, 255, 0.7);
+  --banner-char-bg-color: rgba(255, 255, 255, 0.78);
   --banner-char-hover-color: #C084FC;
 
   /* === Typography === */
   --va-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --va-font-serif: "Noto Serif SC", "Source Han Serif SC", STZhongsong, STKaiti, KaiTi, Georgia, serif;
 
-  /* === Decorative Variables (custom, for use in index.scss) === */
+  /* === Decorative Variables === */
   --deco-pink: #FF6B9D;
   --deco-purple: #C084FC;
   --deco-sky: #67E8F9;
-  --deco-glow-pink: 0 0 20px rgba(255, 107, 157, 0.3);
-  --deco-glow-purple: 0 0 20px rgba(192, 132, 252, 0.3);
+  --deco-glow-pink: 0 8px 26px rgba(255, 107, 157, 0.2);
+  --deco-glow-purple: 0 8px 26px rgba(192, 132, 252, 0.2);
+  --deco-surface-glass: rgba(255, 255, 255, 0.82);
+  --deco-surface-glass-hover: rgba(255, 255, 255, 0.96);
 }
 
 /* ============================================
@@ -39,19 +51,29 @@
  * ============================================ */
 html.dark {
   --va-c-primary: #FF85B3;
-  --va-c-primary-light: #FF9EC4;
-  --va-c-primary-lighter: #FFB3D1;
+  --va-c-primary-rgb: 255, 133, 179;
+  --va-c-primary-light: #FFA3C7;
+  --va-c-primary-lighter: #FFC2DA;
   --va-c-primary-dark: #E05585;
   --va-c-primary-darker: #C04070;
+  --va-c-link: #FF9EC4;
+  --va-c-link-hover: #FFC2DA;
 
-  --yun-c-cloud: #2a1535;
+  --yun-surface-line: rgba(255, 133, 179, 0.16);
+  --yun-card-shadow: 0 4px 22px rgba(0, 0, 0, 0.32);
+  --yun-card-hover-shadow: 0 10px 32px rgba(255, 133, 179, 0.14), 0 4px 12px rgba(0, 0, 0, 0.4);
+  --yun-focus-color: #FF85B3;
+
+  --yun-c-cloud: #2a1834;
   --yun-home-hero-name-background: linear-gradient(120deg, #FF85B3 30%, #C084FC);
 
   --banner-line-color: #FF85B3;
   --banner-char-color: #FF9EC4;
-  --banner-char-bg-color: rgba(26, 21, 32, 0.7);
+  --banner-char-bg-color: rgba(24, 20, 34, 0.78);
   --banner-char-hover-color: #E9D5FF;
 
-  --deco-glow-pink: 0 0 24px rgba(255, 133, 179, 0.25);
-  --deco-glow-purple: 0 0 24px rgba(192, 132, 252, 0.25);
+  --deco-glow-pink: 0 8px 28px rgba(255, 133, 179, 0.18);
+  --deco-glow-purple: 0 8px 28px rgba(192, 132, 252, 0.18);
+  --deco-surface-glass: rgba(30, 25, 42, 0.74);
+  --deco-surface-glass-hover: rgba(40, 33, 54, 0.9);
 }

@@ -3,134 +3,657 @@ meta:
   layout: home
 </route>
 
-<template>
-  <div class="home-welcome">
-    <div class="tip custom-block">
-      <p class="custom-block-title">✨ 欢迎来到我的小站</p>
-      <p>这里记录着我的 OI 历程、数学思考、动漫热爱，以及生活中的点滴。</p>
-    </div>
+<script setup lang="ts">
+import { useCategories, useCollections, usePostList, useTags } from 'valaxy'
+import { computed } from 'vue'
 
-    <div class="home-quick-links">
-      <a href="/posts/" class="quick-link-card">
-        <span class="link-icon">📝</span>
-        <span class="link-title">文章</span>
-        <span class="link-desc">技术随笔 & 生活记录</span>
-      </a>
-      <a href="/about" class="quick-link-card">
-        <span class="link-icon">🌸</span>
-        <span class="link-title">关于</span>
-        <span class="link-desc">关于我 & 关于站点</span>
-      </a>
-      <a href="/links" class="quick-link-card">
-        <span class="link-icon">🔗</span>
-        <span class="link-title">友链</span>
-        <span class="link-desc">我的小伙伴们</span>
-      </a>
-      <a href="https://atoposyz.github.io/AnimeTierList/grid/" class="quick-link-card">
-        <span class="link-icon">🎬</span>
-        <span class="link-title">动画格子</span>
-        <span class="link-desc">动画生涯个人喜好表</span>
-      </a>
-      <RouterLink to="/moments/" class="quick-link-card moments-link">
-        <span class="link-icon i-ri-chat-3-line" aria-hidden="true" />
-        <span class="link-title">说说</span>
-        <span class="link-desc">日常感想与随手拍</span>
-      </RouterLink>
-    </div>
+const allPosts = usePostList()
+const { collections } = useCollections()
+const categories = useCategories()
+const tags = useTags()
+
+const visiblePosts = computed(() =>
+  allPosts.value.filter(post => (import.meta.env.DEV ? true : !post.hide && !post.draft)),
+)
+
+const recentPosts = computed(() => visiblePosts.value.slice(0, 6))
+
+const stats = computed(() => [
+  { label: '文章', count: visiblePosts.value.length, to: '/posts/', icon: 'i-ri-article-line' },
+  { label: '系列', count: collections.value.length, to: '/collections/', icon: 'i-ri-book-open-line' },
+  { label: '分类', count: Array.from(categories.value.children).length, to: '/categories/', icon: 'i-ri-folder-line' },
+  { label: '标签', count: tags.value.size, to: '/tags/', icon: 'i-ri-price-tag-3-line' },
+])
+
+interface QuickLink {
+  title: string
+  desc: string
+  to: string
+  icon: string
+  accent: string
+  external?: boolean
+}
+
+const quickLinks: QuickLink[] = [
+  {
+    title: '全部文章',
+    desc: '技术笔记、OI 回忆与生活随笔',
+    to: '/posts/',
+    icon: 'i-ri-article-line',
+    accent: '#FF6B9D',
+  },
+  {
+    title: '专题系列',
+    desc: '分布计算系统与服务器集群运维',
+    to: '/collections/',
+    icon: 'i-ri-book-open-line',
+    accent: '#C084FC',
+  },
+  {
+    title: '日常说说',
+    desc: '即时感想与随手拍时间线',
+    to: '/moments/',
+    icon: 'i-ri-chat-3-line',
+    accent: '#38BDF8',
+  },
+  {
+    title: '时间归档',
+    desc: '按年份回溯过往的文字足迹',
+    to: '/archives/',
+    icon: 'i-ri-archive-line',
+    accent: '#F59E0B',
+  },
+  {
+    title: '友情链接',
+    desc: '海内存知己，我的小伙伴们',
+    to: '/links/',
+    icon: 'i-ri-links-line',
+    accent: '#34D399',
+  },
+  {
+    title: '关于我',
+    desc: '关于博主与这个小小站点',
+    to: '/about/',
+    icon: 'i-ri-user-line',
+    accent: '#FB7185',
+  },
+  {
+    title: '动画格子',
+    desc: '动画生涯个人喜好表',
+    to: 'https://atoposyz.github.io/AnimeTierList/grid/',
+    icon: 'i-ri-layout-grid-line',
+    accent: '#A78BFA',
+    external: true,
+  },
+  {
+    title: '故障模拟',
+    desc: '脉动阵列故障仿真交互工具',
+    to: 'https://atoposyz.github.io/systolic-fault-sim/',
+    icon: 'i-ri-cpu-line',
+    accent: '#2DD4BF',
+    external: true,
+  },
+]
+
+function formatDate(date: string | number | Date | undefined): string {
+  if (!date)
+    return ''
+  const d = new Date(date)
+  if (Number.isNaN(d.getTime()))
+    return ''
+  const y = d.getFullYear()
+  const m = String(d.getMonth() + 1).padStart(2, '0')
+  const day = String(d.getDate()).padStart(2, '0')
+  return `${y}-${m}-${day}`
+}
+
+function getCategoryLabel(categories: string | string[] | undefined): string {
+  if (!categories)
+    return ''
+  return typeof categories === 'string' ? categories : categories.join(' / ')
+}
+
+function stripHtml(raw: string | undefined): string {
+  if (!raw)
+    return ''
+  return raw.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
+}
+</script>
+
+<template>
+  <div class="home-shell">
+    <!-- Hero Welcome Card -->
+    <section class="welcome-card" aria-label="站点欢迎区">
+      <div class="welcome-badge">
+        <span class="i-ri-sakura-line" aria-hidden="true" />
+        <span>拓扑星序 · Atoposyz</span>
+      </div>
+      <h2 class="welcome-title">
+        生活本就是奇迹与日常的结合体
+      </h2>
+      <p class="welcome-desc">
+        这里记录着我的 OI 历程、计算机体系结构与系统运维笔记、数学思考、二次元热爱，以及生活中的点滴。
+      </p>
+
+      <div class="stats-bar">
+        <RouterLink
+          v-for="item in stats"
+          :key="item.label"
+          :to="item.to"
+          class="stat-pill"
+        >
+          <span :class="item.icon" class="stat-icon" aria-hidden="true" />
+          <span class="stat-value">{{ item.count }}</span>
+          <span class="stat-label">{{ item.label }}</span>
+        </RouterLink>
+      </div>
+    </section>
+
+    <!-- Quick Links Grid -->
+    <section class="home-section" aria-label="快捷导航">
+      <header class="section-header">
+        <h2 class="section-title">
+          <span class="i-ri-compass-3-line section-icon" aria-hidden="true" />
+          快捷探索
+        </h2>
+      </header>
+
+      <div class="quick-grid">
+        <template v-for="item in quickLinks" :key="item.title">
+          <a
+            v-if="item.external"
+            :href="item.to"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="quick-card"
+            :style="{ '--card-accent': item.accent }"
+          >
+            <div class="quick-icon-wrap">
+              <span :class="item.icon" class="quick-icon" aria-hidden="true" />
+            </div>
+            <div class="quick-body">
+              <div class="quick-title-row">
+                <span class="quick-title">{{ item.title }}</span>
+                <span class="i-ri-arrow-right-up-line quick-arrow" aria-hidden="true" />
+              </div>
+              <span class="quick-desc">{{ item.desc }}</span>
+            </div>
+          </a>
+
+          <RouterLink
+            v-else
+            :to="item.to"
+            class="quick-card"
+            :style="{ '--card-accent': item.accent }"
+          >
+            <div class="quick-icon-wrap">
+              <span :class="item.icon" class="quick-icon" aria-hidden="true" />
+            </div>
+            <div class="quick-body">
+              <div class="quick-title-row">
+                <span class="quick-title">{{ item.title }}</span>
+                <span class="i-ri-arrow-right-line quick-arrow" aria-hidden="true" />
+              </div>
+              <span class="quick-desc">{{ item.desc }}</span>
+            </div>
+          </RouterLink>
+        </template>
+      </div>
+    </section>
+
+    <!-- Featured Series -->
+    <section v-if="collections.length" class="home-section" aria-label="专题系列">
+      <header class="section-header">
+        <h2 class="section-title">
+          <span class="i-ri-book-open-line section-icon" aria-hidden="true" />
+          专题系列
+        </h2>
+        <RouterLink to="/collections/" class="section-more">
+          全部系列
+          <span class="i-ri-arrow-right-line" aria-hidden="true" />
+        </RouterLink>
+      </header>
+
+      <div class="home-series-grid">
+        <RouterLink
+          v-for="col in collections"
+          :key="col.key"
+          :to="`/collections/${col.key}/`"
+          class="home-series-card"
+        >
+          <div class="home-series-top">
+            <span class="home-series-badge">
+              {{ col.items?.length ?? 0 }} 篇
+            </span>
+            <span class="i-ri-arrow-right-up-line home-series-arrow" aria-hidden="true" />
+          </div>
+          <h3>{{ col.title || col.name || col.key }}</h3>
+          <p v-if="col.description">{{ col.description }}</p>
+        </RouterLink>
+      </div>
+    </section>
+
+    <!-- Recent Posts -->
+    <section v-if="recentPosts.length" class="home-section" aria-label="最新文章">
+      <header class="section-header">
+        <h2 class="section-title">
+          <span class="i-ri-sparkling-2-line section-icon" aria-hidden="true" />
+          最新文章
+        </h2>
+        <RouterLink to="/posts/" class="section-more">
+          查看全部
+          <span class="i-ri-arrow-right-line" aria-hidden="true" />
+        </RouterLink>
+      </header>
+
+      <div class="recent-list">
+        <RouterLink
+          v-for="post in recentPosts"
+          :key="post.path"
+          :to="post.path || '/'"
+          class="recent-card"
+        >
+          <div class="recent-meta">
+            <time v-if="post.date">{{ formatDate(post.date) }}</time>
+            <span v-if="getCategoryLabel(post.categories)" class="recent-cat">
+              {{ getCategoryLabel(post.categories) }}
+            </span>
+          </div>
+          <h3 class="recent-title">{{ post.title || '无标题' }}</h3>
+          <p v-if="stripHtml(post.excerpt)" class="recent-excerpt">
+            {{ stripHtml(post.excerpt) }}
+          </p>
+        </RouterLink>
+      </div>
+    </section>
   </div>
 </template>
 
 <style scoped>
-.home-welcome {
-  max-width: 720px;
-  margin: 2rem auto;
-  padding: 0 1.5rem;
+.home-shell {
   width: 100%;
-}
-
-.tip.custom-block {
-  border-left-color: var(--va-c-primary);
-  background: rgba(255, 107, 157, 0.06);
-  border-radius: 0 12px 12px 0;
-}
-
-.tip.custom-block .custom-block-title {
-  color: var(--va-c-primary);
-  font-weight: 700;
-}
-
-.home-quick-links {
+  max-width: 56rem;
+  margin: 0 auto 2.5rem;
+  padding: 0 1.25rem;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-  margin-top: 2rem;
+  gap: 2.25rem;
 }
 
-@media (max-width: 480px) {
-  .home-quick-links {
+/* Welcome Card */
+.welcome-card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+  border-radius: 22px;
+  border: 1px solid var(--yun-surface-line, rgba(255, 107, 157, 0.2));
+  background:
+    radial-gradient(420px circle at 0% 0%, rgba(var(--va-c-primary-rgb), 0.13), transparent 70%),
+    radial-gradient(360px circle at 100% 100%, rgba(192, 132, 252, 0.12), transparent 70%),
+    var(--deco-surface-glass);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--yun-card-shadow);
+  text-align: center;
+}
+
+.welcome-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(var(--va-c-primary-rgb), 0.12);
+  color: var(--va-c-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.welcome-title {
+  margin: 0.9rem 0 0.6rem;
+  font-family: var(--va-font-serif);
+  font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.35;
+  background: linear-gradient(120deg, var(--va-c-primary) 15%, #C084FC 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.welcome-desc {
+  max-width: 38rem;
+  margin: 0 auto;
+  color: var(--va-c-text-2);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+  max-width: 34rem;
+  margin: 1.4rem auto 0;
+}
+
+.stat-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.65rem 0.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  background: var(--va-c-bg);
+  color: var(--va-c-text);
+  text-decoration: none;
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.stat-pill:hover {
+  transform: translateY(-2px);
+  border-color: rgba(var(--va-c-primary-rgb), 0.48);
+  box-shadow: 0 6px 18px rgba(var(--va-c-primary-rgb), 0.14);
+}
+
+.stat-icon {
+  color: var(--va-c-primary);
+  font-size: 1.05rem;
+}
+
+.stat-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-label {
+  font-size: 0.76rem;
+  color: var(--va-c-text-2);
+}
+
+/* Section Headers */
+.home-section {
+  display: grid;
+  gap: 1rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.section-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  font-family: var(--va-font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--va-c-text);
+}
+
+.section-icon {
+  color: var(--va-c-primary);
+}
+
+.section-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--va-c-primary);
+  text-decoration: none;
+}
+
+.section-more:hover {
+  opacity: 0.8;
+}
+
+/* Quick Links Grid */
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.quick-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  background: var(--deco-surface-glass);
+  box-shadow: var(--yun-card-shadow);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.quick-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--card-accent) 55%, transparent);
+  background: var(--deco-surface-glass-hover);
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--card-accent) 18%, transparent);
+}
+
+.quick-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 13px;
+  flex-shrink: 0;
+  background: color-mix(in srgb, var(--card-accent) 14%, transparent);
+  color: var(--card-accent);
+  transition: transform 220ms ease;
+}
+
+.quick-card:hover .quick-icon-wrap {
+  transform: scale(1.06);
+}
+
+.quick-icon {
+  font-size: 1.3rem;
+}
+
+.quick-body {
+  min-width: 0;
+  flex: 1;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.quick-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.quick-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--va-c-text);
+}
+
+.quick-arrow {
+  color: var(--va-c-text-3);
+  font-size: 0.95rem;
+  transition: transform 200ms ease, color 200ms ease;
+}
+
+.quick-card:hover .quick-arrow {
+  color: var(--card-accent);
+  transform: translateX(2px);
+}
+
+.quick-desc {
+  font-size: 0.82rem;
+  color: var(--va-c-text-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Home Series */
+.home-series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 0.9rem;
+}
+
+.home-series-card {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1.15rem 1.25rem;
+  border-radius: 16px;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  background: linear-gradient(145deg, rgba(var(--va-c-primary-rgb), 0.08), var(--deco-surface-glass) 68%);
+  box-shadow: var(--yun-card-shadow);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.home-series-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(var(--va-c-primary-rgb), 0.48);
+  box-shadow: var(--yun-card-hover-shadow);
+}
+
+.home-series-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-series-badge {
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(var(--va-c-primary-rgb), 0.14);
+  color: var(--va-c-primary);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.home-series-arrow {
+  color: var(--va-c-text-3);
+}
+
+.home-series-card h3 {
+  margin: 0.1rem 0 0;
+  font-family: var(--va-font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--va-c-text);
+}
+
+.home-series-card p {
+  margin: 0;
+  color: var(--va-c-text-2);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+/* Recent Posts */
+.recent-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.recent-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 16px;
+  border: 1px solid var(--yun-surface-line, var(--va-c-divider));
+  background: var(--deco-surface-glass);
+  box-shadow: var(--yun-card-shadow);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.recent-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(var(--va-c-primary-rgb), 0.45);
+  box-shadow: var(--yun-card-hover-shadow);
+}
+
+.recent-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  color: var(--va-c-text-2);
+}
+
+.recent-cat {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(var(--va-c-primary-rgb), 0.1);
+  color: var(--va-c-primary);
+  font-weight: 500;
+}
+
+.recent-title {
+  margin: 0;
+  font-family: var(--va-font-serif);
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--va-c-text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.recent-card:hover .recent-title {
+  color: var(--va-c-primary);
+}
+
+.recent-excerpt {
+  margin: 0;
+  color: var(--va-c-text-2);
+  font-size: 0.84rem;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 640px) {
+  .stats-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quick-grid,
+  .recent-list {
     grid-template-columns: 1fr;
   }
 }
 
-.quick-link-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 1.5rem 1rem;
-  border-radius: 16px;
-  text-decoration: none;
-  background: rgba(255, 255, 255, 0.85);
-  border: 1.5px solid rgba(255, 107, 157, 0.2);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 15px rgba(255, 107, 157, 0.08);
-  color: inherit;
-}
-
-.quick-link-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 25px rgba(255, 107, 157, 0.2);
-  border-color: rgba(255, 107, 157, 0.5);
-  background: rgba(255, 255, 255, 0.95);
-}
-
-.moments-link {
-  grid-column: 1 / -1;
-}
-
-.link-icon {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
-}
-
-.link-title {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: var(--va-c-primary);
-  margin-bottom: 0.25rem;
-}
-
-.link-desc {
-  font-size: 0.85rem;
-  color: #999;
-  text-align: center;
-}
-
-html.dark .quick-link-card {
-  background: rgba(30, 25, 40, 0.7);
-  border-color: rgba(255, 107, 157, 0.15);
-}
-
-html.dark .quick-link-card:hover {
-  background: rgba(40, 35, 50, 0.85);
-  border-color: rgba(255, 107, 157, 0.4);
-}
-
-html.dark .link-desc {
-  color: #888;
-}
-
-html.dark .tip.custom-block {
-  background: rgba(255, 133, 179, 0.05);
+@media (prefers-reduced-motion: reduce) {
+  .stat-pill,
+  .quick-card,
+  .quick-icon-wrap,
+  .quick-arrow,
+  .home-series-card,
+  .recent-card {
+    transition: none;
+    transform: none;
+  }
 }
 </style>
