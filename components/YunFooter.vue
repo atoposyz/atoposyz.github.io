@@ -9,7 +9,7 @@ import YunFooter from 'valaxy-theme-yun/components/YunFooter.vue'
     <div class="custom-footer-content">
       <div class="beian-links">
         <a href="https://icp.gov.moe/?keyword=20240313" target="_blank" rel="noopener" class="beian-link">
-          <img class="beian-icon" src="https://icp.gov.moe/favicon.ico" alt="">
+          <img class="beian-icon" src="https://icp.gov.moe/images/gov.svg" alt="">
           萌ICP备20240313号
         </a>
         <span class="beian-divider">|</span>
