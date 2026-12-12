@@ -40,50 +40,49 @@ const quickLinks: QuickLink[] = [
     desc: '技术笔记、OI 回忆与生活随笔',
     to: '/posts/',
     icon: 'i-ri-article-line',
-    accent: '#FF6B9D',
+    accent: '#38BDF8',
   },
   {
     title: '专题系列',
     desc: '分布计算系统与服务器集群运维',
     to: '/collections/',
     icon: 'i-ri-book-open-line',
-    accent: '#C084FC',
+    accent: '#818CF8',
+  },
+  {
+    title: '观测项目',
+    desc: '脉动阵列仿真与动画喜好工具',
+    to: '/projects/',
+    icon: 'i-ri-planet-line',
+    accent: '#A78BFA',
   },
   {
     title: '日常说说',
     desc: '即时感想与随手拍时间线',
     to: '/moments/',
     icon: 'i-ri-chat-3-line',
-    accent: '#38BDF8',
+    accent: '#66CCFF',
   },
   {
     title: '时间归档',
-    desc: '按年份回溯过往的文字足迹',
+    desc: '按年份回溯过往的文字星轨',
     to: '/archives/',
     icon: 'i-ri-archive-line',
     accent: '#F59E0B',
   },
   {
     title: '友情链接',
-    desc: '海内存知己，我的小伙伴们',
+    desc: '星海同行，我的小伙伴们',
     to: '/links/',
     icon: 'i-ri-links-line',
     accent: '#34D399',
   },
   {
     title: '关于我',
-    desc: '关于博主与这个小小站点',
+    desc: '关于博主与拓扑星序站点',
     to: '/about/',
     icon: 'i-ri-user-line',
-    accent: '#FB7185',
-  },
-  {
-    title: '动画格子',
-    desc: '动画生涯个人喜好表',
-    to: 'https://atoposyz.github.io/AnimeTierList/grid/',
-    icon: 'i-ri-layout-grid-line',
-    accent: '#A78BFA',
-    external: true,
+    accent: '#60A5FA',
   },
   {
     title: '故障模拟',
@@ -122,17 +121,18 @@ function stripHtml(raw: string | undefined): string {
 
 <template>
   <div class="home-shell">
-    <!-- Hero Welcome Card -->
+    <!-- Deep Space Observatory Welcome Card -->
     <section class="welcome-card" aria-label="站点欢迎区">
+      <div class="spectrum-bar" aria-hidden="true" />
       <div class="welcome-badge">
-        <span class="i-ri-sakura-line" aria-hidden="true" />
-        <span>拓扑星序 · Atoposyz</span>
+        <span class="i-ri-planet-line" aria-hidden="true" />
+        <span>拓扑星序 · MAIN SEQUENCE</span>
       </div>
       <h2 class="welcome-title">
         生活本就是奇迹与日常的结合体
       </h2>
       <p class="welcome-desc">
-        这里记录着我的 OI 历程、计算机体系结构与系统运维笔记、数学思考、二次元热爱，以及生活中的点滴。
+        取「拓扑」之连通秩序，借「主序星」之恒久微光。这里记录着我的 OI 历程、体系结构与分布式系统笔记、数学思考、二次元热爱，以及生活中的点滴。
       </p>
 
       <div class="stats-bar">
@@ -150,11 +150,11 @@ function stripHtml(raw: string | undefined): string {
     </section>
 
     <!-- Quick Links Grid -->
-    <section class="home-section" aria-label="快捷导航">
+    <section class="home-section" aria-label="星图导航">
       <header class="section-header">
         <h2 class="section-title">
           <span class="i-ri-compass-3-line section-icon" aria-hidden="true" />
-          快捷探索
+          星图导航
         </h2>
       </header>
 
@@ -234,7 +234,7 @@ function stripHtml(raw: string | undefined): string {
     </section>
 
     <!-- Recent Posts -->
-    <section v-if="recentPosts.length" class="home-section" aria-label="最新文章">
+    <section v-if="recentPosts.length" class="home-section" aria-label="最新观测记录">
       <header class="section-header">
         <h2 class="section-title">
           <span class="i-ri-sparkling-2-line section-icon" aria-hidden="true" />
@@ -254,7 +254,7 @@ function stripHtml(raw: string | undefined): string {
           class="recent-card"
         >
           <div class="recent-meta">
-            <time v-if="post.date">{{ formatDate(post.date) }}</time>
+            <time v-if="post.date" class="recent-date">{{ formatDate(post.date) }}</time>
             <span v-if="getCategoryLabel(post.categories)" class="recent-cat">
               {{ getCategoryLabel(post.categories) }}
             </span>
@@ -279,53 +279,73 @@ function stripHtml(raw: string | undefined): string {
   gap: 2.25rem;
 }
 
-/* Welcome Card */
+/* Observatory Welcome Card */
 .welcome-card {
   position: relative;
   overflow: hidden;
-  padding: clamp(1.5rem, 4vw, 2.25rem);
+  padding: clamp(1.6rem, 4vw, 2.35rem);
   border-radius: 22px;
-  border: 1px solid var(--yun-surface-line, rgba(255, 107, 157, 0.2));
+  border: 1px solid var(--yun-surface-line, rgba(59, 130, 246, 0.2));
   background:
-    radial-gradient(420px circle at 0% 0%, rgba(var(--va-c-primary-rgb), 0.13), transparent 70%),
-    radial-gradient(360px circle at 100% 100%, rgba(192, 132, 252, 0.12), transparent 70%),
+    radial-gradient(460px circle at 8% 0%, rgba(var(--va-c-primary-rgb), 0.14), transparent 70%),
+    radial-gradient(380px circle at 92% 100%, rgba(129, 140, 248, 0.13), transparent 70%),
+    radial-gradient(240px circle at 86% 12%, rgba(var(--star-amber-rgb), 0.08), transparent 65%),
     var(--deco-surface-glass);
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px);
   box-shadow: var(--yun-card-shadow);
   text-align: center;
+}
+
+/* H-R Main Sequence Spectrum Accent Line (O-B-A-F-G-K) */
+.spectrum-bar {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #3B82F6 0%,
+    #66CCFF 28%,
+    #C4B5FD 55%,
+    #FDE68A 80%,
+    #F59E0B 100%
+  );
+  opacity: 0.85;
 }
 
 .welcome-badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  padding: 0.3rem 0.85rem;
+  gap: 0.45rem;
+  padding: 0.3rem 0.9rem;
   border-radius: 999px;
-  background: rgba(var(--va-c-primary-rgb), 0.12);
+  border: 1px solid rgba(var(--va-c-primary-rgb), 0.22);
+  background: rgba(var(--va-c-primary-rgb), 0.1);
   color: var(--va-c-primary);
-  font-size: 0.82rem;
+  font-family: var(--va-font-mono);
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.06em;
 }
 
 .welcome-title {
-  margin: 0.9rem 0 0.6rem;
+  margin: 0.95rem 0 0.65rem;
   font-family: var(--va-font-serif);
-  font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+  font-size: clamp(1.38rem, 3.2vw, 1.88rem);
   font-weight: 700;
-  line-height: 1.35;
-  background: linear-gradient(120deg, var(--va-c-primary) 15%, #C084FC 85%);
+  line-height: 1.38;
+  background: var(--yun-home-hero-name-background);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .welcome-desc {
-  max-width: 38rem;
+  max-width: 40rem;
   margin: 0 auto;
   color: var(--va-c-text-2);
-  font-size: 0.95rem;
-  line-height: 1.75;
+  font-size: 0.94rem;
+  line-height: 1.78;
 }
 
 .stats-bar {
@@ -333,15 +353,15 @@ function stripHtml(raw: string | undefined): string {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.65rem;
   max-width: 34rem;
-  margin: 1.4rem auto 0;
+  margin: 1.45rem auto 0;
 }
 
 .stat-pill {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.15rem;
-  padding: 0.65rem 0.5rem;
+  gap: 0.18rem;
+  padding: 0.7rem 0.5rem;
   border-radius: 14px;
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   background: var(--va-c-bg);
@@ -352,8 +372,8 @@ function stripHtml(raw: string | undefined): string {
 
 .stat-pill:hover {
   transform: translateY(-2px);
-  border-color: rgba(var(--va-c-primary-rgb), 0.48);
-  box-shadow: 0 6px 18px rgba(var(--va-c-primary-rgb), 0.14);
+  border-color: rgba(var(--va-c-primary-rgb), 0.5);
+  box-shadow: 0 6px 18px rgba(var(--va-c-primary-rgb), 0.16);
 }
 
 .stat-icon {
@@ -362,6 +382,8 @@ function stripHtml(raw: string | undefined): string {
 }
 
 .stat-value {
+  font-family: var(--va-font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 1.15rem;
   font-weight: 700;
   line-height: 1.2;
@@ -450,7 +472,7 @@ function stripHtml(raw: string | undefined): string {
   height: 2.75rem;
   border-radius: 13px;
   flex-shrink: 0;
-  background: color-mix(in srgb, var(--card-accent) 14%, transparent);
+  background: color-mix(in srgb, var(--card-accent) 15%, transparent);
   color: var(--card-accent);
   transition: transform 220ms ease;
 }
@@ -515,7 +537,7 @@ function stripHtml(raw: string | undefined): string {
   padding: 1.15rem 1.25rem;
   border-radius: 16px;
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
-  background: linear-gradient(145deg, rgba(var(--va-c-primary-rgb), 0.08), var(--deco-surface-glass) 68%);
+  background: linear-gradient(145deg, rgba(var(--va-c-primary-rgb), 0.09), var(--deco-surface-glass) 68%);
   box-shadow: var(--yun-card-shadow);
   color: inherit;
   text-decoration: none;
@@ -524,7 +546,7 @@ function stripHtml(raw: string | undefined): string {
 
 .home-series-card:hover {
   transform: translateY(-2px);
-  border-color: rgba(var(--va-c-primary-rgb), 0.48);
+  border-color: rgba(var(--va-c-primary-rgb), 0.5);
   box-shadow: var(--yun-card-hover-shadow);
 }
 
@@ -537,9 +559,10 @@ function stripHtml(raw: string | undefined): string {
 .home-series-badge {
   padding: 0.16rem 0.6rem;
   border-radius: 999px;
-  background: rgba(var(--va-c-primary-rgb), 0.14);
+  background: rgba(var(--va-c-primary-rgb), 0.13);
   color: var(--va-c-primary);
-  font-size: 0.76rem;
+  font-family: var(--va-font-mono);
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -585,7 +608,7 @@ function stripHtml(raw: string | undefined): string {
 
 .recent-card:hover {
   transform: translateY(-2px);
-  border-color: rgba(var(--va-c-primary-rgb), 0.45);
+  border-color: rgba(var(--va-c-primary-rgb), 0.48);
   box-shadow: var(--yun-card-hover-shadow);
 }
 
@@ -598,10 +621,15 @@ function stripHtml(raw: string | undefined): string {
   color: var(--va-c-text-2);
 }
 
+.recent-date {
+  font-family: var(--va-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
 .recent-cat {
   padding: 0.1rem 0.5rem;
   border-radius: 999px;
-  background: rgba(var(--va-c-primary-rgb), 0.1);
+  background: rgba(var(--va-c-primary-rgb), 0.11);
   color: var(--va-c-primary);
   font-weight: 500;
 }

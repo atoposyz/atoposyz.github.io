@@ -1,8 +1,41 @@
 /* ============================================
- * Anime / 二次元 Theme - Global Styles
- * Sakura Pink × Soft Purple × Sky Blue
- * Tailored for valaxy-theme-yun v1.6.0
+ * 拓扑星序 · Deep Space × Main Sequence Theme
+ * Global Styles for valaxy-theme-yun v1.6.0
  * ============================================ */
+
+/* ============================================
+ * Subtle Deep Space Starfield & Daylight Star Chart Backdrop
+ * ============================================ */
+body {
+  background-attachment: fixed;
+  background-image:
+    radial-gradient(640px circle at 12% 8%, rgba(56, 189, 248, 0.08), transparent 62%),
+    radial-gradient(560px circle at 88% 18%, rgba(124, 58, 237, 0.06), transparent 60%);
+}
+
+html.dark body {
+  background-color: #0B1020;
+  background-image:
+    radial-gradient(1.2px 1.2px at 14% 18%, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 32% 62%, rgba(186, 230, 253, 0.45), transparent),
+    radial-gradient(1.4px 1.4px at 54% 26%, rgba(251, 191, 36, 0.45), transparent),
+    radial-gradient(1px 1px at 78% 14%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1.2px 1.2px at 86% 74%, rgba(167, 139, 250, 0.5), transparent),
+    radial-gradient(1px 1px at 22% 86%, rgba(102, 204, 255, 0.45), transparent),
+    radial-gradient(720px circle at 18% 10%, rgba(56, 189, 248, 0.1), transparent 62%),
+    radial-gradient(640px circle at 84% 22%, rgba(129, 140, 248, 0.1), transparent 60%),
+    radial-gradient(520px circle at 50% 95%, rgba(251, 191, 36, 0.04), transparent 58%);
+  background-size:
+    380px 380px,
+    460px 460px,
+    540px 540px,
+    420px 420px,
+    520px 520px,
+    480px 480px,
+    100% 100%,
+    100% 100%,
+    100% 100%;
+}
 
 /* ============================================
  * Scrollbar & Selection
@@ -31,13 +64,13 @@
 }
 
 /* ============================================
- * Banner / Hero Section
+ * Banner / Hero Section & Say
  * ============================================ */
 #yun-banner {
   background: linear-gradient(
     180deg,
-    rgba(255, 179, 209, 0.18) 0%,
-    rgba(192, 132, 252, 0.06) 52%,
+    rgba(56, 189, 248, 0.14) 0%,
+    rgba(129, 140, 248, 0.06) 52%,
     transparent 100%
   );
 }
@@ -45,10 +78,32 @@
 html.dark #yun-banner {
   background: linear-gradient(
     180deg,
-    rgba(192, 132, 252, 0.09) 0%,
-    rgba(255, 133, 179, 0.04) 50%,
+    rgba(56, 189, 248, 0.1) 0%,
+    rgba(129, 140, 248, 0.08) 48%,
     transparent 100%
   );
+}
+
+.say {
+  max-width: 56rem;
+  margin: 0.25rem auto 0;
+  padding: 0.85rem 1.25rem !important;
+  border-bottom: 1px solid var(--yun-say-border-color) !important;
+  font-weight: 500 !important;
+  color: var(--va-c-text-2) !important;
+  letter-spacing: 0.02em;
+}
+
+.say .say-content {
+  font-size: 0.96rem;
+  color: var(--va-c-text);
+}
+
+.say .say-author,
+.say .say-from {
+  font-size: 0.82rem;
+  color: var(--va-c-text-2);
+  opacity: 0.85;
 }
 
 /* ============================================
@@ -66,7 +121,7 @@ html.dark #yun-banner {
 
 .post-card-wrapper.yun-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(var(--va-c-primary-rgb), 0.38);
+  border-color: rgba(var(--va-c-primary-rgb), 0.44);
   box-shadow: var(--yun-card-hover-shadow);
 }
 
@@ -92,16 +147,16 @@ html.dark #yun-banner {
  * ============================================ */
 .post-header {
   position: relative;
-  padding-block: 0.35rem 0.6rem;
+  padding-block: 0.35rem 0.65rem;
 }
 
 .post-header .post-title {
-  letter-spacing: 0.02em;
+  letter-spacing: 0.03em;
 }
 
 .post-header .post-title .icon {
   color: var(--va-c-primary);
-  opacity: 0.92 !important;
+  opacity: 0.94 !important;
 }
 
 /* ============================================
@@ -118,7 +173,7 @@ html.dark #yun-banner {
 }
 
 .post-collapse .post-item:hover {
-  background-color: rgba(var(--va-c-primary-rgb), 0.06);
+  background-color: rgba(var(--va-c-primary-rgb), 0.07);
 }
 
 .post-tag {
@@ -128,50 +183,38 @@ html.dark #yun-banner {
 
 .post-tag:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(var(--va-c-primary-rgb), 0.18);
-}
-
-/* ============================================
- * Pagination
- * ============================================ */
-.pagination .page-number {
-  border-radius: 10px;
-  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
-}
-
-.pagination .page-number:hover {
-  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(var(--va-c-primary-rgb), 0.22);
 }
 
 /* ============================================
  * Footer
  * ============================================ */
 .yun-footer {
-  border-top: 1px solid rgba(var(--va-c-primary-rgb), 0.12);
+  border-top: 1px solid rgba(var(--va-c-primary-rgb), 0.14);
 }
 
 /* ============================================
- * Back to Top Button (Yun 1.6 real selector)
+ * Back to Top Button
  * ============================================ */
 .back-to-top.yun-icon-btn {
   color: var(--va-c-primary);
 }
 
 .back-to-top.yun-icon-btn.show:hover::before {
-  border-color: rgba(var(--va-c-primary-rgb), 0.45);
-  box-shadow: var(--deco-glow-pink);
+  border-color: rgba(var(--va-c-primary-rgb), 0.48);
+  box-shadow: var(--deco-glow-primary);
 }
 
 /* ============================================
  * Markdown Content Typography & Elements
  * ============================================ */
 .markdown-body {
-  line-height: 1.8;
+  line-height: 1.82;
 }
 
 .markdown-body blockquote {
   border-left: 3px solid var(--va-c-primary) !important;
-  background: rgba(var(--va-c-primary-rgb), 0.05);
+  background: rgba(var(--va-c-primary-rgb), 0.06);
   border-radius: 0 10px 10px 0;
   padding: 0.75rem 1.1rem;
 }
@@ -195,7 +238,7 @@ pre[class*="language-"] {
 }
 
 :not(pre) > code {
-  background: rgba(var(--va-c-primary-rgb), 0.09);
+  background: rgba(var(--va-c-primary-rgb), 0.1);
   color: var(--va-c-primary-dark);
   border-radius: 5px;
   padding: 0.15em 0.42em;
@@ -203,7 +246,7 @@ pre[class*="language-"] {
 }
 
 html.dark :not(pre) > code {
-  background: rgba(var(--va-c-primary-rgb), 0.13);
+  background: rgba(var(--va-c-primary-rgb), 0.14);
   color: var(--va-c-primary-light);
 }
 

@@ -104,9 +104,9 @@ const firstItem = computed(() => items.value[0])
 
 .series-start {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--va-c-primary), #C084FC);
+  background: linear-gradient(135deg, var(--va-c-primary), var(--star-nebula, #818CF8));
   color: #fff;
-  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.25);
+  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.28);
 }
 
 .series-start:hover {
@@ -189,11 +189,13 @@ const firstItem = computed(() => items.value[0])
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 1.75rem;
+  min-width: 1.8rem;
   height: 1.75rem;
   border-radius: 8px;
-  background: rgba(var(--va-c-primary-rgb), 0.11);
+  background: rgba(var(--va-c-primary-rgb), 0.12);
   color: var(--va-c-primary);
+  font-family: var(--va-font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.76rem;
   font-weight: 700;
   flex-shrink: 0;

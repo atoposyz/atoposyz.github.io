@@ -19,9 +19,9 @@ const safelist = [
   'i-ri-search-line',
   'i-ri-heart-line',
   'i-ri-cloud-line',
-  'i-ri-sakura-line',
+  'i-ri-planet-line',
+  'i-ri-rocket-2-line',
   'i-ri-cpu-line',
-  'i-ri-genderless-line',
   'i-ri-layout-grid-line',
   'i-ri-layout-row-fill',
   'i-ri-edit-line',
@@ -32,6 +32,9 @@ const safelist = [
   'i-ri-time-line',
   'i-ri-compass-3-line',
   'i-ri-information-line',
+  'i-ri-github-line',
+  'i-ri-terminal-box-line',
+  'i-ri-star-s-line',
 ]
 
 /**
@@ -44,14 +47,34 @@ export default defineValaxyConfig<UserThemeConfig>({
 
   themeConfig: {
     colors: {
-      primary: '#FF6B9D',
+      primary: '#3B82F6',
+    },
+
+    outlineCollapsible: 'auto',
+
+    navbar: {
+      glass: 'always',
     },
 
     banner: {
       enable: true,
-      title: 'Atoposyz',
+      title: '拓扑星序',
       cloud: {
         enable: true,
+      },
+      grid: {
+        enable: true,
+        fade: true,
+        interactive: true,
+      },
+    },
+
+    say: {
+      enable: true,
+      api: '/say.json',
+      hitokoto: {
+        enable: false,
+        api: '',
       },
     },
 
@@ -77,6 +100,11 @@ export default defineValaxyConfig<UserThemeConfig>({
         icon: 'i-ri-book-open-line',
       },
       {
+        text: '项目',
+        link: '/projects/',
+        icon: 'i-ri-planet-line',
+      },
+      {
         text: '说说',
         link: '/moments/',
         icon: 'i-ri-chat-3-line',
@@ -96,56 +124,38 @@ export default defineValaxyConfig<UserThemeConfig>({
         link: '/links/',
         icon: 'i-ri-links-line',
       },
-      {
-        text: '故障模拟',
-        link: 'https://atoposyz.github.io/systolic-fault-sim/',
-        icon: 'i-ri-cpu-line',
-      },
     ],
-
-    // say: {
-    //   enable: true,
-    //   hitokoto: {
-    //     enable: true,
-    //     api: 'https://v1.hitokoto.cn',
-    //   },
-    // },
-
-    // fireworks: {
-    //   enable: true,
-    //   colors: ['#FF6B9D', '#C084FC', '#67E8F9', '#FFB347', '#FF85B3'],
-    // },
 
     pages: [
       {
         name: '我的小伙伴们',
         url: '/links/',
         icon: 'i-ri-links-line',
-        color: '#60a5fa',
+        color: '#60A5FA',
+      },
+      {
+        name: '观测项目',
+        url: '/projects/',
+        icon: 'i-ri-planet-line',
+        color: '#A78BFA',
       },
       {
         name: '日常说说',
         url: '/moments/',
         icon: 'i-ri-chat-3-line',
-        color: '#FF6B9D',
+        color: '#38BDF8',
       },
       {
         name: '专题系列',
         url: '/collections/',
         icon: 'i-ri-book-open-line',
-        color: '#C084FC',
+        color: '#818CF8',
       },
       {
         name: '动画格子',
         url: 'https://atoposyz.github.io/AnimeTierList/grid/',
         icon: 'i-ri-layout-grid-line',
-        color: '#ffc468',
-      },
-      {
-        name: '动画分组',
-        url: 'https://atoposyz.github.io/AnimeTierList/',
-        icon: 'i-ri-layout-row-fill',
-        color: '#55bb8a',
+        color: '#FBBF24',
       },
     ],
 
@@ -157,11 +167,11 @@ export default defineValaxyConfig<UserThemeConfig>({
       },
       icon: {
         enable: true,
-        name: 'i-ri-heart-line',
+        name: 'i-ri-sparkling-2-line',
         animated: true,
-        color: '#FF6B9D',
+        color: '#38BDF8',
         url: 'https://github.com/atoposyz',
-        title: 'Github',
+        title: 'GitHub',
       },
     },
   },

@@ -207,9 +207,9 @@ onMounted(loadMoments)
 
 .moments-action.primary {
   border-color: transparent;
-  background: linear-gradient(135deg, var(--va-c-primary), #C084FC);
+  background: linear-gradient(135deg, var(--va-c-primary), var(--star-nebula, #818CF8));
   color: #fff;
-  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.25);
+  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.28);
 }
 
 .moments-action.primary:hover {
@@ -268,14 +268,16 @@ onMounted(loadMoments)
 }
 
 .moment.pinned {
-  border-color: rgba(var(--va-c-primary-rgb), 0.35);
+  border-color: rgba(var(--star-amber-rgb), 0.38);
   background:
-    radial-gradient(280px circle at 100% 0%, rgba(var(--va-c-primary-rgb), 0.1), transparent 70%),
+    radial-gradient(280px circle at 100% 0%, rgba(var(--star-amber-rgb), 0.11), transparent 70%),
     var(--deco-surface-glass);
 }
 
 .moment.pinned::before {
-  background: var(--va-c-primary);
+  border-color: var(--star-amber);
+  background: var(--star-amber);
+  box-shadow: 0 0 0 3px rgba(var(--star-amber-rgb), 0.2);
 }
 
 .moment-meta {
@@ -300,8 +302,8 @@ onMounted(loadMoments)
   gap: 0.22rem;
   padding: 0.12rem 0.55rem;
   border-radius: 999px;
-  background: rgba(var(--va-c-primary-rgb), 0.13);
-  color: var(--va-c-primary);
+  background: rgba(var(--star-amber-rgb), 0.14);
+  color: var(--star-amber);
   font-size: 0.76rem;
   font-weight: 600;
 }

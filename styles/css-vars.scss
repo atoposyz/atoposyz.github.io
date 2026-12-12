@@ -1,79 +1,105 @@
 /* ============================================
- * Anime / 二次元 Theme - CSS Custom Properties
- * Sakura Pink × Soft Purple × Sky Blue
+ * 拓扑星序 · Deep Space × Main Sequence Theme
+ * H-R Diagram Spectrum:
+ *   O/B/A Stellar Blue (#66CCFF / #3B82F6)
+ *   Nebula Violet (#818CF8 / #A78BFA)
+ *   G/K Amber Starlight (#F59E0B / #FBBF24)
  * ============================================ */
 
 :root {
-  /* === Primary Palette (Sakura Pink) === */
-  --va-c-primary: #FF6B9D;
-  --va-c-primary-rgb: 255, 107, 157;
-  --va-c-primary-light: #FF85B3;
-  --va-c-primary-lighter: #FFB3D1;
-  --va-c-primary-dark: #E05585;
-  --va-c-primary-darker: #C04070;
-  --va-c-link: #E85A8C;
-  --va-c-link-hover: #FF6B9D;
+  /* === Primary Palette (Daylight Star Chart · Stellar Indigo/Blue) === */
+  --va-c-primary: #2563EB;
+  --va-c-primary-rgb: 37, 99, 235;
+  --va-c-primary-light: #3B82F6;
+  --va-c-primary-lighter: #66CCFF;
+  --va-c-primary-dark: #1D4ED8;
+  --va-c-primary-darker: #1E40AF;
+  --va-c-link: #2563EB;
+  --va-c-link-hover: #0EA5E9;
 
-  /* === Surface & Card Overrides === */
+  /* === Stellar Spectrum Tokens === */
+  --star-blue: #38BDF8;
+  --star-cyan: #66CCFF;
+  --star-nebula: #7C3AED;
+  --star-indigo: #6366F1;
+  --star-amber: #D97706;
+  --star-amber-rgb: 217, 119, 6;
+
+  /* === Surface & Card Overrides (Daylight Observatory) === */
   --va-card-border-radius: 1rem;
-  --yun-surface-line: rgba(255, 107, 157, 0.16);
-  --yun-card-shadow: 0 4px 20px rgba(255, 107, 157, 0.07), 0 1px 3px rgba(30, 20, 40, 0.04);
-  --yun-card-hover-shadow: 0 10px 30px rgba(255, 107, 157, 0.16), 0 2px 8px rgba(192, 132, 252, 0.08);
-  --yun-focus-color: #FF6B9D;
+  --yun-surface-line: rgba(59, 130, 246, 0.16);
+  --yun-card-shadow: 0 4px 20px rgba(30, 64, 175, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --yun-card-hover-shadow: 0 12px 30px rgba(37, 99, 235, 0.14), 0 2px 10px rgba(124, 58, 237, 0.08);
+  --yun-focus-color: #3B82F6;
 
   /* === Yun Theme Overrides === */
-  --yun-c-cloud: #FFE4EE;
-  --yun-home-hero-name-background: linear-gradient(120deg, #FF6B9D 30%, #C084FC);
-  --yun-home-hero-image-background-image: linear-gradient(-45deg, #FF6B9D 40%, #C084FC 60%, #67E8F9 100%);
+  --yun-c-cloud: #E6F0FF;
+  --yun-home-hero-name-background: linear-gradient(120deg, #1D4ED8 18%, #0EA5E9 58%, #7C3AED 100%);
+  --yun-home-hero-image-background-image: linear-gradient(-45deg, #2563EB 35%, #66CCFF 68%, #A78BFA 100%);
+  --yun-say-border-color: rgba(59, 130, 246, 0.16);
 
   /* === Banner Overrides === */
-  --banner-line-color: #FF85B3;
-  --banner-char-color: #FF6B9D;
-  --banner-char-bg-color: rgba(255, 255, 255, 0.78);
-  --banner-char-hover-color: #C084FC;
+  --banner-line-color: #38BDF8;
+  --banner-char-color: #1D4ED8;
+  --banner-char-bg-color: rgba(248, 250, 252, 0.82);
+  --banner-char-hover-color: #7C3AED;
 
   /* === Typography === */
   --va-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --va-font-serif: "Noto Serif SC", "Source Han Serif SC", STZhongsong, STKaiti, KaiTi, Georgia, serif;
+  --va-font-serif: "Noto Serif SC", "Source Han Serif SC", STZhongsong, Georgia, serif;
+  --va-font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* === Decorative Variables === */
-  --deco-pink: #FF6B9D;
-  --deco-purple: #C084FC;
-  --deco-sky: #67E8F9;
-  --deco-glow-pink: 0 8px 26px rgba(255, 107, 157, 0.2);
-  --deco-glow-purple: 0 8px 26px rgba(192, 132, 252, 0.2);
+  /* === Decorative Glass & Glow === */
+  --deco-glow-primary: 0 8px 26px rgba(37, 99, 235, 0.18);
+  --deco-glow-nebula: 0 8px 26px rgba(124, 58, 237, 0.18);
+  --deco-glow-amber: 0 6px 20px rgba(217, 119, 6, 0.18);
   --deco-surface-glass: rgba(255, 255, 255, 0.82);
   --deco-surface-glass-hover: rgba(255, 255, 255, 0.96);
 }
 
 /* ============================================
- * Dark Mode
+ * Dark Mode (Deep Space Observatory)
  * ============================================ */
 html.dark {
-  --va-c-primary: #FF85B3;
-  --va-c-primary-rgb: 255, 133, 179;
-  --va-c-primary-light: #FFA3C7;
-  --va-c-primary-lighter: #FFC2DA;
-  --va-c-primary-dark: #E05585;
-  --va-c-primary-darker: #C04070;
-  --va-c-link: #FF9EC4;
-  --va-c-link-hover: #FFC2DA;
+  --va-c-bg: #0B1020;
+  --va-c-bg-light: #11182C;
+  --va-c-bg-alt: #0F1629;
+  --va-c-bg-soft: #162038;
 
-  --yun-surface-line: rgba(255, 133, 179, 0.16);
-  --yun-card-shadow: 0 4px 22px rgba(0, 0, 0, 0.32);
-  --yun-card-hover-shadow: 0 10px 32px rgba(255, 133, 179, 0.14), 0 4px 12px rgba(0, 0, 0, 0.4);
-  --yun-focus-color: #FF85B3;
+  /* B/A Main Sequence Blue · Tianyi Cyan accent */
+  --va-c-primary: #66CCFF;
+  --va-c-primary-rgb: 102, 204, 255;
+  --va-c-primary-light: #8DD9FF;
+  --va-c-primary-lighter: #BAE6FD;
+  --va-c-primary-dark: #38BDF8;
+  --va-c-primary-darker: #0EA5E9;
+  --va-c-link: #66CCFF;
+  --va-c-link-hover: #BAE6FD;
 
-  --yun-c-cloud: #2a1834;
-  --yun-home-hero-name-background: linear-gradient(120deg, #FF85B3 30%, #C084FC);
+  --star-blue: #60A5FA;
+  --star-cyan: #66CCFF;
+  --star-nebula: #A78BFA;
+  --star-indigo: #818CF8;
+  --star-amber: #FBBF24;
+  --star-amber-rgb: 251, 191, 36;
 
-  --banner-line-color: #FF85B3;
-  --banner-char-color: #FF9EC4;
-  --banner-char-bg-color: rgba(24, 20, 34, 0.78);
-  --banner-char-hover-color: #E9D5FF;
+  --yun-surface-line: rgba(102, 204, 255, 0.16);
+  --yun-card-shadow: 0 6px 24px rgba(2, 6, 23, 0.48);
+  --yun-card-hover-shadow: 0 12px 34px rgba(56, 189, 248, 0.16), 0 4px 16px rgba(167, 139, 250, 0.12);
+  --yun-focus-color: #66CCFF;
 
-  --deco-glow-pink: 0 8px 28px rgba(255, 133, 179, 0.18);
-  --deco-glow-purple: 0 8px 28px rgba(192, 132, 252, 0.18);
-  --deco-surface-glass: rgba(30, 25, 42, 0.74);
-  --deco-surface-glass-hover: rgba(40, 33, 54, 0.9);
+  --yun-c-cloud: #151E36;
+  --yun-home-hero-name-background: linear-gradient(120deg, #66CCFF 20%, #818CF8 62%, #C4B5FD 100%);
+  --yun-say-border-color: rgba(102, 204, 255, 0.16);
+
+  --banner-line-color: #66CCFF;
+  --banner-char-color: #BAE6FD;
+  --banner-char-bg-color: rgba(11, 16, 32, 0.78);
+  --banner-char-hover-color: #FBBF24;
+
+  --deco-glow-primary: 0 8px 28px rgba(102, 204, 255, 0.22);
+  --deco-glow-nebula: 0 8px 28px rgba(167, 139, 250, 0.22);
+  --deco-glow-amber: 0 6px 22px rgba(251, 191, 36, 0.22);
+  --deco-surface-glass: rgba(17, 24, 44, 0.76);
+  --deco-surface-glass-hover: rgba(22, 32, 58, 0.92);
 }

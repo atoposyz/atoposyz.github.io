@@ -605,6 +605,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/projects/': RouteRecordInfo<
+      '/projects/',
+      '/projects',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/tags/': RouteRecordInfo<
       '/tags/',
       '/tags',
@@ -753,7 +760,7 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'pages/posts/index.vue': {
+    'node_modules/.pnpm/valaxy-theme-yun@1.6.0_magi_35944d0256fbe67f0f4fd50e2d057dc0/node_modules/valaxy-theme-yun/pages/posts/index.vue': {
       routes:
         | '/posts/'
       views:
@@ -1276,6 +1283,14 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/website/website.md': {
       routes:
         | '/posts/website/website'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/projects/index.md': {
+      routes:
+        | '/projects/'
       views:
         | never
       pathParamNames:

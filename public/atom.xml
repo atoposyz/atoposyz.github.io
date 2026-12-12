@@ -2,14 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://atoposyz.github.io/</id>
     <title>拓扑星序</title>
-    <updated>2026-12-12T13:43:11.575Z</updated>
+    <updated>2026-12-12T14:21:52.439Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>Atoposyz</name>
     </author>
     <link rel="alternate" href="https://atoposyz.github.io/"/>
     <link rel="self" href="https://atoposyz.github.io/atom.xml"/>
-    <subtitle>Atoposyz 的个人博客</subtitle>
+    <subtitle>Atoposyz 的个人博客 — 拓扑星序</subtitle>
     <logo>https://atoposyz.github.io/atoposyz.jpg</logo>
     <icon>https://atoposyz.github.io/favicon.svg</icon>
     <rights>CC BY-NC-SA 4.0 2026 © Atoposyz</rights>
