@@ -5,7 +5,7 @@ export default defineSiteConfig({
   favicon: '/favicon.svg',
   lang: 'zh-CN',
   title: '星序流形',
-  subtitle: '在流形的局部安放日常，于星序的深处遇见奇迹',
+  subtitle: '$locale:site.subtitle',
   author: {
     name: '拓扑星序',
     avatar: '/atoposyz.jpg',

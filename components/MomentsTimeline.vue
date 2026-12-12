@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
+import { useI18n } from 'vue-i18n'
+
+const { t, locale } = useI18n()
 
 interface MomentImage {
   id: string
@@ -24,11 +27,11 @@ interface MomentsPage {
 
 const backendOrigin = 'https://39-96-117-121.sslip.io'
 const adminUrl = new URL('/admin/moments/', backendOrigin).href
-const publishedAt = new Intl.DateTimeFormat('zh-CN', {
+const publishedAt = computed(() => new Intl.DateTimeFormat(locale.value === 'en' ? 'en-US' : 'zh-CN', {
   dateStyle: 'long',
   timeStyle: 'short',
   timeZone: 'Asia/Shanghai',
-})
+}))
 
 const moments = ref<Moment[]>([])
 const nextCursor = ref<string | null>(null)
@@ -73,15 +76,15 @@ onMounted(loadMoments)
 </script>
 
 <template>
-  <section class="moments" aria-label="说说时间线" :aria-busy="loading">
+  <section class="moments" :aria-label="t('moments.aria_label')" :aria-busy="loading">
     <header class="moments-header">
       <div class="moments-intro">
-        <p class="moments-desc">日常感想与随手拍</p>
-        <span v-if="moments.length" class="moments-count">已加载 {{ moments.length }} 条</span>
+        <p class="moments-desc">{{ t('moments.subtitle') }}</p>
+        <span v-if="moments.length" class="moments-count">{{ t('moments.loaded_count', { n: moments.length }) }}</span>
       </div>
       <a :href="adminUrl" target="_blank" rel="noopener noreferrer" class="moments-action primary">
         <span class="i-ri-edit-line" aria-hidden="true" />
-        写说说
+        {{ t('moments.write') }}
       </a>
     </header>
 
@@ -94,7 +97,7 @@ onMounted(loadMoments)
           </time>
           <span v-if="moment.pinned" class="moment-pin">
             <span class="i-ri-pushpin-2-line" aria-hidden="true" />
-            置顶
+            {{ t('moments.pinned') }}
           </span>
         </div>
         <p v-if="moment.text" class="moment-text">{{ moment.text }}</p>
@@ -107,7 +110,7 @@ onMounted(loadMoments)
             v-for="(image, index) in moment.images"
             :key="image.id"
             :href="image.url"
-            :aria-label="image.alt ? `查看原图：${image.alt}` : `查看第 ${index + 1} 张原图`"
+            :aria-label="image.alt ? t('moments.view_image', { alt: image.alt }) : t('moments.view_image_index', { n: index + 1 })"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -125,12 +128,12 @@ onMounted(loadMoments)
     </ol>
 
     <div v-if="failed" class="moments-status" role="status">
-      <p>说说暂时加载失败，可能是网络波动或服务端休眠中。</p>
+      <p>{{ t('moments.failed') }}</p>
       <button type="button" class="moments-action" @click="loadMoments">
-        重新加载
+        {{ t('moments.retry') }}
       </button>
     </div>
-    <div v-else-if="!loaded" class="moments-skeleton" role="status" aria-label="正在加载说说">
+    <div v-else-if="!loaded" class="moments-skeleton" role="status" :aria-label="t('moments.loading_aria')">
       <div v-for="n in 3" :key="n" class="skeleton-card">
         <div class="skeleton-line short" />
         <div class="skeleton-line long" />
@@ -138,11 +141,11 @@ onMounted(loadMoments)
       </div>
     </div>
     <p v-else-if="!moments.length" class="moments-status" role="status">
-      目前还没有说说。
+      {{ t('moments.empty') }}
     </p>
     <div v-else-if="nextCursor" class="moments-status">
       <button type="button" class="moments-action" :disabled="loading" @click="loadMoments">
-        {{ loading ? '正在加载…' : '加载更多' }}
+        {{ loading ? t('moments.loading') : t('moments.load_more') }}
       </button>
     </div>
   </section>

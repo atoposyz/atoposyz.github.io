@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { resolveCollectionItemHref, useCollection } from 'valaxy'
 import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
 
+const { t } = useI18n()
 const { collection } = useCollection()
 const items = computed(() => {
   const current = collection.value
@@ -27,21 +29,21 @@ const firstItem = computed(() => items.value[0])
 </script>
 
 <template>
-  <section v-if="collection" class="series-contents" aria-label="系列阅读目录">
+  <section v-if="collection" class="series-contents" :aria-label="t('series.aria_label')">
     <div class="series-intro">
       <p v-if="collection.description">{{ collection.description }}</p>
       <div class="series-actions">
         <component v-if="firstItem" :is="firstItem.component" v-bind="firstItem.linkProps" class="series-start">
-          从头阅读 <span aria-hidden="true">→</span>
+          {{ t('series.read_from_start') }} <span aria-hidden="true">→</span>
         </component>
-        <RouterLink to="/collections/" class="series-all">全部系列</RouterLink>
+        <RouterLink to="/collections/" class="series-all">{{ t('series.all_series') }}</RouterLink>
       </div>
     </div>
 
     <div v-if="items.length" class="series-reading-list">
       <h2>
-        阅读目录
-        <span>共 {{ items.length }} 篇</span>
+        {{ t('series.toc_title') }}
+        <span>{{ t('series.total_count', { n: items.length }) }}</span>
       </h2>
       <ol class="chapter-list" role="list">
         <li v-for="(item, index) in items" :key="item.href">

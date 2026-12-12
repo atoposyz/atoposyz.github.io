@@ -1,6 +1,9 @@
 <script lang="ts" setup>
 import { usePagination } from 'valaxy'
 import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
 
 const props = defineProps<{
   /**
@@ -34,8 +37,8 @@ defineExpose({
 
 <template>
   <ClientOnly>
-    <nav v-if="totalPages > 1" class="pagination" aria-label="文章分页">
-      <RouterLink v-if="showPrev" class="page-number" :to="prevTo" aria-label="上一页">
+    <nav v-if="totalPages > 1" class="pagination" :aria-label="t('pagination.label')">
+      <RouterLink v-if="showPrev" class="page-number" :to="prevTo" :aria-label="t('pagination.prev')">
         <div i-ri-arrow-left-s-line />
       </RouterLink>
 
@@ -57,7 +60,7 @@ defineExpose({
         </span>
       </template>
 
-      <RouterLink v-if="showNext" class="page-number" :to="nextTo" aria-label="下一页">
+      <RouterLink v-if="showNext" class="page-number" :to="nextTo" :aria-label="t('pagination.next')">
         <div i-ri-arrow-right-s-line />
       </RouterLink>
     </nav>

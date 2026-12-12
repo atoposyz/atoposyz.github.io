@@ -1,4 +1,111 @@
-# 你可以像这样自定义 i18n
-intro:
-  desc: Valaxy 模版
-  hi: 你好，Valaxy
+site:
+  title: 星序流形
+  subtitle: 在流形的局部安放日常，于星序的深处遇见奇迹
+  author_status: 正在主序带上稳定发光
+
+nav:
+  posts: 文章
+  archives: 归档
+  categories: 分类
+  collections: 系列
+  projects: 项目
+  moments: 说说
+  tags: 标签
+  about: 关于
+  links: 友链
+
+sidebar:
+  friends: 我的小伙伴们
+  projects: 观测项目
+  moments: 日常说说
+  collections: 专题系列
+  anime_tier: 动画分组
+
+home:
+  badge: 星序流形 · STELLAR MANIFOLD
+  title: 在深空与日常之间，记录每一道微光
+  desc: 拓扑星序（Atoposyz）的个人空间。这里收录体系结构与分布式系统笔记、OI 历程、数学思考，以及二次元与生活中的点滴。
+  stats:
+    posts: 文章
+    collections: 系列
+    categories: 分类
+    tags: 标签
+  sections:
+    explore: 星图导航
+    series: 专题系列
+    recent: 最新文章
+    all_series: 全部系列
+    all_posts: 查看全部
+  quick:
+    posts_title: 全部文章
+    posts_desc: 技术笔记、OI 回忆与生活随笔
+    collections_title: 专题系列
+    collections_desc: 分布计算系统与服务器集群运维
+    projects_title: 观测项目
+    projects_desc: 脉动阵列仿真与动画喜好工具
+    moments_title: 日常说说
+    moments_desc: 即时感想与随手拍时间线
+    archives_title: 时间归档
+    archives_desc: 按年份回溯过往的文字星轨
+    links_title: 友情链接
+    links_desc: 星海同行，我的小伙伴们
+    about_title: 关于我
+    about_desc: 关于拓扑星序与星序流形站点
+    anime_tier_title: 动画分组
+    anime_tier_desc: 动画分级与分组榜单工具
+  untitled: 无标题
+  count_suffix: 篇
+
+pagination:
+  label: 文章分页
+  prev: 上一页
+  next: 下一页
+
+footer:
+  moe_icp: 萌ICP备20240313号
+  travel: 异次元之旅
+  travel_title: 异次元之旅-跃迁-我们一起去萌站成员的星球旅行吧！
+  live_before: '✦ 本观测站已运行 '
+  live_after: ''
+
+series:
+  start_reading: 开始阅读目录
+  read_from_start: 从头阅读
+  all_series: 全部系列
+  toc_title: 阅读目录
+  count: '{n} 篇'
+  total_count: '共 {n} 篇'
+  aria_label: 系列阅读目录
+
+moments:
+  aria_label: 说说时间线
+  subtitle: 日常感想与随手拍
+  loaded_count: '已加载 {n} 条'
+  write: 写说说
+  pinned: 置顶
+  view_image: '查看原图：{alt}'
+  view_image_index: '查看第 {n} 张原图'
+  failed: 说说暂时加载失败，可能是网络波动或服务端休眠中。
+  retry: 重新加载
+  loading: 正在加载…
+  loading_aria: 正在加载说说
+  empty: 目前还没有说说。
+  load_more: 加载更多
+
+projects:
+  aria_label: 项目与观测工具
+  lead: 这里收录了一些自己搭建的交互小工具、科研可视化页面与开源站点。
+  visit: 访问项目
+  source: 源码
+  items:
+    systolic_name: 脉动阵列故障模拟
+    systolic_desc: 面向计算机体系结构研究的脉动阵列（Systolic Array）故障注入与可视化仿真交互工具。
+    anime_tier_name: 动画分组 · Tier List
+    anime_tier_desc: 拖拽式动画分级与分组榜单工具，用来整理和对比看过的番剧作品。
+    anime_grid_name: 动画格子 · 生涯喜好表
+    anime_grid_desc: 高度自由的动画生涯个人喜好表生成器，记录并分享不同维度的二次元动画记忆。
+    blog_name: 星序流形 · 个人博客
+    blog_desc: 基于 Valaxy 与 Theme Yun 定制的深空主序星主题个人站点，承载课程笔记、运维文档与生活随笔。
+
+anxiary:
+  intro: Anxiary —— 由 anxiety 和 diary 组成，在这里安放思绪，写下你的 diary 吧。

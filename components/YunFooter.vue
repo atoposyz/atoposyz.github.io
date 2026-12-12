@@ -1,5 +1,8 @@
 <script lang="ts" setup>
 import YunFooter from 'valaxy-theme-yun/components/YunFooter.vue'
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
 </script>
 
 <template>
@@ -9,20 +12,20 @@ import YunFooter from 'valaxy-theme-yun/components/YunFooter.vue'
       <div class="beian-links">
         <a href="https://icp.gov.moe/?keyword=20240313" target="_blank" rel="noopener noreferrer" class="beian-link">
           <img class="beian-icon" src="https://icp.gov.moe/images/gov.svg" alt="" width="18" height="18" loading="lazy">
-          萌ICP备20240313号
+          {{ t('footer.moe_icp') }}
         </a>
         <span class="beian-divider" aria-hidden="true">·</span>
-        <a href="https://travel.moe/go.html" title="异次元之旅-跃迁-我们一起去萌站成员的星球旅行吧！" target="_blank" rel="noopener noreferrer" class="beian-link travel-link">
+        <a href="https://travel.moe/go.html" :title="t('footer.travel_title')" target="_blank" rel="noopener noreferrer" class="beian-link travel-link">
           <img class="beian-icon" src="https://travel.moe/images/icon/icon64green.png" alt="" width="18" height="18" loading="lazy">
-          异次元之旅
+          {{ t('footer.travel') }}
         </a>
       </div>
       <VCLiveTime start-time="2023-07-08">
         <template #live-time-before>
-          <span class="live-time-text">✦ 本观测站已运行 </span>
+          <span class="live-time-text">{{ t('footer.live_before') }}</span>
         </template>
         <template #live-time-after>
-          <span class="live-time-text"></span>
+          <span class="live-time-text">{{ t('footer.live_after') }}</span>
         </template>
       </VCLiveTime>
     </div>

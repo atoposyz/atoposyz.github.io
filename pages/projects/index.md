@@ -1,5 +1,7 @@
 ---
-title: 观测项目
+title:
+  zh-CN: 观测项目
+  en: Projects
 icon: i-ri-planet-line
 nav: false
 comment: false

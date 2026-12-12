@@ -1,7 +1,10 @@
 ---
-title: 系列
+title:
+  zh-CN: 系列
+  en: Series
 icon: i-ri-book-open-line
 nav: false
+comment: false
 ---
 
 <script setup>

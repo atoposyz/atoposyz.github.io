@@ -58,7 +58,10 @@ export default defineValaxyConfig<UserThemeConfig>({
 
     banner: {
       enable: true,
-      title: '星序流形',
+      title: {
+        'zh-CN': '星序流形',
+        'en': ['Stellar', 'Manifold'],
+      },
       cloud: {
         enable: true,
       },
@@ -80,47 +83,47 @@ export default defineValaxyConfig<UserThemeConfig>({
 
     nav: [
       {
-        text: '文章',
+        text: '$locale:nav.posts',
         link: '/posts/',
         icon: 'i-ri-article-line',
       },
       {
-        text: '归档',
+        text: '$locale:nav.archives',
         link: '/archives/',
         icon: 'i-ri-archive-line',
       },
       {
-        text: '分类',
+        text: '$locale:nav.categories',
         link: '/categories/',
         icon: 'i-ri-folder-line',
       },
       {
-        text: '系列',
+        text: '$locale:nav.collections',
         link: '/collections/',
         icon: 'i-ri-book-open-line',
       },
       {
-        text: '项目',
+        text: '$locale:nav.projects',
         link: '/projects/',
         icon: 'i-ri-planet-line',
       },
       {
-        text: '说说',
+        text: '$locale:nav.moments',
         link: '/moments/',
         icon: 'i-ri-chat-3-line',
       },
       {
-        text: '标签',
+        text: '$locale:nav.tags',
         link: '/tags/',
         icon: 'i-ri-price-tag-3-line',
       },
       {
-        text: '关于',
+        text: '$locale:nav.about',
         link: '/about/',
         icon: 'i-ri-user-line',
       },
       {
-        text: '友链',
+        text: '$locale:nav.links',
         link: '/links/',
         icon: 'i-ri-links-line',
       },
@@ -128,33 +131,33 @@ export default defineValaxyConfig<UserThemeConfig>({
 
     pages: [
       {
-        name: '我的小伙伴们',
+        name: '$locale:sidebar.friends',
         url: '/links/',
         icon: 'i-ri-links-line',
         color: '#60A5FA',
       },
       {
-        name: '观测项目',
+        name: '$locale:sidebar.projects',
         url: '/projects/',
         icon: 'i-ri-planet-line',
         color: '#A78BFA',
       },
       {
-        name: '日常说说',
+        name: '$locale:sidebar.moments',
         url: '/moments/',
         icon: 'i-ri-chat-3-line',
         color: '#38BDF8',
       },
       {
-        name: '专题系列',
+        name: '$locale:sidebar.collections',
         url: '/collections/',
         icon: 'i-ri-book-open-line',
         color: '#818CF8',
       },
       {
-        name: '动画格子',
-        url: 'https://atoposyz.github.io/AnimeTierList/grid/',
-        icon: 'i-ri-layout-grid-line',
+        name: '$locale:sidebar.anime_tier',
+        url: 'https://atoposyz.github.io/AnimeTierList/',
+        icon: 'i-ri-layout-row-fill',
         color: '#FBBF24',
       },
     ],

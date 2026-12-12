@@ -1,5 +1,11 @@
 <script setup lang="ts">
+import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
+
 interface ProjectItem {
+  key: string
   name: string
   code: string
   desc: string
@@ -10,57 +16,61 @@ interface ProjectItem {
   tags: string[]
 }
 
-const projects: ProjectItem[] = [
+const projects = computed<ProjectItem[]>(() => [
   {
-    name: '脉动阵列故障模拟',
+    key: 'systolic',
+    name: t('projects.items.systolic_name'),
     code: 'SYS-01',
-    desc: '面向计算机体系结构研究的脉动阵列（Systolic Array）故障注入与可视化仿真交互工具。',
+    desc: t('projects.items.systolic_desc'),
     url: 'https://atoposyz.github.io/systolic-fault-sim/',
     icon: 'i-ri-cpu-line',
     accent: '#38BDF8',
     tags: ['Architecture', 'Simulation', 'Interactive'],
   },
   {
-    name: '动画格子 · 生涯喜好表',
+    key: 'anime-tier',
+    name: t('projects.items.anime_tier_name'),
     code: 'ANI-02',
-    desc: '高度自由的动画生涯个人喜好表生成器，记录并分享不同维度的二次元动画记忆。',
-    url: 'https://atoposyz.github.io/AnimeTierList/grid/',
-    icon: 'i-ri-layout-grid-line',
-    accent: '#FBBF24',
-    tags: ['Anime', 'Grid Tool', 'Web'],
-  },
-  {
-    name: '动画分组 · Tier List',
-    code: 'ANI-03',
-    desc: '拖拽式动画分级与分组榜单工具，用来整理和对比看过的番剧作品。',
+    desc: t('projects.items.anime_tier_desc'),
     url: 'https://atoposyz.github.io/AnimeTierList/',
     icon: 'i-ri-layout-row-fill',
     accent: '#A78BFA',
     tags: ['Anime', 'Tier List', 'Web'],
   },
   {
-    name: '星序流形 · 个人博客',
+    key: 'anime-grid',
+    name: t('projects.items.anime_grid_name'),
+    code: 'ANI-03',
+    desc: t('projects.items.anime_grid_desc'),
+    url: 'https://atoposyz.github.io/AnimeTierList/grid/',
+    icon: 'i-ri-layout-grid-line',
+    accent: '#FBBF24',
+    tags: ['Anime', 'Grid Tool', 'Web'],
+  },
+  {
+    key: 'blog',
+    name: t('projects.items.blog_name'),
     code: 'OBS-04',
-    desc: '基于 Valaxy 与 Theme Yun 定制的深空主序星主题个人站点，承载课程笔记、运维文档与生活随笔。',
+    desc: t('projects.items.blog_desc'),
     url: 'https://atoposyz.github.io/',
     repo: 'https://github.com/atoposyz/atoposyz.github.io',
     icon: 'i-ri-planet-line',
     accent: '#66CCFF',
     tags: ['Valaxy', 'Vue 3', 'Deep Space'],
   },
-]
+])
 </script>
 
 <template>
-  <section class="projects-wrap" aria-label="项目与观测工具">
+  <section class="projects-wrap" :aria-label="t('projects.aria_label')">
     <p class="projects-lead">
-      这里收录了一些自己搭建的交互小工具、科研可视化页面与开源站点。
+      {{ t('projects.lead') }}
     </p>
 
     <div class="projects-grid">
       <article
         v-for="item in projects"
-        :key="item.name"
+        :key="item.key"
         class="project-card"
         :style="{ '--proj-accent': item.accent }"
       >
@@ -87,7 +97,7 @@ const projects: ProjectItem[] = [
             rel="noopener noreferrer"
             class="project-btn primary"
           >
-            <span>访问项目</span>
+            <span>{{ t('projects.visit') }}</span>
             <span class="i-ri-arrow-right-up-line" aria-hidden="true" />
           </a>
           <a
@@ -98,7 +108,7 @@ const projects: ProjectItem[] = [
             class="project-btn"
           >
             <span class="i-ri-github-line" aria-hidden="true" />
-            <span>源码</span>
+            <span>{{ t('projects.source') }}</span>
           </a>
         </div>
       </article>

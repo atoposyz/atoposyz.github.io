@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useCollections } from 'valaxy'
+import { useI18n } from 'vue-i18n'
 
+const { t } = useI18n()
 const { collections } = useCollections()
 </script>
 
@@ -16,7 +18,7 @@ const { collections } = useCollections()
         <span class="series-icon-wrap" aria-hidden="true">
           <span class="series-icon i-ri-book-open-line" />
         </span>
-        <span class="series-count">{{ collection.items?.length ?? 0 }} 篇</span>
+        <span class="series-count">{{ t('series.count', { n: collection.items?.length ?? 0 }) }}</span>
       </div>
 
       <div class="series-summary">
@@ -26,7 +28,7 @@ const { collections } = useCollections()
 
       <div class="series-card-footer">
         <span class="series-cta">
-          开始阅读目录
+          {{ t('series.start_reading') }}
           <span class="series-arrow" aria-hidden="true">→</span>
         </span>
       </div>

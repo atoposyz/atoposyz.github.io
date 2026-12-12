@@ -1,6 +1,5 @@
 ---
 layout: categories
-title: 分类
 nav: false
 toc: false
 comment: false

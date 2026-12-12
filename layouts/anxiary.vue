@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
+import { useI18n } from 'vue-i18n'
 
+const { t } = useI18n()
 const anxiaryContainer = ref<HTMLElement | null>(null)
 
 onMounted(() => {
@@ -35,7 +37,7 @@ onMounted(() => {
         <template #main-content>
           <section class="anxiary-card">
             <p class="anxiary-intro">
-              Anxiary —— 由 anxiety 和 diary 组成，在这里安放思绪，写下你的 diary 吧。
+              {{ t('anxiary.intro') }}
             </p>
             <div ref="anxiaryContainer" class="anxiary" />
           </section>

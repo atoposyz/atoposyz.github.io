@@ -1,4 +1,111 @@
-# you can custom locale
-intro:
-  desc: Valaxy Template
-  hi: Hello, Valaxy!
+site:
+  title: Stellar Manifold
+  subtitle: Anchoring daily life in local charts, meeting wonder along the main sequence
+  author_status: Shining steadily on the main sequence
+
+nav:
+  posts: Posts
+  archives: Archives
+  categories: Categories
+  collections: Series
+  projects: Projects
+  moments: Moments
+  tags: Tags
+  about: About
+  links: Friends
+
+sidebar:
+  friends: Friends
+  projects: Projects
+  moments: Moments
+  collections: Series
+  anime_tier: Anime Tier List
+
+home:
+  badge: STELLAR MANIFOLD · 星序流形
+  title: Between Deep Space and Daily Life, Recording Every Glimmer
+  desc: Personal space of Atoposyz. Notes on computer architecture, distributed systems, OI memories, mathematics, anime, and everyday fragments.
+  stats:
+    posts: Posts
+    collections: Series
+    categories: Categories
+    tags: Tags
+  sections:
+    explore: Star Chart
+    series: Featured Series
+    recent: Recent Posts
+    all_series: All Series
+    all_posts: View All
+  quick:
+    posts_title: All Posts
+    posts_desc: Tech notes, OI memories & life essays
+    collections_title: Series
+    collections_desc: Distributed computing & GPU cluster ops
+    projects_title: Projects
+    projects_desc: Systolic fault simulator & anime tools
+    moments_title: Moments
+    moments_desc: Short thoughts & photo timeline
+    archives_title: Archives
+    archives_desc: Trace past posts along the timeline
+    links_title: Friends
+    links_desc: Fellow travelers across the stars
+    about_title: About
+    about_desc: About Atoposyz & Stellar Manifold
+    anime_tier_title: Anime Tier List
+    anime_tier_desc: Drag-and-drop anime ranking tool
+  untitled: Untitled
+  count_suffix: posts
+
+pagination:
+  label: Post pagination
+  prev: Previous page
+  next: Next page
+
+footer:
+  moe_icp: Moe ICP 20240313
+  travel: Travel Moe
+  travel_title: Jump to another moe site across the universe!
+  live_before: '✦ Observatory online for '
+  live_after: ''
+
+series:
+  start_reading: Browse Contents
+  read_from_start: Start Reading
+  all_series: All Series
+  toc_title: Table of Contents
+  count: '{n} posts'
+  total_count: '{n} posts'
+  aria_label: Series table of contents
+
+moments:
+  aria_label: Moments timeline
+  subtitle: Daily thoughts & snapshots
+  loaded_count: '{n} loaded'
+  write: New Moment
+  pinned: Pinned
+  view_image: 'View full image: {alt}'
+  view_image_index: 'View image #{n}'
+  failed: Failed to load moments. The service might be temporarily unavailable.
+  retry: Retry
+  loading: Loading…
+  loading_aria: Loading moments
+  empty: No moments yet.
+  load_more: Load More
+
+projects:
+  aria_label: Projects & tools
+  lead: A collection of interactive web tools, architecture visualizations, and open-source sites I built.
+  visit: Open
+  source: Source
+  items:
+    systolic_name: Systolic Fault Simulator
+    systolic_desc: Interactive fault-injection and visualization simulator for systolic arrays in computer architecture research.
+    anime_tier_name: Anime Tier List
+    anime_tier_desc: Drag-and-drop anime tier ranking tool for organizing and comparing watched series.
+    anime_grid_name: Anime Preference Grid
+    anime_grid_desc: Customizable anime life-preference grid generator to record and share favorite shows.
+    blog_name: Stellar Manifold Blog
+    blog_desc: Deep-space main-sequence themed personal blog built with Valaxy & Theme Yun for notes, ops guides, and essays.
+
+anxiary:
+  intro: Anxiary — a blend of anxiety and diary. Set your thoughts down here.

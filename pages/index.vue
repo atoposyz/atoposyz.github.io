@@ -6,7 +6,9 @@ meta:
 <script setup lang="ts">
 import { useCategories, useCollections, usePostList, useTags } from 'valaxy'
 import { computed } from 'vue'
+import { useI18n } from 'vue-i18n'
 
+const { t } = useI18n()
 const allPosts = usePostList()
 const { collections } = useCollections()
 const categories = useCategories()
@@ -19,13 +21,14 @@ const visiblePosts = computed(() =>
 const recentPosts = computed(() => visiblePosts.value.slice(0, 6))
 
 const stats = computed(() => [
-  { label: '文章', count: visiblePosts.value.length, to: '/posts/', icon: 'i-ri-article-line' },
-  { label: '系列', count: collections.value.length, to: '/collections/', icon: 'i-ri-book-open-line' },
-  { label: '分类', count: Array.from(categories.value.children).length, to: '/categories/', icon: 'i-ri-folder-line' },
-  { label: '标签', count: tags.value.size, to: '/tags/', icon: 'i-ri-price-tag-3-line' },
+  { key: 'posts', label: t('home.stats.posts'), count: visiblePosts.value.length, to: '/posts/', icon: 'i-ri-article-line' },
+  { key: 'collections', label: t('home.stats.collections'), count: collections.value.length, to: '/collections/', icon: 'i-ri-book-open-line' },
+  { key: 'categories', label: t('home.stats.categories'), count: Array.from(categories.value.children).length, to: '/categories/', icon: 'i-ri-folder-line' },
+  { key: 'tags', label: t('home.stats.tags'), count: tags.value.size, to: '/tags/', icon: 'i-ri-price-tag-3-line' },
 ])
 
 interface QuickLink {
+  key: string
   title: string
   desc: string
   to: string
@@ -34,65 +37,73 @@ interface QuickLink {
   external?: boolean
 }
 
-const quickLinks: QuickLink[] = [
+const quickLinks = computed<QuickLink[]>(() => [
   {
-    title: '全部文章',
-    desc: '技术笔记、OI 回忆与生活随笔',
+    key: 'posts',
+    title: t('home.quick.posts_title'),
+    desc: t('home.quick.posts_desc'),
     to: '/posts/',
     icon: 'i-ri-article-line',
     accent: '#38BDF8',
   },
   {
-    title: '专题系列',
-    desc: '分布计算系统与服务器集群运维',
+    key: 'collections',
+    title: t('home.quick.collections_title'),
+    desc: t('home.quick.collections_desc'),
     to: '/collections/',
     icon: 'i-ri-book-open-line',
     accent: '#818CF8',
   },
   {
-    title: '观测项目',
-    desc: '脉动阵列仿真与动画喜好工具',
+    key: 'projects',
+    title: t('home.quick.projects_title'),
+    desc: t('home.quick.projects_desc'),
     to: '/projects/',
     icon: 'i-ri-planet-line',
     accent: '#A78BFA',
   },
   {
-    title: '日常说说',
-    desc: '即时感想与随手拍时间线',
+    key: 'moments',
+    title: t('home.quick.moments_title'),
+    desc: t('home.quick.moments_desc'),
     to: '/moments/',
     icon: 'i-ri-chat-3-line',
     accent: '#66CCFF',
   },
   {
-    title: '时间归档',
-    desc: '按年份回溯过往的文字星轨',
+    key: 'archives',
+    title: t('home.quick.archives_title'),
+    desc: t('home.quick.archives_desc'),
     to: '/archives/',
     icon: 'i-ri-archive-line',
     accent: '#F59E0B',
   },
   {
-    title: '友情链接',
-    desc: '星海同行，我的小伙伴们',
+    key: 'links',
+    title: t('home.quick.links_title'),
+    desc: t('home.quick.links_desc'),
     to: '/links/',
     icon: 'i-ri-links-line',
     accent: '#34D399',
   },
   {
-    title: '关于我',
-    desc: '关于拓扑星序与星序流形站点',
+    key: 'about',
+    title: t('home.quick.about_title'),
+    desc: t('home.quick.about_desc'),
     to: '/about/',
     icon: 'i-ri-user-line',
     accent: '#60A5FA',
   },
   {
-    title: '故障模拟',
-    desc: '脉动阵列故障仿真交互工具',
-    to: 'https://atoposyz.github.io/systolic-fault-sim/',
-    icon: 'i-ri-cpu-line',
-    accent: '#2DD4BF',
+    key: 'anime-tier',
+    title: t('home.quick.anime_tier_title'),
+    desc: t('home.quick.anime_tier_desc'),
+    to: 'https://atoposyz.github.io/AnimeTierList/',
+    icon: 'i-ri-layout-row-fill',
+    accent: '#FBBF24',
     external: true,
   },
-]
+])
 
 function formatDate(date: string | number | Date | undefined): string {
   if (!date)
@@ -122,23 +133,23 @@ function stripHtml(raw: string | undefined): string {
 <template>
   <div class="home-shell">
     <!-- Deep Space Observatory Welcome Card -->
-    <section class="welcome-card" aria-label="站点欢迎区">
+    <section class="welcome-card" :aria-label="t('home.badge')">
       <div class="spectrum-bar" aria-hidden="true" />
       <div class="welcome-badge">
         <span class="i-ri-planet-line" aria-hidden="true" />
-        <span>星序流形 · STELLAR MANIFOLD</span>
+        <span>{{ t('home.badge') }}</span>
       </div>
       <h2 class="welcome-title">
-        在深空与日常之间，记录每一道微光
+        {{ t('home.title') }}
       </h2>
       <p class="welcome-desc">
-        拓扑星序（Atoposyz）的个人空间。这里收录体系结构与分布式系统笔记、OI 历程、数学思考，以及二次元与生活中的点滴。
+        {{ t('home.desc') }}
       </p>
 
       <div class="stats-bar">
         <RouterLink
           v-for="item in stats"
-          :key="item.label"
+          :key="item.key"
           :to="item.to"
           class="stat-pill"
         >
@@ -150,16 +161,16 @@ function stripHtml(raw: string | undefined): string {
     </section>
 
     <!-- Quick Links Grid -->
-    <section class="home-section" aria-label="星图导航">
+    <section class="home-section" :aria-label="t('home.sections.explore')">
       <header class="section-header">
         <h2 class="section-title">
           <span class="i-ri-compass-3-line section-icon" aria-hidden="true" />
-          星图导航
+          {{ t('home.sections.explore') }}
         </h2>
       </header>
 
       <div class="quick-grid">
-        <template v-for="item in quickLinks" :key="item.title">
+        <template v-for="item in quickLinks" :key="item.key">
           <a
             v-if="item.external"
             :href="item.to"
@@ -202,14 +213,14 @@ function stripHtml(raw: string | undefined): string {
     </section>
 
     <!-- Featured Series -->
-    <section v-if="collections.length" class="home-section" aria-label="专题系列">
+    <section v-if="collections.length" class="home-section" :aria-label="t('home.sections.series')">
       <header class="section-header">
         <h2 class="section-title">
           <span class="i-ri-book-open-line section-icon" aria-hidden="true" />
-          专题系列
+          {{ t('home.sections.series') }}
         </h2>
         <RouterLink to="/collections/" class="section-more">
-          全部系列
+          {{ t('home.sections.all_series') }}
           <span class="i-ri-arrow-right-line" aria-hidden="true" />
         </RouterLink>
       </header>
@@ -223,7 +234,7 @@ function stripHtml(raw: string | undefined): string {
         >
           <div class="home-series-top">
             <span class="home-series-badge">
-              {{ col.items?.length ?? 0 }} 篇
+              {{ t('series.count', { n: col.items?.length ?? 0 }) }}
             </span>
             <span class="i-ri-arrow-right-up-line home-series-arrow" aria-hidden="true" />
           </div>
@@ -234,14 +245,14 @@ function stripHtml(raw: string | undefined): string {
     </section>
 
     <!-- Recent Posts -->
-    <section v-if="recentPosts.length" class="home-section" aria-label="最新观测记录">
+    <section v-if="recentPosts.length" class="home-section" :aria-label="t('home.sections.recent')">
       <header class="section-header">
         <h2 class="section-title">
           <span class="i-ri-sparkling-2-line section-icon" aria-hidden="true" />
-          最新文章
+          {{ t('home.sections.recent') }}
         </h2>
         <RouterLink to="/posts/" class="section-more">
-          查看全部
+          {{ t('home.sections.all_posts') }}
           <span class="i-ri-arrow-right-line" aria-hidden="true" />
         </RouterLink>
       </header>
@@ -259,7 +270,7 @@ function stripHtml(raw: string | undefined): string {
               {{ getCategoryLabel(post.categories) }}
             </span>
           </div>
-          <h3 class="recent-title">{{ post.title || '无标题' }}</h3>
+          <h3 class="recent-title">{{ post.title || t('home.untitled') }}</h3>
           <p v-if="stripHtml(post.excerpt)" class="recent-excerpt">
             {{ stripHtml(post.excerpt) }}
           </p>
