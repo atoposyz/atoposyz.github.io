@@ -2,6 +2,7 @@ import { defineSiteConfig } from 'valaxy'
 
 export default defineSiteConfig({
   url: 'https://atoposyz.github.io/',
+  favicon: '/favicon.svg',
   lang: 'zh-CN',
   title: '星序流形',
   subtitle: '在流形的局部安放日常，于星序的深处遇见奇迹',
