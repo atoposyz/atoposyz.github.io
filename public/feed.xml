@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
-        <title>拓扑星序</title>
+        <title>星序流形</title>
         <link>https://atoposyz.github.io/</link>
-        <description>Atoposyz 的个人博客 — 拓扑星序</description>
-        <lastBuildDate>Sat, 12 Dec 2026 14:21:52 GMT</lastBuildDate>
+        <description>拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。</description>
+        <lastBuildDate>Sat, 12 Dec 2026 14:43:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
-            <title>拓扑星序</title>
+            <title>星序流形</title>
             <url>https://atoposyz.github.io/atoposyz.jpg</url>
             <link>https://atoposyz.github.io/</link>
         </image>
-        <copyright>CC BY-NC-SA 4.0 2026 © Atoposyz</copyright>
+        <copyright>CC BY-NC-SA 4.0 2026 © 拓扑星序</copyright>
         <atom:link href="https://atoposyz.github.io/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[服务器运维笔记03 作业调度与资源管理系统]]></title>
@@ -24,7 +24,7 @@
 <p>Slurm 是一款开源的工作负载管理器，旨在高效管理几乎任何工作负载，并在超大规模环境下提供经过验证的吞吐量。它采用由控制器、节点和分区组成的分层结构，根据策略和资源分配作业，从而优化工作负载</p>
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[服务器运维笔记02 NIS 和 NFS]]></title>
@@ -36,7 +36,7 @@
 <p>在管理多个服务器之后，面对更多用户使用服务器的需求，要在每一台机器维护用户信息时一件非常麻烦的事情；同时，用户也不希望自己的数据只能在一台机器上使用。面对多台性能相同的机器，用户有选择机器登录</p>
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[服务器运维笔记01 单机管理]]></title>
@@ -49,7 +49,7 @@
 </blockquote>
 <h2>Linux 的升级与安装</h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[服务器运维笔记00 目录与概述]]></title>
@@ -60,7 +60,7 @@
             <content:encoded><![CDATA[<p>服务器的管理与运维是一门技术活。从2年前接到老师交给我的服务器管理任务后，我便开始了学习之路（在若干错误与事故中）。在2026年年末之际，我将运维故事与经验去敏后整理为一系列笔记。</p>
 <p>运维笔记</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[体系结构A会错误注入分析论文全集 (2021-2025)]]></title>
@@ -73,7 +73,7 @@
 <strong>检索方式</strong>:</p>
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025" target="_blank">https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[容错系统复习]]></title>
@@ -89,7 +89,7 @@
 <li>**z(t), f(t)</li>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[信息安全原理复习重点]]></title>
@@ -110,7 +110,7 @@
 <li></li>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfISP" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfISP</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统备考重点]]></title>
@@ -125,7 +125,7 @@
 <li>在使用公开密钥加密方法实现数字签名时，A向B发</li>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第十章 分布式共享存储器]]></title>
@@ -141,7 +141,7 @@
 <h3>什么是分布式共享存储器</h3>
 <p>分布式共享存储器系统是分布式操作系</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_10" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_10</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第九章 分布式调度]]></title>
@@ -156,7 +156,7 @@
 <h3>分类</h3>
 <p>![](<a href="https://github.com/atoposyz/picx-images">https://github.com/atoposyz/picx-images</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_9" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_9</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第八章 分布式文件系统]]></title>
@@ -170,7 +170,7 @@
 <li>存储设备不是单一的集中的数据存储器，而是有多个独立的存储设备</li>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_8" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_8</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第七章 分布式数据管理]]></title>
@@ -184,7 +184,7 @@
 <h3>顺序一致性（可线性化一致性）</h3>
 <p>![](ht</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_7" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_7</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第六章 容错技术]]></title>
@@ -199,7 +199,7 @@
 <p>RAID（廉价磁盘冗余阵列）：位交错技术将数据分布到多个磁盘中</p>
 <h3></h3>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_6" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_6</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第五章 死锁]]></title>
@@ -214,7 +214,7 @@
 <p><strong>等待图</strong>：i-&gt;j，i等待j用完资源</p>
 <p><strong>资源分配图</strong>：进程指向资源</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_5" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_5</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[雪夜随想]]></title>
@@ -225,7 +225,7 @@
             <content:encoded><![CDATA[<p>昨天淅淅沥沥的，今日终于穿上了银装。我上午漫步清湖，晚上绕五月花广场转悠。有人说我喜欢挨冻，但他说的不对，我也喜欢被淋。</p>
 <p>学期初，老师鼓励大家投稿《我与吉大的100天》，研究生是新的生活，自</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/MemoryOfSnow" target="_blank">https://atoposyz.github.io/posts/records/MemoryOfSnow</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第四章 同步和互斥]]></title>
@@ -241,7 +241,7 @@
 </ul>
 <h2>同</h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_4" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_4</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第三章 命名和保护]]></title>
@@ -256,7 +256,7 @@
 <li>标识符：标识符与实体一一对应，对一个对象进行操作或访问时，往往需要将它</li>
 </ul>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_3" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_3</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第二章 进程通信]]></title>
@@ -270,7 +270,7 @@
 <h4>无名管道</h4>
 <p>无名管道只能在有亲缘关系的进程之间使用(例如父进程和子进</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_2" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_2</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[分布计算系统笔记——第一章 绪论]]></title>
@@ -284,7 +284,7 @@
 <li>由于硬件性能</li>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_1" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_1</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[FPGA快速实践]]></title>
@@ -295,7 +295,7 @@
             <content:encoded><![CDATA[<h2>快速启动一个可用的脉动阵列</h2>
 <p>以导入一个<a href="https://github.com/Buck008/Transformer-Accelerator-Based-on-FPGA">开源的脉动阵列</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/FPGA_start" target="_blank">https://atoposyz.github.io/posts/notes/FPGA_start</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[观洛天依无限共鸣演唱会线下观演会有感]]></title>
@@ -305,7 +305,7 @@
             <description><![CDATA[今天是看洛天依演唱会的线下观演会的日子，虽然我没有钱去上海看真正的演唱会，但12周年的录播，想在线下和大家一起看。我很害怕，害怕和不认识的同好说话，害怕看演唱会没有感觉，害怕自己对于洛天依的喜爱渐渐消失而不自知。中午肚子很痛，心想无论如何一定要先看完再去医院，但是洗完头打扮好出门后，却一点也不痛了。找影院找了很久，最后在群友的帮助下找到了。一位老师塞给我3个她自制的小卡片，影院的staff给我发周…]]></description>
             <content:encoded><![CDATA[<p>![Image_1728313043275](<a href="https://github.com/atoposyz/picx-images-hosting/raw/master/Image_1728313043">https://github.com/atoposyz/picx-images-hosting/raw/master/Image_1728313043</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024" target="_blank">https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[《四月是你的谎言》补番记录与观后感]]></title>
@@ -320,7 +320,7 @@
 <p>Y:看四谎不敢开弹幕<br>第一集还开弹</p>
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/YourLifeInApril" target="_blank">https://atoposyz.github.io/posts/records/YourLifeInApril</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[科研日记 2024.08.27]]></title>
@@ -331,7 +331,7 @@
             <content:encoded><![CDATA[<p>本来是买了一个本子来写日记的，但上个学期写了那么几天日记，就再也没碰过那个本子了，现在想来，已经好几个月了。倘若再打开那个本子，中间空着的俩月的经历可补不完。</p>
 <p>暑假里虽然每天都往计算机楼跑，</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/DiaryOfKeyan240827" target="_blank">https://atoposyz.github.io/posts/records/DiaryOfKeyan240827</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[2023动画年度盘点]]></title>
@@ -342,7 +342,7 @@
             <content:encoded><![CDATA[<h3>动画盘点表</h3>
 <p><img src="https://github.com/atoposyz/picx-images-hosting/raw/master/image.8kzzfjw54t.webp" alt=""></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/anime/anime2023" target="_blank">https://atoposyz.github.io/posts/anime/anime2023</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[参与项目]]></title>
@@ -357,7 +357,7 @@
 <p><a href="https://github.com/GGN-2015/HocLog">个人博客系统</a>(private)</p>
 <p><a href="https://github.com/atoposyz/BlockDodge">c#横版避障小游戏</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/website/github" target="_blank">https://atoposyz.github.io/posts/website/github</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[本网站的建站故事]]></title>
@@ -368,7 +368,7 @@
             <content:encoded><![CDATA[<h2>前身</h2>
 <p>2023年在分布式软件开发（DSD）课中，我负责我组<strong>全部</strong>的小组网站建设，使用<code>Github Pages</code>几乎完全手写了一个静态博客网站，包括主页、文章列表页、文章详情页，</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/website/website" target="_blank">https://atoposyz.github.io/posts/website/website</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[Huffman-Zip]]></title>
@@ -381,7 +381,7 @@
 #include &lt;queue&gt;
 #include &lt;vect</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/Huffman-Zip" target="_blank">https://atoposyz.github.io/posts/notes/Huffman-Zip</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[上机实验二解题报告]]></title>
@@ -397,7 +397,7 @@
 <p>本题需要多次查询数列项的值，因此不能每次从头开始查询，这会大大浪费时间</p>
 <p>本题我在递归求解的过程</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/solutions/Lab-Report-2" target="_blank">https://atoposyz.github.io/posts/solutions/Lab-Report-2</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[第七讲 宋词：婉约之曲与豪放之声]]></title>
@@ -412,7 +412,7 @@
 重湖叠巘清嘉，有三</p>
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/College-Literature" target="_blank">https://atoposyz.github.io/posts/notes/College-Literature</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[P2024 食物链]]></title>
@@ -425,7 +425,7 @@
 #include &lt;cmath&gt;
 #include &lt;cs</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P2024" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P2024</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[11.13模拟赛总结]]></title>
@@ -437,7 +437,7 @@
 <h2>时间分配</h2>
 <p>初读试题，第一题曾经做过，是一个小模拟，第二题的子任务十分有做头，第三题的问题描述很好看，部分分给得眼花缭乱，给人一种“云深不知处”的</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[11.12模拟赛总结]]></title>
@@ -449,7 +449,7 @@
 <p>略读三道题目，T1是之前做过的题目，也基本忘得差不多了，T2是关于字符串的问题，大概好几个月没碰到这种题了，T3是树上的问题，难度较大</p>
 <p>因此决定前一个小时做T1和对拍，</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[题解 P2661 【信息传递】]]></title>
@@ -461,7 +461,7 @@
 <p>（<s>其实是我模拟赛的时候先想的拓扑序，又想的并查集，然后一步步改成了现在这个样子</s>）</p>
 <h2>思路</h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P2661" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P2661</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[11.11模拟赛总结]]></title>
@@ -474,7 +474,7 @@
 <h2>时间分配</h2>
 <p>初步读题，T1做过，T2一看</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[11.9模拟赛总结]]></title>
@@ -487,7 +487,7 @@
 <h2>做题思路</h2>
 <p>首先略读了三道题，发</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[扩展欧几里得（exgcd模板）]]></title>
@@ -499,7 +499,7 @@
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/exgcd" target="_blank">https://atoposyz.github.io/posts/high-school/exgcd</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[发糖果（拓扑排序模板）]]></title>
@@ -512,7 +512,7 @@
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #include &lt;cs</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Distributing-Candies" target="_blank">https://atoposyz.github.io/posts/high-school/Distributing-Candies</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[高斯消元]]></title>
@@ -524,7 +524,7 @@
 <h2>消元法说明</h2>
 <p>消元法是将方程组中的一方程的未知数用含有另一未知数的代数式表示，并将其带入到另一方程中，这就消去了一未知数，得到一解；或将方程组中的一方程</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Gaussian-Elimination" target="_blank">https://atoposyz.github.io/posts/high-school/Gaussian-Elimination</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[又一次求助]]></title>
@@ -537,7 +537,7 @@
 <p>&amp;</p>
 <p>![](https</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Another-Request" target="_blank">https://atoposyz.github.io/posts/high-school/Another-Request</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[关于我]]></title>
@@ -552,7 +552,7 @@
 </blockquote>
 <p>千万不要问18级的学长学姐关于我的</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/aboutme" target="_blank">https://atoposyz.github.io/posts/high-school/aboutme</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[全概率公式]]></title>
@@ -564,7 +564,7 @@
 <p>先举个例子，小张从家到公司上班总共有三条路可以直达（如下图），但是每条路每天拥堵的可能性不太一样，由于路的远近不同，选择每条路的概率如下：</p>
 <p>$P(L_1)=0.5,P(L_2)=0.3,P(L_3)=0.2$</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem" target="_blank">https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[Xuan_Fly Loves Math]]></title>
@@ -579,7 +579,7 @@ using namespace std;
 ll a,b;
 doubl</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math" target="_blank">https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[Pollar Rho算法]]></title>
@@ -595,7 +595,7 @@ doubl</code></pre>
 </ul>
 <p>![QQ截图20191103183659.png](<a href="https://i.loli.net/2019/11/03/d7QX3ihSUON">https://i.loli.net/2019/11/03/d7QX3ihSUON</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm" target="_blank">https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[解方程]]></title>
@@ -613,7 +613,7 @@ doubl</code></pre>
 <li>对于一个 $x$ 和模数 $p$，我们设 $x=k</li>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solving-Equations" target="_blank">https://atoposyz.github.io/posts/high-school/Solving-Equations</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[秦九韶算法]]></title>
@@ -627,7 +627,7 @@ using namespace std;
 int n,x,a[N],mod;
 int main</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Horner-Algorithm" target="_blank">https://atoposyz.github.io/posts/high-school/Horner-Algorithm</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[LaTeX 字体语法总结]]></title>
@@ -640,7 +640,7 @@ int main</code></pre>
 <p>$\mathfrak{mathfrak1234}$</p>
 <p>\mathrm{}</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[模板练习]]></title>
@@ -652,7 +652,7 @@ int main</code></pre>
 <h2>拓扑排序</h2>
 <h3>[发糖果](<a href="http://oj">http://oj</a>.</h3>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Template-Practice" target="_blank">https://atoposyz.github.io/posts/high-school/Template-Practice</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[模拟赛总结]]></title>
@@ -663,7 +663,7 @@ int main</code></pre>
             <content:encoded><![CDATA[<h2>$\mathcal{XuanFly's}$ 模拟赛总结</h2>
 <p>$\color{navy}{written}$ $\color{navy}{with}$ $\LaTeX $ $&amp;$ $ \m</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[Apple Tree 2]]></title>
@@ -675,7 +675,7 @@ int main</code></pre>
 <p>有一颗 $n$ 个节点的苹果树，最初每个节点上都有 $1$ 个苹果，并且每个节点在操作的过程中只会处在有 $1$ 个苹果和没有苹果两种状态之一。</p>
 <p>有 $m$ 个操作，操作分</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/apple-tree-2" target="_blank">https://atoposyz.github.io/posts/high-school/apple-tree-2</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[线段树与树状数组]]></title>
@@ -687,7 +687,7 @@ int main</code></pre>
 <pre><code class="language-cpp">#include &lt;iostream&gt;
 #incl</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree" target="_blank">https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[ST表]]></title>
@@ -702,7 +702,7 @@ int main</code></pre>
 #include &lt;cmath&gt;
 #</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/ST-Table" target="_blank">https://atoposyz.github.io/posts/high-school/ST-Table</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[疾病管理]]></title>
@@ -714,7 +714,7 @@ int main</code></pre>
 <h2>题面如下</h2>
 <p>有 $N$ 头牛，它们可能患有 $D$</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Disease-Manangement" target="_blank">https://atoposyz.github.io/posts/high-school/Disease-Manangement</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[错误集锦]]></title>
@@ -727,7 +727,7 @@ int main</code></pre>
 		int u = q[hd++];
 		</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Common-Mistakes" target="_blank">https://atoposyz.github.io/posts/high-school/Common-Mistakes</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[题解链接 使用 Ctrl + F 查找]]></title>
@@ -741,7 +741,7 @@ int main</code></pre>
 </ul>
 <h1>[P4198 楼房</h1>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-Link" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-Link</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[题解 P4155 【[SCOI2015]国旗计划】]]></title>
@@ -751,7 +751,7 @@ int main</code></pre>
             <description><![CDATA[被老师布置作业的我（蒟蒻）无助地翻开题解，只见大佬们又是template又是namespace的，看得我一脸懵，被迫学习了一篇CSDN的题解，现说一说些微的体会来加深自己的印象 本文灵感来自于CSDN @jerome_wei 首先环上的问题我们一般改成链来做，其主要方法是输入完数据后再复制一遍加到原数组后面 另外我们使用struct定义每个士兵的编号以及奔袭区间 关于上文中的sort…]]></description>
             <content:encoded><![CDATA[<p>被老师布置作业的我（蒟蒻）无助地翻开题解，只见大佬们又是<code>template</code>又是<code>namespace</code>的，看得我一脸懵，被迫学习了一篇<code>CSDN</code>的题解，现说一说些微的体会来加深<s>自己的</s>印象</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P4155" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P4155</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[树的遍历——DFS与BFS]]></title>
@@ -763,7 +763,7 @@ int main</code></pre>
 <h3>题目描述</h3>
 <p>给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 <strong>DFS</strong> 与一次 *</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS" target="_blank">https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[背包问题]]></title>
@@ -775,7 +775,7 @@ int main</code></pre>
 <p><strong>题目描述 Description</strong></p>
 <p>你有一个容量为 $M$ 的背包，和 $N$ 种物品。</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Knapsack-Problem" target="_blank">https://atoposyz.github.io/posts/high-school/Knapsack-Problem</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[我继续吃柠檬]]></title>
@@ -785,7 +785,7 @@ int main</code></pre>
             <description><![CDATA[————二维偏序 柠檬树上有 n 颗柠檬，编号从 1 到 n，每一颗柠檬都具有美感 $a_i$ 和酸度 $b_i$ 两个属性。 现在我想从树上摘柠檬吃，设每颗柠檬能带给我的快乐值为 $e_i$，$e_i$ 等于除了柠檬 i 自身以外，美感和酸度均不大于柠檬 i 的柠檬数量，即： $e_i=\sum_j1$，其中 $1\leq j \leq n$ 且 $i \neq j$ 且 $a_j \leq…]]></description>
             <content:encoded><![CDATA[<h2><a href="http://oj.ipoweru.cn/problem/22606">#22606. 我继续吃柠檬</a></h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons" target="_blank">https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[_rqy's Code Style for OI]]></title>
@@ -797,7 +797,7 @@ int main</code></pre>
 <p>本文介绍<code>_rqy</code>的OI中的代码规范。其来源主要为<code>_rqy</code>的长期积累及参考<code>Google</code>代码规范、<code>Menci</code>的规范。</p>
 <p>Inspired by <a href="https://oi.men.ci/code-style-oi/">Menci’s Code Sytle for OI</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI" target="_blank">https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[最大矩形面积]]></title>
@@ -809,7 +809,7 @@ int main</code></pre>
 <p>题目描述<br>
 给出一个柱形统计图，图中有n个项目，它的每个项目的宽度是1， 高度为$h_i$。</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area" target="_blank">https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[OI旅程]]></title>
@@ -823,7 +823,7 @@ int main</code></pre>
 <p>2019.8.19 21:09</p>
 <p>![艰难的一步](<a href="https://cdn.luogu.com.cn">https://cdn.luogu.com.cn</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/OItravel" target="_blank">https://atoposyz.github.io/posts/high-school/OItravel</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[题解 P1011 【车站】]]></title>
@@ -837,7 +837,7 @@ int main</code></pre>
 <p>用（x,y）代表a和b的系数</p>
 <p>|  | 1 | 2 |</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P1011" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P1011</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
         <item>
             <title><![CDATA[个人简介 高中版]]></title>
@@ -852,7 +852,7 @@ int main</code></pre>
 <p>《西江月·证明》</p>
 <p>即得易见平</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version" target="_blank">https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version</a> 阅读全文。</p>]]></content:encoded>
-            <author>Atoposyz</author>
+            <author>拓扑星序</author>
         </item>
     </channel>
 </rss>

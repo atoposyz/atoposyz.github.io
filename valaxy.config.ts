@@ -58,7 +58,7 @@ export default defineValaxyConfig<UserThemeConfig>({
 
     banner: {
       enable: true,
-      title: '拓扑星序',
+      title: '星序流形',
       cloud: {
         enable: true,
       },

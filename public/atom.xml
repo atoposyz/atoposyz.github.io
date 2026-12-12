@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://atoposyz.github.io/</id>
-    <title>拓扑星序</title>
-    <updated>2026-12-12T14:21:52.439Z</updated>
+    <title>星序流形</title>
+    <updated>2026-12-12T14:43:58.519Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
-        <name>Atoposyz</name>
+        <name>拓扑星序</name>
     </author>
     <link rel="alternate" href="https://atoposyz.github.io/"/>
     <link rel="self" href="https://atoposyz.github.io/atom.xml"/>
-    <subtitle>Atoposyz 的个人博客 — 拓扑星序</subtitle>
+    <subtitle>拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。</subtitle>
     <logo>https://atoposyz.github.io/atoposyz.jpg</logo>
     <icon>https://atoposyz.github.io/favicon.svg</icon>
-    <rights>CC BY-NC-SA 4.0 2026 © Atoposyz</rights>
+    <rights>CC BY-NC-SA 4.0 2026 © 拓扑星序</rights>
     <entry>
         <title type="html"><![CDATA[服务器运维笔记03 作业调度与资源管理系统]]></title>
         <id>https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm</id>
@@ -24,7 +24,7 @@
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-03-slurm</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2026-12-07T09:20:09.000Z</published>
     </entry>
@@ -39,7 +39,7 @@
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-02-nisnfs</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2026-12-03T08:46:00.000Z</published>
     </entry>
@@ -55,7 +55,7 @@
 <h2>Linux 的升级与安装</h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-01-single</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2026-12-02T09:39:04.000Z</published>
     </entry>
@@ -69,7 +69,7 @@
 <p>运维笔记</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index" target="_blank">https://atoposyz.github.io/posts/gpu-cluster/server-ops-00-index</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2026-11-26T09:03:14.000Z</published>
     </entry>
@@ -85,7 +85,7 @@
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025" target="_blank">https://atoposyz.github.io/posts/research/CCF-Arch-Fault-Injection-Survey-2021-2025</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2026-06-29T20:48:22.000Z</published>
     </entry>
@@ -104,7 +104,7 @@
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfFaultTorrence</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2025-06-16T19:07:56.000Z</published>
     </entry>
@@ -128,7 +128,7 @@
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfISP" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfISP</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-12-05T16:28:55.000Z</published>
     </entry>
@@ -146,7 +146,7 @@
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_highlight</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-12-02T12:00:00.000Z</published>
     </entry>
@@ -165,7 +165,7 @@
 <p>分布式共享存储器系统是分布式操作系</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_10" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_10</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-29T22:25:00.000Z</published>
     </entry>
@@ -183,7 +183,7 @@
 <p>![](<a href="https://github.com/atoposyz/picx-images">https://github.com/atoposyz/picx-images</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_9" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_9</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-29T20:30:00.000Z</published>
     </entry>
@@ -200,7 +200,7 @@
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_8" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_8</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-28T21:00:00.000Z</published>
     </entry>
@@ -217,7 +217,7 @@
 <p>![](ht</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_7" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_7</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-28T20:25:00.000Z</published>
     </entry>
@@ -235,7 +235,7 @@
 <h3></h3>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_6" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_6</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-27T20:20:00.000Z</published>
     </entry>
@@ -253,7 +253,7 @@
 <p><strong>资源分配图</strong>：进程指向资源</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_5" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_5</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-27T20:00:00.000Z</published>
     </entry>
@@ -267,7 +267,7 @@
 <p>学期初，老师鼓励大家投稿《我与吉大的100天》，研究生是新的生活，自</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/MemoryOfSnow" target="_blank">https://atoposyz.github.io/posts/records/MemoryOfSnow</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-27T00:07:07.000Z</published>
     </entry>
@@ -286,7 +286,7 @@
 <h2>同</h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_4" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_4</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-26T20:25:00.000Z</published>
     </entry>
@@ -304,7 +304,7 @@
 </ul>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_3" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_3</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-26T20:10:30.000Z</published>
     </entry>
@@ -321,7 +321,7 @@
 <p>无名管道只能在有亲缘关系的进程之间使用(例如父进程和子进</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_2" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_2</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-25T20:25:11.000Z</published>
     </entry>
@@ -338,7 +338,7 @@
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/courses/CourseOfDCS_1" target="_blank">https://atoposyz.github.io/posts/courses/CourseOfDCS_1</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-11-25T20:22:26.000Z</published>
     </entry>
@@ -352,7 +352,7 @@
 <p>以导入一个<a href="https://github.com/Buck008/Transformer-Accelerator-Based-on-FPGA">开源的脉动阵列</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/FPGA_start" target="_blank">https://atoposyz.github.io/posts/notes/FPGA_start</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-10-08T21:54:00.000Z</published>
     </entry>
@@ -365,7 +365,7 @@
         <content type="html"><![CDATA[<p>![Image_1728313043275](<a href="https://github.com/atoposyz/picx-images-hosting/raw/master/Image_1728313043">https://github.com/atoposyz/picx-images-hosting/raw/master/Image_1728313043</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024" target="_blank">https://atoposyz.github.io/posts/records/LuoTianyi_Concert2024</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-10-07T23:54:12.000Z</published>
     </entry>
@@ -383,7 +383,7 @@
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/YourLifeInApril" target="_blank">https://atoposyz.github.io/posts/records/YourLifeInApril</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-09-03T22:26:00.000Z</published>
     </entry>
@@ -397,7 +397,7 @@
 <p>暑假里虽然每天都往计算机楼跑，</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/records/DiaryOfKeyan240827" target="_blank">https://atoposyz.github.io/posts/records/DiaryOfKeyan240827</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2024-08-27T23:00:00.000Z</published>
     </entry>
@@ -411,7 +411,7 @@
 <p><img src="https://github.com/atoposyz/picx-images-hosting/raw/master/image.8kzzfjw54t.webp" alt=""></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/anime/anime2023" target="_blank">https://atoposyz.github.io/posts/anime/anime2023</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2023-12-23T22:33:00.000Z</published>
     </entry>
@@ -429,7 +429,7 @@
 <p><a href="https://github.com/atoposyz/BlockDodge">c#横版避障小游戏</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/website/github" target="_blank">https://atoposyz.github.io/posts/website/github</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2023-07-10T09:53:33.000Z</published>
     </entry>
@@ -443,7 +443,7 @@
 <p>2023年在分布式软件开发（DSD）课中，我负责我组<strong>全部</strong>的小组网站建设，使用<code>Github Pages</code>几乎完全手写了一个静态博客网站，包括主页、文章列表页、文章详情页，</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/website/website" target="_blank">https://atoposyz.github.io/posts/website/website</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2023-07-08T22:21:00.000Z</published>
     </entry>
@@ -459,7 +459,7 @@
 #include &lt;vect</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/Huffman-Zip" target="_blank">https://atoposyz.github.io/posts/notes/Huffman-Zip</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2021-07-25T22:37:41.000Z</published>
     </entry>
@@ -478,7 +478,7 @@
 <p>本题我在递归求解的过程</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/solutions/Lab-Report-2" target="_blank">https://atoposyz.github.io/posts/solutions/Lab-Report-2</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2021-04-23T13:49:25.000Z</published>
     </entry>
@@ -496,7 +496,7 @@
 </blockquote>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/notes/College-Literature" target="_blank">https://atoposyz.github.io/posts/notes/College-Literature</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2020-11-30T18:17:00.000Z</published>
     </entry>
@@ -512,7 +512,7 @@
 #include &lt;cs</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P2024" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P2024</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-13T18:27:00.000Z</published>
     </entry>
@@ -527,7 +527,7 @@
 <p>初读试题，第一题曾经做过，是一个小模拟，第二题的子任务十分有做头，第三题的问题描述很好看，部分分给得眼花缭乱，给人一种“云深不知处”的</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-13-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-13T10:56:17.000Z</published>
     </entry>
@@ -542,7 +542,7 @@
 <p>因此决定前一个小时做T1和对拍，</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-12-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-12T17:20:03.000Z</published>
     </entry>
@@ -557,7 +557,7 @@
 <h2>思路</h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P2661" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P2661</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-12T07:09:11.000Z</published>
     </entry>
@@ -573,7 +573,7 @@
 <p>初步读题，T1做过，T2一看</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-11-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-11T17:17:19.000Z</published>
     </entry>
@@ -589,7 +589,7 @@
 <p>首先略读了三道题，发</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/11-9-Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-09T14:40:45.000Z</published>
     </entry>
@@ -604,7 +604,7 @@
 #include &lt;</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/exgcd" target="_blank">https://atoposyz.github.io/posts/high-school/exgcd</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-08T21:54:00.000Z</published>
     </entry>
@@ -620,7 +620,7 @@
 #include &lt;cs</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Distributing-Candies" target="_blank">https://atoposyz.github.io/posts/high-school/Distributing-Candies</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-08T21:51:00.000Z</published>
     </entry>
@@ -635,7 +635,7 @@
 <p>消元法是将方程组中的一方程的未知数用含有另一未知数的代数式表示，并将其带入到另一方程中，这就消去了一未知数，得到一解；或将方程组中的一方程</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Gaussian-Elimination" target="_blank">https://atoposyz.github.io/posts/high-school/Gaussian-Elimination</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-08T09:09:48.000Z</published>
     </entry>
@@ -651,7 +651,7 @@
 <p>![](https</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Another-Request" target="_blank">https://atoposyz.github.io/posts/high-school/Another-Request</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-08T08:35:32.000Z</published>
     </entry>
@@ -669,7 +669,7 @@
 <p>千万不要问18级的学长学姐关于我的</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/aboutme" target="_blank">https://atoposyz.github.io/posts/high-school/aboutme</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-08T06:16:00.000Z</published>
     </entry>
@@ -684,7 +684,7 @@
 <p>$P(L_1)=0.5,P(L_2)=0.3,P(L_3)=0.2$</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem" target="_blank">https://atoposyz.github.io/posts/high-school/Total-Probability-Theorem</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-07T17:24:01.000Z</published>
     </entry>
@@ -702,7 +702,7 @@ ll a,b;
 doubl</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math" target="_blank">https://atoposyz.github.io/posts/high-school/Xuan-Fly-Loves-Math</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-05T18:47:11.000Z</published>
     </entry>
@@ -721,7 +721,7 @@ doubl</code></pre>
 <p>![QQ截图20191103183659.png](<a href="https://i.loli.net/2019/11/03/d7QX3ihSUON">https://i.loli.net/2019/11/03/d7QX3ihSUON</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm" target="_blank">https://atoposyz.github.io/posts/high-school/Pollard-Rho-Algorithm</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-03T18:41:10.000Z</published>
     </entry>
@@ -742,7 +742,7 @@ doubl</code></pre>
 </ol>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solving-Equations" target="_blank">https://atoposyz.github.io/posts/high-school/Solving-Equations</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-03T06:25:45.000Z</published>
     </entry>
@@ -759,7 +759,7 @@ int n,x,a[N],mod;
 int main</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Horner-Algorithm" target="_blank">https://atoposyz.github.io/posts/high-school/Horner-Algorithm</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-11-01T21:54:15.000Z</published>
     </entry>
@@ -775,7 +775,7 @@ int main</code></pre>
 <p>\mathrm{}</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/LaTeX-Font-Syntax-Summary</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-31T06:27:53.000Z</published>
     </entry>
@@ -790,7 +790,7 @@ int main</code></pre>
 <h3>[发糖果](<a href="http://oj">http://oj</a>.</h3>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Template-Practice" target="_blank">https://atoposyz.github.io/posts/high-school/Template-Practice</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-30T19:38:34.000Z</published>
     </entry>
@@ -804,7 +804,7 @@ int main</code></pre>
 <p>$\color{navy}{written}$ $\color{navy}{with}$ $\LaTeX $ $&amp;$ $ \m</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary" target="_blank">https://atoposyz.github.io/posts/high-school/Simulation-Contest-Summary</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-30T17:34:52.000Z</published>
     </entry>
@@ -819,7 +819,7 @@ int main</code></pre>
 <p>有 $m$ 个操作，操作分</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/apple-tree-2" target="_blank">https://atoposyz.github.io/posts/high-school/apple-tree-2</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-07T20:21:57.000Z</published>
     </entry>
@@ -834,7 +834,7 @@ int main</code></pre>
 #incl</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree" target="_blank">https://atoposyz.github.io/posts/high-school/Segment-Tree-and-Fenwick-Tree</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-06T22:08:50.000Z</published>
     </entry>
@@ -852,7 +852,7 @@ int main</code></pre>
 #</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/ST-Table" target="_blank">https://atoposyz.github.io/posts/high-school/ST-Table</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-03T10:14:22.000Z</published>
     </entry>
@@ -867,7 +867,7 @@ int main</code></pre>
 <p>有 $N$ 头牛，它们可能患有 $D$</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Disease-Manangement" target="_blank">https://atoposyz.github.io/posts/high-school/Disease-Manangement</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-10-02T16:52:42.000Z</published>
     </entry>
@@ -883,7 +883,7 @@ int main</code></pre>
 		</code></pre>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Common-Mistakes" target="_blank">https://atoposyz.github.io/posts/high-school/Common-Mistakes</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-09-12T21:24:26.000Z</published>
     </entry>
@@ -900,7 +900,7 @@ int main</code></pre>
 <h1>[P4198 楼房</h1>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-Link" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-Link</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-31T11:52:58.000Z</published>
     </entry>
@@ -913,7 +913,7 @@ int main</code></pre>
         <content type="html"><![CDATA[<p>被老师布置作业的我（蒟蒻）无助地翻开题解，只见大佬们又是<code>template</code>又是<code>namespace</code>的，看得我一脸懵，被迫学习了一篇<code>CSDN</code>的题解，现说一说些微的体会来加深<s>自己的</s>印象</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P4155" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P4155</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-30T11:38:08.000Z</published>
     </entry>
@@ -928,7 +928,7 @@ int main</code></pre>
 <p>给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 <strong>DFS</strong> 与一次 *</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS" target="_blank">https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-28T16:45:21.000Z</published>
     </entry>
@@ -943,7 +943,7 @@ int main</code></pre>
 <p>你有一个容量为 $M$ 的背包，和 $N$ 种物品。</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Knapsack-Problem" target="_blank">https://atoposyz.github.io/posts/high-school/Knapsack-Problem</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-27T19:16:24.000Z</published>
     </entry>
@@ -956,7 +956,7 @@ int main</code></pre>
         <content type="html"><![CDATA[<h2><a href="http://oj.ipoweru.cn/problem/22606">#22606. 我继续吃柠檬</a></h2>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons" target="_blank">https://atoposyz.github.io/posts/high-school/Keep-Eating-Lemons</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-27T17:42:41.000Z</published>
     </entry>
@@ -971,7 +971,7 @@ int main</code></pre>
 <p>Inspired by <a href="https://oi.men.ci/code-style-oi/">Menci’s Code Sytle for OI</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI" target="_blank">https://atoposyz.github.io/posts/high-school/RQYsCodeStyle4OI</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-26T21:09:05.000Z</published>
     </entry>
@@ -986,7 +986,7 @@ int main</code></pre>
 给出一个柱形统计图，图中有n个项目，它的每个项目的宽度是1， 高度为$h_i$。</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area" target="_blank">https://atoposyz.github.io/posts/high-school/Maximal-Rectangle-Area</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-26T14:44:50.000Z</published>
     </entry>
@@ -1003,7 +1003,7 @@ int main</code></pre>
 <p>![艰难的一步](<a href="https://cdn.luogu.com.cn">https://cdn.luogu.com.cn</a></p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/OItravel" target="_blank">https://atoposyz.github.io/posts/high-school/OItravel</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-22T21:32:22.000Z</published>
     </entry>
@@ -1020,7 +1020,7 @@ int main</code></pre>
 <p>|  | 1 | 2 |</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Solution-P1011" target="_blank">https://atoposyz.github.io/posts/high-school/Solution-P1011</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2019-08-20T22:07:29.000Z</published>
     </entry>
@@ -1038,7 +1038,7 @@ int main</code></pre>
 <p>即得易见平</p>
 <br/><p>访问 <a href="https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version" target="_blank">https://atoposyz.github.io/posts/high-school/Personal-Bio-High-School-Version</a> 阅读全文。</p>]]></content>
         <author>
-            <name>Atoposyz</name>
+            <name>拓扑星序</name>
         </author>
         <published>2018-10-31T18:00:11.000Z</published>
     </entry>

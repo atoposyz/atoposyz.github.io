@@ -79,7 +79,7 @@ const quickLinks: QuickLink[] = [
   },
   {
     title: '关于我',
-    desc: '关于博主与拓扑星序站点',
+    desc: '关于拓扑星序与星序流形站点',
     to: '/about/',
     icon: 'i-ri-user-line',
     accent: '#60A5FA',
@@ -126,13 +126,13 @@ function stripHtml(raw: string | undefined): string {
       <div class="spectrum-bar" aria-hidden="true" />
       <div class="welcome-badge">
         <span class="i-ri-planet-line" aria-hidden="true" />
-        <span>拓扑星序 · MAIN SEQUENCE</span>
+        <span>星序流形 · STELLAR MANIFOLD</span>
       </div>
       <h2 class="welcome-title">
-        生活本就是奇迹与日常的结合体
+        在深空与日常之间，记录每一道微光
       </h2>
       <p class="welcome-desc">
-        取「拓扑」之连通秩序，借「主序星」之恒久微光。这里记录着我的 OI 历程、体系结构与分布式系统笔记、数学思考、二次元热爱，以及生活中的点滴。
+        拓扑星序（Atoposyz）的个人空间。这里收录体系结构与分布式系统笔记、OI 历程、数学思考，以及二次元与生活中的点滴。
       </p>
 
       <div class="stats-bar">

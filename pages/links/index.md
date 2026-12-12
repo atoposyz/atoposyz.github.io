@@ -17,8 +17,8 @@ random: true
 ::: tip 交换友链
 欢迎志同道合的朋友交换友链！可以在 GitHub 上联系我或提交 PR 更新 `public/links.json`：
 
-- **站名**：拓扑星序
+- **站名**：星序流形
 - **链接**：`https://atoposyz.github.io/`
 - **头像**：`https://atoposyz.github.io/atoposyz.jpg`
-- **简介**：生活本就是奇迹与日常的结合体
+- **简介**：在流形的局部安放日常，于星序的深处遇见奇迹
 :::

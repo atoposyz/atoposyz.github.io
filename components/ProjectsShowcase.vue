@@ -39,7 +39,7 @@ const projects: ProjectItem[] = [
     tags: ['Anime', 'Tier List', 'Web'],
   },
   {
-    name: '拓扑星序 · 个人博客',
+    name: '星序流形 · 个人博客',
     code: 'OBS-04',
     desc: '基于 Valaxy 与 Theme Yun 定制的深空主序星主题个人站点，承载课程笔记、运维文档与生活随笔。',
     url: 'https://atoposyz.github.io/',

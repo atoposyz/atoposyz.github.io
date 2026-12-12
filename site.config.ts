@@ -3,18 +3,18 @@ import { defineSiteConfig } from 'valaxy'
 export default defineSiteConfig({
   url: 'https://atoposyz.github.io/',
   lang: 'zh-CN',
-  title: '拓扑星序',
-  subtitle: '生活本就是奇迹与日常的结合体',
+  title: '星序流形',
+  subtitle: '在流形的局部安放日常，于星序的深处遇见奇迹',
   author: {
-    name: 'Atoposyz',
+    name: '拓扑星序',
     avatar: '/atoposyz.jpg',
     status: {
       emoji: '✦',
-      message: '在主序带上平凡地走下去吧',
+      message: '正在主序带上稳定发光',
     },
-    intro: '拓扑 × 主序星 · 二次元、中文VOCALOID.',
+    intro: 'Atoposyz · CS / 二次元 / 中文VOCALOID',
   },
-  description: 'Atoposyz 的个人博客 — 拓扑星序',
+  description: '拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。',
   social: [
     {
       name: 'RSS',

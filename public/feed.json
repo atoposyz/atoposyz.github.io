@@ -1,12 +1,12 @@
 {
     "version": "https://jsonfeed.org/version/1",
-    "title": "拓扑星序",
+    "title": "星序流形",
     "home_page_url": "https://atoposyz.github.io/",
     "feed_url": "https://atoposyz.github.io/feed.json",
-    "description": "Atoposyz 的个人博客 — 拓扑星序",
+    "description": "拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。",
     "icon": "https://atoposyz.github.io/atoposyz.jpg",
     "author": {
-        "name": "Atoposyz"
+        "name": "拓扑星序"
     },
     "items": [
         {
@@ -18,7 +18,7 @@
             "date_modified": "2026-12-07T09:20:09.000Z",
             "date_published": "2026-12-07T09:20:09.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -30,7 +30,7 @@
             "date_modified": "2026-12-03T08:46:00.000Z",
             "date_published": "2026-12-03T08:46:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -42,7 +42,7 @@
             "date_modified": "2026-12-02T09:39:04.000Z",
             "date_published": "2026-12-02T09:39:04.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -54,7 +54,7 @@
             "date_modified": "2026-11-26T09:03:14.000Z",
             "date_published": "2026-11-26T09:03:14.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -66,7 +66,7 @@
             "date_modified": "2026-06-29T20:48:22.000Z",
             "date_published": "2026-06-29T20:48:22.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -78,7 +78,7 @@
             "date_modified": "2025-06-16T19:07:56.000Z",
             "date_published": "2025-06-16T19:07:56.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -90,7 +90,7 @@
             "date_modified": "2024-12-05T16:28:55.000Z",
             "date_published": "2024-12-05T16:28:55.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -102,7 +102,7 @@
             "date_modified": "2024-12-02T12:00:00.000Z",
             "date_published": "2024-12-02T12:00:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -114,7 +114,7 @@
             "date_modified": "2024-11-29T22:25:00.000Z",
             "date_published": "2024-11-29T22:25:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -126,7 +126,7 @@
             "date_modified": "2024-11-29T20:30:00.000Z",
             "date_published": "2024-11-29T20:30:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -138,7 +138,7 @@
             "date_modified": "2024-11-28T21:00:00.000Z",
             "date_published": "2024-11-28T21:00:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -150,7 +150,7 @@
             "date_modified": "2024-11-28T20:25:00.000Z",
             "date_published": "2024-11-28T20:25:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -162,7 +162,7 @@
             "date_modified": "2024-11-27T20:20:00.000Z",
             "date_published": "2024-11-27T20:20:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -174,7 +174,7 @@
             "date_modified": "2024-11-27T20:00:00.000Z",
             "date_published": "2024-11-27T20:00:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -186,7 +186,7 @@
             "date_modified": "2024-11-27T00:07:07.000Z",
             "date_published": "2024-11-27T00:07:07.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -198,7 +198,7 @@
             "date_modified": "2024-11-26T20:25:00.000Z",
             "date_published": "2024-11-26T20:25:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -210,7 +210,7 @@
             "date_modified": "2024-11-26T20:10:30.000Z",
             "date_published": "2024-11-26T20:10:30.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -222,7 +222,7 @@
             "date_modified": "2024-11-25T20:25:11.000Z",
             "date_published": "2024-11-25T20:25:11.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -234,7 +234,7 @@
             "date_modified": "2024-11-25T20:22:26.000Z",
             "date_published": "2024-11-25T20:22:26.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -246,7 +246,7 @@
             "date_modified": "2024-10-08T21:54:00.000Z",
             "date_published": "2024-10-08T21:54:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -258,7 +258,7 @@
             "date_modified": "2024-10-07T23:54:12.000Z",
             "date_published": "2024-10-07T23:54:12.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -270,7 +270,7 @@
             "date_modified": "2024-09-03T22:26:00.000Z",
             "date_published": "2024-09-03T22:26:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -282,7 +282,7 @@
             "date_modified": "2024-08-27T23:00:00.000Z",
             "date_published": "2024-08-27T23:00:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -294,7 +294,7 @@
             "date_modified": "2023-12-23T22:33:00.000Z",
             "date_published": "2023-12-23T22:33:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -306,7 +306,7 @@
             "date_modified": "2023-07-10T09:53:33.000Z",
             "date_published": "2023-07-10T09:53:33.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -318,7 +318,7 @@
             "date_modified": "2023-07-08T22:21:00.000Z",
             "date_published": "2023-07-08T22:21:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -329,7 +329,7 @@
             "date_modified": "2021-07-25T22:37:41.000Z",
             "date_published": "2021-07-25T22:37:41.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -341,7 +341,7 @@
             "date_modified": "2021-04-23T13:49:25.000Z",
             "date_published": "2021-04-23T13:49:25.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -353,7 +353,7 @@
             "date_modified": "2020-11-30T18:17:00.000Z",
             "date_published": "2020-11-30T18:17:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -364,7 +364,7 @@
             "date_modified": "2019-11-13T18:27:00.000Z",
             "date_published": "2019-11-13T18:27:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -376,7 +376,7 @@
             "date_modified": "2019-11-13T10:56:17.000Z",
             "date_published": "2019-11-13T10:56:17.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -388,7 +388,7 @@
             "date_modified": "2019-11-12T17:20:03.000Z",
             "date_published": "2019-11-12T17:20:03.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -400,7 +400,7 @@
             "date_modified": "2019-11-12T07:09:11.000Z",
             "date_published": "2019-11-12T07:09:11.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -412,7 +412,7 @@
             "date_modified": "2019-11-11T17:17:19.000Z",
             "date_published": "2019-11-11T17:17:19.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -424,7 +424,7 @@
             "date_modified": "2019-11-09T14:40:45.000Z",
             "date_published": "2019-11-09T14:40:45.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -435,7 +435,7 @@
             "date_modified": "2019-11-08T21:54:00.000Z",
             "date_published": "2019-11-08T21:54:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -447,7 +447,7 @@
             "date_modified": "2019-11-08T21:51:00.000Z",
             "date_published": "2019-11-08T21:51:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -459,7 +459,7 @@
             "date_modified": "2019-11-08T09:09:48.000Z",
             "date_published": "2019-11-08T09:09:48.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -471,7 +471,7 @@
             "date_modified": "2019-11-08T08:35:32.000Z",
             "date_published": "2019-11-08T08:35:32.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -483,7 +483,7 @@
             "date_modified": "2019-11-08T06:16:00.000Z",
             "date_published": "2019-11-08T06:16:00.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -495,7 +495,7 @@
             "date_modified": "2019-11-07T17:24:01.000Z",
             "date_published": "2019-11-07T17:24:01.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -507,7 +507,7 @@
             "date_modified": "2019-11-05T18:47:11.000Z",
             "date_published": "2019-11-05T18:47:11.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -519,7 +519,7 @@
             "date_modified": "2019-11-03T18:41:10.000Z",
             "date_published": "2019-11-03T18:41:10.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -531,7 +531,7 @@
             "date_modified": "2019-11-03T06:25:45.000Z",
             "date_published": "2019-11-03T06:25:45.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -543,7 +543,7 @@
             "date_modified": "2019-11-01T21:54:15.000Z",
             "date_published": "2019-11-01T21:54:15.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -555,7 +555,7 @@
             "date_modified": "2019-10-31T06:27:53.000Z",
             "date_published": "2019-10-31T06:27:53.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -567,7 +567,7 @@
             "date_modified": "2019-10-30T19:38:34.000Z",
             "date_published": "2019-10-30T19:38:34.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -579,7 +579,7 @@
             "date_modified": "2019-10-30T17:34:52.000Z",
             "date_published": "2019-10-30T17:34:52.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -591,7 +591,7 @@
             "date_modified": "2019-10-07T20:21:57.000Z",
             "date_published": "2019-10-07T20:21:57.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -602,7 +602,7 @@
             "date_modified": "2019-10-06T22:08:50.000Z",
             "date_published": "2019-10-06T22:08:50.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -614,7 +614,7 @@
             "date_modified": "2019-10-03T10:14:22.000Z",
             "date_published": "2019-10-03T10:14:22.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -626,7 +626,7 @@
             "date_modified": "2019-10-02T16:52:42.000Z",
             "date_published": "2019-10-02T16:52:42.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -638,7 +638,7 @@
             "date_modified": "2019-09-12T21:24:26.000Z",
             "date_published": "2019-09-12T21:24:26.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -650,7 +650,7 @@
             "date_modified": "2019-08-31T11:52:58.000Z",
             "date_published": "2019-08-31T11:52:58.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -662,7 +662,7 @@
             "date_modified": "2019-08-30T11:38:08.000Z",
             "date_published": "2019-08-30T11:38:08.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -674,7 +674,7 @@
             "date_modified": "2019-08-28T16:45:21.000Z",
             "date_published": "2019-08-28T16:45:21.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -686,7 +686,7 @@
             "date_modified": "2019-08-27T19:16:24.000Z",
             "date_published": "2019-08-27T19:16:24.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -698,7 +698,7 @@
             "date_modified": "2019-08-27T17:42:41.000Z",
             "date_published": "2019-08-27T17:42:41.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -710,7 +710,7 @@
             "date_modified": "2019-08-26T21:09:05.000Z",
             "date_published": "2019-08-26T21:09:05.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -722,7 +722,7 @@
             "date_modified": "2019-08-26T14:44:50.000Z",
             "date_published": "2019-08-26T14:44:50.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -734,7 +734,7 @@
             "date_modified": "2019-08-22T21:32:22.000Z",
             "date_published": "2019-08-22T21:32:22.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -746,7 +746,7 @@
             "date_modified": "2019-08-20T22:07:29.000Z",
             "date_published": "2019-08-20T22:07:29.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         },
         {
@@ -758,7 +758,7 @@
             "date_modified": "2018-10-31T18:00:11.000Z",
             "date_published": "2018-10-31T18:00:11.000Z",
             "author": {
-                "name": "Atoposyz"
+                "name": "拓扑星序"
             }
         }
     ]
