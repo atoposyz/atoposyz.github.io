@@ -80,10 +80,12 @@ z(t)代表系统运行到t时刻后相对于当时的故障率，能清晰反映
 设码距为d，检错数为D，纠错数为C，则满足以下公式
 
 $$
-d \ge D + 1\\
-d \ge 2C+1 \\
-D \ge C\\
-d \ge D + C + 1
+\begin{aligned}
+d &\ge D + 1 \\
+d &\ge 2C + 1 \\
+D &\ge C \\
+d &\ge D + C + 1
+\end{aligned}
 $$
 
 当一个码落在两个合法码字中间，说明出错，能检错的比特数小于码距；
@@ -217,7 +219,7 @@ STATE = [0, 1, 1, 1, 0, 1, 0, 0]
 $$
 \begin{align}
 y\cdot\mu&=\int q(x)\mu \mathrm{d}x+C\\
-得到\ \ \ \ \ \ \ \ y&=\mu^{-1}[\int q(x)\mu \mathrm{d}x+C]\\
+\text{得到}\qquad y&=\mu^{-1}[\int q(x)\mu \mathrm{d}x+C]\\
 &=e^{-\int p(x)\mathrm{d}x}[\int q(x)e^{\int p(x)\mathrm{d}x} \mathrm{d}x+C]
 \end{align}
 $$

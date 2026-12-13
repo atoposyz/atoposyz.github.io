@@ -2,6 +2,7 @@
 from: ["/posts/example","/posts/example/index"]
 title: 新博客示例
 katex: true
+draft: true
 hide: true
 date: 2023-12-23 22:55:00
 updated: 2023-12-23 22:55:00
@@ -21,6 +22,7 @@ date: 2023-10-25 22:55:00
 updated: 2023-10-25 22:55:00
 readmore: true
 katex: true
+draft: true
 hide: true
 tags:
   - Hexo

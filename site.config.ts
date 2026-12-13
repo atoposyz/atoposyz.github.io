@@ -11,9 +11,9 @@ export default defineSiteConfig({
     avatar: '/atoposyz.jpg',
     status: {
       emoji: '✦',
-      message: '正在主序带上稳定发光',
+      message: '$locale:site.author_status',
     },
-    intro: 'Atoposyz · CS / 二次元 / 中文VOCALOID',
+    intro: '$locale:site.author_intro',
   },
   description: '拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。',
   social: [
@@ -39,6 +39,14 @@ export default defineSiteConfig({
 
   search: {
     enable: true,
+  },
+
+  mediumZoom: {
+    enable: true,
+  },
+
+  seo: {
+    ogImage: '/og-image.png',
   },
 
   statistics: {

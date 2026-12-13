@@ -207,7 +207,7 @@ $3\times 2\equiv 1\mod 5$
 
 $$
 \left \{ 
-\begin{array}{r}
+\begin{array}{r l l}
 3x_1+4x_2+5x_3&=6 &(1)\\ 
 -x_2 +3x_3&=4 &(2)\\ 
 -x_2+1x_3&=0&(3)\\

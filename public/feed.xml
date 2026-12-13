@@ -4,7 +4,7 @@
         <title>星序流形</title>
         <link>https://atoposyz.github.io/</link>
         <description>拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。</description>
-        <lastBuildDate>Sat, 12 Dec 2026 15:18:15 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 04:34:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -758,7 +758,7 @@ int main</code></pre>
             <link>https://atoposyz.github.io/posts/high-school/Tree-Traversal-DFS-and-BFS</link>
             <guid isPermaLink="false">https://atoposyz.github.io/posts/Tree-Traversal-DFS-and-BFS</guid>
             <pubDate>Wed, 28 Aug 2019 16:45:21 GMT</pubDate>
-            <description><![CDATA[给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 DFS 与一次 BFS。 从标准输入读入数据。 第一行输入一个正整数 $n$（$1 \leq n \leq 200000$），代表这棵树的节点数目。 接下来 $ n-1 $ 行（行编号从 $ 1 $ 至 $ n-1 $），第 $i$ 行输入一个正整数 $ a_i $（$ 0…]]></description>
+            <description><![CDATA[给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 DFS 与一次 BFS。 从标准输入读入数据。 第一行输入一个正整数 $n$（$1 \leq n \leq 200000$），代表这棵树的节点数目。 接下来 $n-1$ 行（行编号从 $1$ 至 $n-1$），第 $i$ 行输入一个正整数 $a_i$（$0 \leq a_i…]]></description>
             <content:encoded><![CDATA[<h2>A.树的遍历</h2>
 <h3>题目描述</h3>
 <p>给定一棵 $n$ 个节点的无根树（节点编号 $0$ 至 $n-1$）和一个节点$x$，请以 $x$ 号节点为根，做一次 <strong>DFS</strong> 与一次 *</p>

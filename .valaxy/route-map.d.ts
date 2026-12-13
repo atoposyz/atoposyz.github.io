@@ -584,13 +584,6 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/posts/website/example': RouteRecordInfo<
-      '/posts/website/example',
-      '/posts/website/example',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
     '/posts/website/github': RouteRecordInfo<
       '/posts/website/github',
       '/posts/website/github',
@@ -1259,14 +1252,6 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/solutions/Lab-Report-2.md': {
       routes:
         | '/posts/solutions/Lab-Report-2'
-      views:
-        | never
-      pathParamNames:
-        | never
-    }
-    'pages/posts/website/example.md': {
-      routes:
-        | '/posts/website/example'
       views:
         | never
       pathParamNames:
