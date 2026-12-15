@@ -24,8 +24,12 @@ sidebar:
 
 home:
   badge: 星序流形 · STELLAR MANIFOLD
+  telemetry: OBSERVATORY · O·B·A·F·G·K
   title: 在深空与日常之间，记录每一道微光
   desc: 拓扑星序（Atoposyz）的个人空间。这里收录体系结构与分布式系统笔记、OI 历程、数学思考，以及二次元与生活中的点滴。
+  random_warp: 随机跃迁
+  latest_badge: 最新观测
+  read_min: '{n} 分钟'
   stats:
     posts: 文章
     collections: 系列
@@ -68,6 +72,10 @@ footer:
   travel_title: 异次元之旅-跃迁-我们一起去萌站成员的星球旅行吧！
   live_before: '✦ 本观测站已运行 '
   live_after: ''
+  status_online: 主序带观测中
+
+say:
+  next: 换一句星语
 
 series:
   start_reading: 开始阅读目录

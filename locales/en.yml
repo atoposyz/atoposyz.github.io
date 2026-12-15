@@ -24,8 +24,12 @@ sidebar:
 
 home:
   badge: STELLAR MANIFOLD · 星序流形
+  telemetry: OBSERVATORY · O·B·A·F·G·K
   title: Between Deep Space and Daily Life, Recording Every Glimmer
   desc: Personal space of Atoposyz. Notes on computer architecture, distributed systems, OI memories, mathematics, anime, and everyday fragments.
+  random_warp: Random Warp
+  latest_badge: LATEST
+  read_min: '{n} min'
   stats:
     posts: Posts
     collections: Series
@@ -68,6 +72,10 @@ footer:
   travel_title: Jump to another moe site across the universe!
   live_before: '✦ Observatory online for '
   live_after: ''
+  status_online: Main Sequence Online
+
+say:
+  next: Next quote
 
 series:
   start_reading: Browse Contents
