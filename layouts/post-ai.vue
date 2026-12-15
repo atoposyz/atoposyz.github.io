@@ -72,11 +72,15 @@ const disclosureText = computed(() => {
 
 <style scoped>
 .ai-disclosure {
+  position: relative;
   margin-block: 1rem;
-  padding: 0.875rem 1.125rem;
+  padding: 0.9rem 1.15rem;
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
-  border-radius: var(--va-card-border-radius, 0.5rem);
-  background-color: var(--va-c-bg-dark);
+  border-inline-start: 3px solid var(--va-c-primary);
+  border-radius: var(--va-card-border-radius, 0.85rem);
+  background-color: var(--deco-surface-glass);
+  backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 var(--deco-rim-light);
   color: var(--va-c-text-2);
   font-size: 0.9rem;
   line-height: 1.7;

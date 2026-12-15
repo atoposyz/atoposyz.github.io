@@ -14,6 +14,7 @@ const { collections } = useCollections()
       :to="`/collections/${collection.key}/`"
       class="series-card"
     >
+      <div class="series-spine" aria-hidden="true" />
       <div class="series-card-head">
         <span class="series-icon-wrap" aria-hidden="true">
           <span class="series-icon i-ri-book-open-line" />
@@ -44,20 +45,41 @@ const { collections } = useCollections()
 }
 
 .series-card {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   gap: 1rem;
   min-inline-size: 0;
   padding: clamp(1.15rem, 3vw, 1.65rem);
+  padding-inline-start: clamp(1.4rem, 3.2vw, 1.85rem);
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   border-radius: 1.15rem;
   background:
     radial-gradient(280px circle at 0% 0%, rgba(var(--va-c-primary-rgb), 0.12), transparent 70%),
     var(--deco-surface-glass);
-  box-shadow: var(--yun-card-shadow);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
   color: var(--va-c-text);
   text-decoration: none;
   transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease, box-shadow 220ms ease;
+}
+
+.series-spine {
+  position: absolute;
+  inset-block: 1rem;
+  inset-inline-start: 0.55rem;
+  width: 3px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--va-c-primary), var(--star-nebula));
+  opacity: 0.72;
+  transition: opacity 200ms ease;
+}
+
+.series-card:hover .series-spine {
+  opacity: 1;
 }
 
 .series-card:hover,

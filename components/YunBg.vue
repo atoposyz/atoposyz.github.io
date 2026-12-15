@@ -34,7 +34,6 @@ const LIGHT_SPECTRUM = [
 ]
 
 let rafId = 0
-let resizeObserver: ResizeObserver | undefined
 let cleanupListeners: (() => void) | undefined
 
 onMounted(() => {
@@ -61,14 +60,14 @@ onMounted(() => {
   function buildStars() {
     const area = width * height
     const isNarrow = width < 768
-    const targetCount = Math.max(36, Math.min(isNarrow ? 52 : 90, Math.round(area / 20000)))
+    const targetCount = Math.max(55, Math.min(isNarrow ? 65 : 115, Math.round(area / 14000)))
     stars = Array.from({ length: targetCount }, (_, i) => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.14,
-      vy: (Math.random() - 0.5) * 0.14,
-      radius: 0.75 + Math.random() * 1.45,
-      baseAlpha: 0.32 + Math.random() * 0.55,
+      vx: (Math.random() - 0.5) * 0.16,
+      vy: (Math.random() - 0.5) * 0.16,
+      radius: 1.0 + Math.random() * 1.4,
+      baseAlpha: 0.45 + Math.random() * 0.5,
       phase: Math.random() * Math.PI * 2,
       speed: 0.008 + Math.random() * 0.016,
       // Weight toward blue/cyan/white main sequence, with rare amber/violet stars
@@ -79,28 +78,34 @@ onMounted(() => {
   function resize() {
     if (!canvas || disposed)
       return
-    width = window.innerWidth
-    height = window.innerHeight
-    dpr = Math.min(window.devicePixelRatio || 1, 2)
+    const nextWidth = window.innerWidth
+    const nextHeight = window.innerHeight
+    const nextDpr = Math.min(window.devicePixelRatio || 1, 2)
+    if (nextWidth === width && nextHeight === height && nextDpr === dpr && stars.length > 0)
+      return
+
+    width = nextWidth
+    height = nextHeight
+    dpr = nextDpr
     canvas.width = Math.max(1, Math.floor(width * dpr))
     canvas.height = Math.max(1, Math.floor(height * dpr))
     canvas.style.width = `${width}px`
     canvas.style.height = `${height}px`
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     buildStars()
-    if (motionQuery.matches)
-      drawFrame(0, false)
+    // Always draw at least one crisp frame immediately (even if tab is hidden or reduced-motion)
+    drawFrame(performance.now(), false)
   }
 
   function drawFrame(time: number, animate: boolean) {
-    if (!ctx || disposed)
+    if (!ctx || disposed || width <= 0 || height <= 0)
       return
 
     const isDark = appStore.isDark
     const palette = isDark ? DARK_SPECTRUM : LIGHT_SPECTRUM
-    const linkMaxDist = width < 768 ? 96 : 118
+    const linkMaxDist = width < 768 ? 130 : 165
     const linkMaxDistSq = linkMaxDist * linkMaxDist
-    const pointerRadius = 155
+    const pointerRadius = 190
     const pointerRadiusSq = pointerRadius * pointerRadius
 
     ctx.clearRect(0, 0, width, height)
@@ -121,14 +126,14 @@ onMounted(() => {
           s.y = -12
       }
 
-      const twinkle = animate ? 0.65 + 0.35 * Math.sin(time * s.speed * 0.06 + s.phase) : 0.85
-      const alpha = s.baseAlpha * twinkle * (isDark ? 0.95 : 0.42)
+      const twinkle = animate ? 0.72 + 0.28 * Math.sin(time * s.speed * 0.06 + s.phase) : 0.9
+      const alpha = s.baseAlpha * twinkle * (isDark ? 0.95 : 0.68)
       const rgb = palette[s.colorIndex]
 
-      if (s.radius > 1.55 && isDark) {
+      if (s.radius > 1.55) {
         ctx.beginPath()
-        ctx.arc(s.x, s.y, s.radius * 3.1, 0, Math.PI * 2)
-        ctx.fillStyle = `rgba(${rgb}, ${alpha * 0.14})`
+        ctx.arc(s.x, s.y, s.radius * 3.2, 0, Math.PI * 2)
+        ctx.fillStyle = `rgba(${rgb}, ${alpha * (isDark ? 0.22 : 0.14)})`
         ctx.fill()
       }
 
@@ -139,7 +144,7 @@ onMounted(() => {
     }
 
     // Topological constellation links between nearby stars
-    ctx.lineWidth = isDark ? 0.65 : 0.6
+    ctx.lineWidth = isDark ? 0.85 : 0.8
     for (let i = 0; i < stars.length; i++) {
       const a = stars[i]
       for (let j = i + 1; j < stars.length; j++) {
@@ -149,7 +154,7 @@ onMounted(() => {
         const distSq = dx * dx + dy * dy
         if (distSq < linkMaxDistSq) {
           const factor = 1 - Math.sqrt(distSq) / linkMaxDist
-          const edgeAlpha = factor * (isDark ? 0.12 : 0.085)
+          const edgeAlpha = factor * (isDark ? 0.28 : 0.18)
           const edgeColor = isDark ? '102, 204, 255' : '37, 99, 235'
           ctx.beginPath()
           ctx.moveTo(a.x, a.y)
@@ -164,13 +169,13 @@ onMounted(() => {
     if (pointerActive && finePointerQuery.matches) {
       const grad = ctx.createRadialGradient(pointerX, pointerY, 0, pointerX, pointerY, pointerRadius)
       if (isDark) {
-        grad.addColorStop(0, 'rgba(102, 204, 255, 0.08)')
-        grad.addColorStop(0.55, 'rgba(129, 140, 248, 0.035)')
+        grad.addColorStop(0, 'rgba(102, 204, 255, 0.1)')
+        grad.addColorStop(0.55, 'rgba(129, 140, 248, 0.045)')
         grad.addColorStop(1, 'rgba(102, 204, 255, 0)')
       }
       else {
-        grad.addColorStop(0, 'rgba(37, 99, 235, 0.055)')
-        grad.addColorStop(0.55, 'rgba(124, 58, 237, 0.025)')
+        grad.addColorStop(0, 'rgba(37, 99, 235, 0.075)')
+        grad.addColorStop(0.55, 'rgba(124, 58, 237, 0.035)')
         grad.addColorStop(1, 'rgba(37, 99, 235, 0)')
       }
       ctx.fillStyle = grad
@@ -178,7 +183,7 @@ onMounted(() => {
       ctx.arc(pointerX, pointerY, pointerRadius, 0, Math.PI * 2)
       ctx.fill()
 
-      ctx.lineWidth = 0.85
+      ctx.lineWidth = 1
       for (let i = 0; i < stars.length; i++) {
         const s = stars[i]
         const dx = s.x - pointerX
@@ -186,7 +191,7 @@ onMounted(() => {
         const distSq = dx * dx + dy * dy
         if (distSq < pointerRadiusSq) {
           const factor = 1 - Math.sqrt(distSq) / pointerRadius
-          const linkAlpha = factor * (isDark ? 0.28 : 0.18)
+          const linkAlpha = factor * (isDark ? 0.48 : 0.32)
           const edgeColor = isDark ? '102, 204, 255' : '37, 99, 235'
           ctx.beginPath()
           ctx.moveTo(pointerX, pointerY)
@@ -211,7 +216,7 @@ onMounted(() => {
     if (disposed)
       return
     if (motionQuery.matches) {
-      drawFrame(0, false)
+      drawFrame(performance.now(), false)
       return
     }
     if (!rafId && !document.hidden)
@@ -258,16 +263,10 @@ onMounted(() => {
   document.addEventListener('visibilitychange', onVisibilityChange)
   motionQuery.addEventListener('change', onMotionChange)
 
-  if (typeof ResizeObserver !== 'undefined') {
-    resizeObserver = new ResizeObserver(resize)
-    resizeObserver.observe(document.documentElement)
-  }
-
   const stopThemeWatch = watch(
     () => appStore.isDark,
     () => {
-      if (motionQuery.matches)
-        drawFrame(0, false)
+      drawFrame(performance.now(), false)
     },
   )
 
@@ -275,7 +274,6 @@ onMounted(() => {
     disposed = true
     stopLoop()
     stopThemeWatch()
-    resizeObserver?.disconnect()
     window.removeEventListener('resize', resize)
     window.removeEventListener('pointermove', onPointerMove)
     document.removeEventListener('pointerleave', onPointerLeave)
@@ -341,9 +339,7 @@ onBeforeUnmount(() => {
     </svg>
 
     <!-- Layer 3: Interactive Topological Constellation Canvas -->
-    <ClientOnly>
-      <canvas ref="canvasRef" class="stellar-canvas" />
-    </ClientOnly>
+    <canvas ref="canvasRef" class="stellar-canvas" />
   </div>
 </template>
 
@@ -389,6 +385,8 @@ html.dark .stellar-chart-svg {
 .stellar-canvas {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   display: block;
 }
 </style>

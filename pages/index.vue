@@ -409,7 +409,8 @@ function stripHtml(raw: string | undefined): string {
     radial-gradient(380px circle at 92% 100%, rgba(129, 140, 248, 0.13), transparent 70%),
     radial-gradient(240px circle at 86% 12%, rgba(var(--star-amber-rgb), 0.08), transparent 65%),
     var(--deco-surface-glass);
-  backdrop-filter: blur(16px);
+  backdrop-filter: blur(14px);
+  transform: translateZ(0);
   box-shadow:
     inset 0 1px 0 var(--deco-rim-light),
     var(--yun-card-shadow);

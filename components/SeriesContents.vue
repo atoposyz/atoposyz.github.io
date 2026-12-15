@@ -67,13 +67,29 @@ const firstItem = computed(() => items.value[0])
 }
 
 .series-intro {
+  position: relative;
+  overflow: hidden;
   padding: clamp(1.1rem, 3vw, 1.55rem);
+  padding-inline-start: clamp(1.35rem, 3.2vw, 1.8rem);
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   border-radius: 1.1rem;
   background:
     radial-gradient(320px circle at 0% 0%, rgba(var(--va-c-primary-rgb), 0.13), transparent 72%),
     var(--deco-surface-glass);
-  box-shadow: var(--yun-card-shadow);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
+}
+
+.series-intro::before {
+  content: '';
+  position: absolute;
+  inset-block: 0.9rem;
+  inset-inline-start: 0.5rem;
+  width: 3px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--va-c-primary), var(--star-nebula));
 }
 
 .series-intro p {
@@ -174,6 +190,7 @@ const firstItem = computed(() => items.value[0])
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   border-radius: 0.85rem;
   background: var(--deco-surface-glass);
+  backdrop-filter: blur(10px);
   color: var(--va-c-text);
   text-decoration: none;
   overflow-wrap: anywhere;

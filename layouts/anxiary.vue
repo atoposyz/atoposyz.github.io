@@ -55,7 +55,11 @@ onMounted(() => {
   padding: 1.5rem;
   border-radius: 16px;
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
-  background: var(--va-c-bg-light, var(--va-c-bg-alt));
+  background: var(--deco-surface-glass);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
 }
 
 .anxiary-intro {
@@ -63,7 +67,7 @@ onMounted(() => {
   padding: 0.875rem 1rem;
   border-left: 3px solid var(--va-c-primary);
   border-radius: 0 10px 10px 0;
-  background: color-mix(in srgb, var(--va-c-primary) 7%, transparent);
+  background: linear-gradient(90deg, rgba(var(--va-c-primary-rgb), 0.1), rgba(var(--va-c-primary-rgb), 0.02));
   color: var(--va-c-text-2);
   line-height: 1.75;
 }

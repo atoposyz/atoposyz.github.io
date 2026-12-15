@@ -168,6 +168,10 @@ onMounted(loadMoments)
   border-radius: 1rem;
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   background: var(--deco-surface-glass);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
 }
 
 .moments-intro {
@@ -233,12 +237,27 @@ onMounted(loadMoments)
 }
 
 .moments-list {
+  position: relative;
   display: grid;
   gap: 1.05rem;
   margin: 0 0 0 0.45rem;
   padding: 0 0 0 1.25rem;
-  border-inline-start: 2px solid rgba(var(--va-c-primary-rgb), 0.22);
   list-style: none;
+}
+
+.moments-list::before {
+  content: '';
+  position: absolute;
+  inset-block: 0.4rem;
+  inset-inline-start: 0;
+  width: 2px;
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--va-c-primary-rgb), 0.55) 0%,
+    rgba(129, 140, 248, 0.38) 65%,
+    rgba(var(--va-c-primary-rgb), 0.08) 100%
+  );
 }
 
 .moment {
@@ -248,12 +267,16 @@ onMounted(loadMoments)
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   border-radius: 1rem;
   background: var(--deco-surface-glass);
-  box-shadow: var(--yun-card-shadow);
-  transition: border-color 200ms ease, box-shadow 200ms ease;
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 
 .moment:hover {
-  border-color: rgba(var(--va-c-primary-rgb), 0.4);
+  transform: translateY(-2px);
+  border-color: rgba(var(--va-c-primary-rgb), 0.44);
   box-shadow: var(--yun-card-hover-shadow);
 }
 
@@ -266,7 +289,9 @@ onMounted(loadMoments)
   border: 2px solid var(--va-c-primary);
   border-radius: 50%;
   background: var(--va-c-bg);
-  box-shadow: 0 0 0 3px rgba(var(--va-c-primary-rgb), 0.14);
+  box-shadow:
+    0 0 0 3px rgba(var(--va-c-primary-rgb), 0.16),
+    0 0 10px rgba(var(--va-c-primary-rgb), 0.45);
   content: '';
 }
 

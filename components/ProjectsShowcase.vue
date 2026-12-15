@@ -4,6 +4,17 @@ import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
 
+function onCardPointerMove(event: PointerEvent) {
+  if (event.pointerType !== 'mouse')
+    return
+  const el = event.currentTarget as HTMLElement | null
+  if (!el)
+    return
+  const rect = el.getBoundingClientRect()
+  el.style.setProperty('--mx', `${event.clientX - rect.left}px`)
+  el.style.setProperty('--my', `${event.clientY - rect.top}px`)
+}
+
 interface ProjectItem {
   key: string
   name: string
@@ -73,7 +84,9 @@ const projects = computed<ProjectItem[]>(() => [
         :key="item.key"
         class="project-card"
         :style="{ '--proj-accent': item.accent }"
+        @pointermove="onCardPointerMove"
       >
+        <div class="project-hairline" aria-hidden="true" />
         <div class="project-top">
           <span class="project-icon-box" aria-hidden="true">
             <span :class="item.icon" class="project-icon" />
@@ -137,17 +150,51 @@ const projects = computed<ProjectItem[]>(() => [
 }
 
 .project-card {
+  position: relative;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  padding: 1.3rem 1.4rem;
+  padding: 1.35rem 1.4rem 1.3rem;
   border-radius: 1.15rem;
   border: 1px solid var(--yun-surface-line, var(--va-c-divider));
   background:
     radial-gradient(280px circle at 0% 0%, color-mix(in srgb, var(--proj-accent) 14%, transparent), transparent 70%),
     var(--deco-surface-glass);
-  box-shadow: var(--yun-card-shadow);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
   transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease, box-shadow 220ms ease;
+}
+
+.project-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--proj-accent) 14%, transparent),
+    transparent 65%
+  );
+  transition: opacity 220ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover::after {
+    opacity: 1;
+  }
+}
+
+.project-hairline {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, var(--proj-accent), rgba(var(--va-c-primary-rgb), 0.35), transparent);
+  opacity: 0.85;
 }
 
 .project-card:hover {
@@ -170,6 +217,7 @@ const projects = computed<ProjectItem[]>(() => [
   width: 2.75rem;
   height: 2.75rem;
   border-radius: 13px;
+  border: 1px solid color-mix(in srgb, var(--proj-accent) 28%, transparent);
   background: color-mix(in srgb, var(--proj-accent) 15%, transparent);
   color: var(--proj-accent);
 }
