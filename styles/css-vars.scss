@@ -8,6 +8,12 @@
 
 :root {
   /* === Primary Palette (Daylight Star Chart · Stellar Indigo/Blue) === */
+  --va-c-bg: #F6F8FE;
+  --va-c-bg-light: #FFFFFF;
+  --va-c-bg-alt: #F1F5FD;
+  --va-c-bg-soft: #EEF3FC;
+  --va-c-bg-elevated: #FFFFFF;
+
   --va-c-primary: #2563EB;
   --va-c-primary-rgb: 37, 99, 235;
   --va-c-primary-light: #3B82F6;
@@ -24,24 +30,40 @@
   --star-indigo: #6366F1;
   --star-amber: #D97706;
   --star-amber-rgb: 217, 119, 6;
+  --deco-spectrum-gradient: linear-gradient(90deg, #3B82F6 0%, #66CCFF 32%, #A78BFA 68%, #FBBF24 100%);
 
-  /* === Surface & Card Overrides (Daylight Observatory) === */
-  --va-card-border-radius: 1rem;
-  --yun-surface-line: rgba(59, 130, 246, 0.16);
-  --yun-card-shadow: 0 4px 20px rgba(30, 64, 175, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
-  --yun-card-hover-shadow: 0 12px 30px rgba(37, 99, 235, 0.14), 0 2px 10px rgba(124, 58, 237, 0.08);
+  /* === Surface, Card & Rim-Light Overrides (Daylight Observatory) === */
+  --va-card-border-radius: 1.05rem;
+  --yun-surface-line: rgba(37, 99, 235, 0.14);
+  --yun-card-shadow: 0 4px 22px rgba(30, 64, 175, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --yun-card-hover-shadow: 0 14px 34px rgba(37, 99, 235, 0.13), 0 3px 12px rgba(124, 58, 237, 0.08);
   --yun-focus-color: #3B82F6;
+  --yun-feed-card-leading-width: 3px;
+  --yun-feed-card-leading-color: rgba(37, 99, 235, 0.28);
+  --yun-feed-card-leading-hover-color: #3B82F6;
+
+  /* === Frosted Navbar & Glass Tokens === */
+  --yun-nav-bg-color: rgba(246, 249, 255, 0.74);
+  --yun-nav-border-color: rgba(37, 99, 235, 0.13);
+  --yun-nav-blur: 18px;
+  --yun-nav-solid: #F6F8FE;
 
   /* === Yun Theme Overrides === */
   --yun-c-cloud: #E6F0FF;
-  --yun-home-hero-name-background: linear-gradient(120deg, #1D4ED8 18%, #0EA5E9 58%, #7C3AED 100%);
-  --yun-home-hero-image-background-image: linear-gradient(-45deg, #2563EB 35%, #66CCFF 68%, #A78BFA 100%);
-  --yun-say-border-color: rgba(59, 130, 246, 0.16);
+  --yun-home-hero-name-background: linear-gradient(120deg, #1D4ED8 18%, #0EA5E9 56%, #7C3AED 100%);
+  --yun-home-hero-image-background-image: linear-gradient(-45deg, #2563EB 30%, #66CCFF 65%, #A78BFA 100%);
+  --yun-say-border-color: rgba(37, 99, 235, 0.16);
+  --yun-prologue-divider-color: rgba(37, 99, 235, 0.24);
+  --yun-hr-color: rgba(37, 99, 235, 0.22);
+  --yun-hr-icon-color: rgba(37, 99, 235, 0.65);
+  --yun-hr-icon-width: 1.5rem;
+  --yun-hr-icon-height: 1.5rem;
+  --yun-hr-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cellipse cx='12' cy='12' rx='9.5' ry='3.6' transform='rotate(-26 12 12)' stroke='%23000' stroke-width='1.15' stroke-opacity='0.65'/%3E%3Cpath d='M12 4.5C12.5 9.8 14.2 11.5 19.5 12C14.2 12.5 12.5 14.2 12 19.5C11.5 14.2 9.8 12.5 4.5 12C9.8 11.5 11.5 9.8 12 4.5Z' fill='%23000'/%3E%3C/svg%3E");
 
   /* === Banner Overrides === */
   --banner-line-color: #38BDF8;
   --banner-char-color: #1D4ED8;
-  --banner-char-bg-color: rgba(248, 250, 252, 0.82);
+  --banner-char-bg-color: rgba(255, 255, 255, 0.85);
   --banner-char-hover-color: #7C3AED;
 
   /* === Typography === */
@@ -53,18 +75,22 @@
   --deco-glow-primary: 0 8px 26px rgba(37, 99, 235, 0.18);
   --deco-glow-nebula: 0 8px 26px rgba(124, 58, 237, 0.18);
   --deco-glow-amber: 0 6px 20px rgba(217, 119, 6, 0.18);
-  --deco-surface-glass: rgba(255, 255, 255, 0.82);
-  --deco-surface-glass-hover: rgba(255, 255, 255, 0.96);
+  --deco-surface-glass: rgba(255, 255, 255, 0.78);
+  --deco-surface-glass-hover: rgba(255, 255, 255, 0.94);
+  --deco-rim-light: rgba(255, 255, 255, 0.9);
 }
 
 /* ============================================
  * Dark Mode (Deep Space Observatory)
  * ============================================ */
 html.dark {
-  --va-c-bg: #0B1020;
-  --va-c-bg-light: #11182C;
-  --va-c-bg-alt: #0F1629;
-  --va-c-bg-soft: #162038;
+  --va-c-bg: #070B18;
+  --va-c-bg-light: #0E1528;
+  --va-c-bg-alt: #0B1122;
+  --va-c-bg-soft: #131C34;
+  --va-c-bg-dark: #0A1020;
+  --va-c-bg-elevated: #172340;
+  --yun-bg-elevated: var(--va-c-bg-elevated);
 
   /* B/A Main Sequence Blue · Tianyi Cyan accent */
   --va-c-primary: #66CCFF;
@@ -83,23 +109,43 @@ html.dark {
   --star-amber: #FBBF24;
   --star-amber-rgb: 251, 191, 36;
 
-  --yun-surface-line: rgba(102, 204, 255, 0.16);
-  --yun-card-shadow: 0 6px 24px rgba(2, 6, 23, 0.48);
-  --yun-card-hover-shadow: 0 12px 34px rgba(56, 189, 248, 0.16), 0 4px 16px rgba(167, 139, 250, 0.12);
+  --yun-surface-line: rgba(102, 204, 255, 0.15);
+  --yun-card-shadow: 0 8px 28px rgba(2, 6, 23, 0.56);
+  --yun-card-hover-shadow: 0 14px 36px rgba(56, 189, 248, 0.17), 0 4px 18px rgba(167, 139, 250, 0.12);
   --yun-focus-color: #66CCFF;
+  --yun-feed-card-leading-color: rgba(102, 204, 255, 0.34);
+  --yun-feed-card-leading-hover-color: #66CCFF;
 
-  --yun-c-cloud: #151E36;
-  --yun-home-hero-name-background: linear-gradient(120deg, #66CCFF 20%, #818CF8 62%, #C4B5FD 100%);
-  --yun-say-border-color: rgba(102, 204, 255, 0.16);
+  --yun-nav-bg-color: rgba(8, 13, 28, 0.72);
+  --yun-nav-border-color: rgba(102, 204, 255, 0.14);
+  --yun-nav-solid: #070B18;
+
+  --yun-c-cloud: #131C34;
+  --yun-home-hero-name-background: linear-gradient(120deg, #66CCFF 16%, #818CF8 58%, #FDE68A 100%);
+  --yun-say-border-color: rgba(102, 204, 255, 0.18);
+  --yun-prologue-divider-color: rgba(102, 204, 255, 0.25);
+  --yun-hr-color: rgba(102, 204, 255, 0.24);
+  --yun-hr-icon-color: rgba(102, 204, 255, 0.72);
 
   --banner-line-color: #66CCFF;
   --banner-char-color: #BAE6FD;
-  --banner-char-bg-color: rgba(11, 16, 32, 0.78);
+  --banner-char-bg-color: rgba(7, 11, 24, 0.8);
   --banner-char-hover-color: #FBBF24;
 
   --deco-glow-primary: 0 8px 28px rgba(102, 204, 255, 0.22);
   --deco-glow-nebula: 0 8px 28px rgba(167, 139, 250, 0.22);
   --deco-glow-amber: 0 6px 22px rgba(251, 191, 36, 0.22);
-  --deco-surface-glass: rgba(17, 24, 44, 0.76);
-  --deco-surface-glass-hover: rgba(22, 32, 58, 0.92);
+  --deco-surface-glass: rgba(14, 21, 40, 0.74);
+  --deco-surface-glass-hover: rgba(20, 30, 56, 0.9);
+  --deco-rim-light: rgba(186, 230, 253, 0.12);
+}
+
+.dark {
+  --banner-line-color: #66CCFF;
+  --banner-char-color: #BAE6FD;
+  --banner-char-bg-color: rgba(7, 11, 24, 0.8);
+  --banner-char-hover-color: #FBBF24;
+  --yun-prologue-divider-color: rgba(102, 204, 255, 0.25);
+  --yun-banner-divider-color: rgba(102, 204, 255, 0.16);
+  --yun-say-border-color: rgba(102, 204, 255, 0.18);
 }

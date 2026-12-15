@@ -4,37 +4,10 @@
  * ============================================ */
 
 /* ============================================
- * Subtle Deep Space Starfield & Daylight Star Chart Backdrop
+ * Base Backdrop Fallback (Canvas & SVG live in components/YunBg.vue)
  * ============================================ */
 body {
-  background-attachment: fixed;
-  background-image:
-    radial-gradient(640px circle at 12% 8%, rgba(56, 189, 248, 0.08), transparent 62%),
-    radial-gradient(560px circle at 88% 18%, rgba(124, 58, 237, 0.06), transparent 60%);
-}
-
-html.dark body {
-  background-color: #0B1020;
-  background-image:
-    radial-gradient(1.2px 1.2px at 14% 18%, rgba(255, 255, 255, 0.55), transparent),
-    radial-gradient(1px 1px at 32% 62%, rgba(186, 230, 253, 0.45), transparent),
-    radial-gradient(1.4px 1.4px at 54% 26%, rgba(251, 191, 36, 0.45), transparent),
-    radial-gradient(1px 1px at 78% 14%, rgba(255, 255, 255, 0.5), transparent),
-    radial-gradient(1.2px 1.2px at 86% 74%, rgba(167, 139, 250, 0.5), transparent),
-    radial-gradient(1px 1px at 22% 86%, rgba(102, 204, 255, 0.45), transparent),
-    radial-gradient(720px circle at 18% 10%, rgba(56, 189, 248, 0.1), transparent 62%),
-    radial-gradient(640px circle at 84% 22%, rgba(129, 140, 248, 0.1), transparent 60%),
-    radial-gradient(520px circle at 50% 95%, rgba(251, 191, 36, 0.04), transparent 58%);
-  background-size:
-    380px 380px,
-    460px 460px,
-    540px 540px,
-    420px 420px,
-    520px 520px,
-    480px 480px,
-    100% 100%,
-    100% 100%,
-    100% 100%;
+  background-color: var(--va-c-bg);
 }
 
 /* ============================================
@@ -64,13 +37,33 @@ html.dark body {
 }
 
 /* ============================================
- * Banner / Hero Section & Say
+ * Frosted Observatory Navbar
+ * ============================================ */
+.yun-nav-menu.play::before,
+.yun-nav-menu.is-glass::before {
+  -webkit-backdrop-filter: blur(var(--yun-nav-blur, 18px)) saturate(165%) !important;
+  backdrop-filter: blur(var(--yun-nav-blur, 18px)) saturate(165%) !important;
+  box-shadow: inset 0 -1px 0 var(--yun-nav-border-color);
+}
+
+.yun-nav-menu .menu-btn,
+.yun-nav-menu a.yun-nav-item {
+  border-radius: 999px;
+}
+
+.yun-nav-menu .router-link-active {
+  color: var(--va-c-primary) !important;
+  background-color: rgba(var(--va-c-primary-rgb), 0.1);
+}
+
+/* ============================================
+ * Banner / Hero Section
  * ============================================ */
 #yun-banner {
   background: linear-gradient(
     180deg,
-    rgba(56, 189, 248, 0.14) 0%,
-    rgba(129, 140, 248, 0.06) 52%,
+    rgba(56, 189, 248, 0.1) 0%,
+    rgba(129, 140, 248, 0.05) 48%,
     transparent 100%
   );
 }
@@ -78,51 +71,37 @@ html.dark body {
 html.dark #yun-banner {
   background: linear-gradient(
     180deg,
-    rgba(56, 189, 248, 0.1) 0%,
-    rgba(129, 140, 248, 0.08) 48%,
+    rgba(102, 204, 255, 0.07) 0%,
+    rgba(129, 140, 248, 0.06) 45%,
     transparent 100%
   );
 }
 
-.say {
-  max-width: 56rem;
-  margin: 0.25rem auto 0;
-  padding: 0.85rem 1.25rem !important;
-  border-bottom: 1px solid var(--yun-say-border-color) !important;
-  font-weight: 500 !important;
-  color: var(--va-c-text-2) !important;
-  letter-spacing: 0.02em;
-}
-
-.say .say-content {
-  font-size: 0.96rem;
-  color: var(--va-c-text);
-}
-
-.say .say-author,
-.say .say-from {
-  font-size: 0.82rem;
-  color: var(--va-c-text-2);
-  opacity: 0.85;
-}
-
 /* ============================================
- * Cards & Post Cards
+ * Cards, Post Cards & Glass Surfaces
  * ============================================ */
 .yun-card {
-  border-radius: var(--va-card-border-radius, 1rem) !important;
+  border-radius: var(--va-card-border-radius, 1.05rem) !important;
   border-color: var(--yun-surface-line);
-  box-shadow: var(--yun-card-shadow);
+  background-color: var(--deco-surface-glass) !important;
+  backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
   transition:
     transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 240ms ease,
-    border-color 240ms ease;
+    border-color 240ms ease,
+    background-color 240ms ease;
 }
 
 .post-card-wrapper.yun-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(var(--va-c-primary-rgb), 0.44);
-  box-shadow: var(--yun-card-hover-shadow);
+  border-color: rgba(var(--va-c-primary-rgb), 0.46);
+  background-color: var(--deco-surface-glass-hover) !important;
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-hover-shadow);
 }
 
 .yun-card .cover {
@@ -134,7 +113,7 @@ html.dark #yun-banner {
 }
 
 .post-title-link:hover {
-  opacity: 0.88;
+  opacity: 0.9;
   transform: translateY(-1px);
 }
 
@@ -160,11 +139,23 @@ html.dark #yun-banner {
 }
 
 /* ============================================
- * Categories, Tags & Archives Polish
+ * Outline / TOC Marker Glow
+ * ============================================ */
+.outline-marker {
+  background: linear-gradient(180deg, var(--va-c-primary), var(--star-nebula)) !important;
+  box-shadow: 0 0 10px rgba(var(--va-c-primary-rgb), 0.45);
+}
+
+/* ============================================
+ * Categories, Tags, Archives & Links Polish
  * ============================================ */
 .category-list .category-list-item a:hover,
 .post-collapse .post-item:hover .post-title {
   color: var(--va-c-primary);
+}
+
+.post-collapse {
+  border-left-color: rgba(var(--va-c-primary-rgb), 0.22);
 }
 
 .post-collapse .post-item {
@@ -173,24 +164,41 @@ html.dark #yun-banner {
 }
 
 .post-collapse .post-item:hover {
-  background-color: rgba(var(--va-c-primary-rgb), 0.07);
+  background-color: rgba(var(--va-c-primary-rgb), 0.08);
 }
 
 .post-tag {
   border-radius: 999px !important;
-  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
 
 .post-tag:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(var(--va-c-primary-rgb), 0.22);
+  box-shadow: 0 4px 14px rgba(var(--va-c-primary-rgb), 0.22);
+}
+
+.yun-link-item .yun-link-url {
+  border-radius: 1rem;
+  border: 1px solid var(--yun-surface-line);
+  background: var(--deco-surface-glass);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 var(--deco-rim-light),
+    var(--yun-card-shadow);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease, box-shadow 220ms ease;
+}
+
+.yun-link-item .yun-link-url:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--primary-color, var(--va-c-primary)) 55%, transparent);
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--primary-color, var(--va-c-primary)) 18%, transparent);
 }
 
 /* ============================================
  * Footer
  * ============================================ */
 .yun-footer {
-  border-top: 1px solid rgba(var(--va-c-primary-rgb), 0.14);
+  border-top: 1px solid rgba(var(--va-c-primary-rgb), 0.16);
 }
 
 /* ============================================
@@ -209,14 +217,46 @@ html.dark #yun-banner {
  * Markdown Content Typography & Elements
  * ============================================ */
 .markdown-body {
-  line-height: 1.82;
+  line-height: 1.84;
+}
+
+.markdown-body h2 {
+  position: relative;
+  padding-inline-start: 0.78rem;
+  padding-block-end: 0.42rem;
+  border-bottom: 1px solid var(--yun-surface-line);
+}
+
+.markdown-body h2::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0.18em;
+  width: 3.5px;
+  height: 0.92em;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--va-c-primary), var(--star-nebula));
+}
+
+.markdown-body h3 {
+  position: relative;
+  padding-inline-start: 0.85rem;
+}
+
+.markdown-body h3::before {
+  content: '✦';
+  position: absolute;
+  inset-inline-start: 0;
+  font-size: 0.7em;
+  color: var(--va-c-primary);
+  opacity: 0.85;
 }
 
 .markdown-body blockquote {
   border-left: 3px solid var(--va-c-primary) !important;
-  background: rgba(var(--va-c-primary-rgb), 0.06);
-  border-radius: 0 10px 10px 0;
-  padding: 0.75rem 1.1rem;
+  background: linear-gradient(90deg, rgba(var(--va-c-primary-rgb), 0.08), rgba(var(--va-c-primary-rgb), 0.02));
+  border-radius: 0 12px 12px 0;
+  padding: 0.8rem 1.15rem;
 }
 
 .markdown-body hr {
@@ -224,30 +264,67 @@ html.dark #yun-banner {
 }
 
 .markdown-body table {
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
+  border: 1px solid var(--yun-surface-line);
+}
+
+.markdown-body th {
+  background-color: rgba(var(--va-c-primary-rgb), 0.07);
 }
 
 .markdown-body img {
-  border-radius: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--yun-surface-line);
+  box-shadow: var(--yun-card-shadow);
+}
+
+.markdown-body .custom-block {
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.markdown-body .custom-block.tip {
+  border-color: rgba(var(--va-c-primary-rgb), 0.42);
+  background-color: rgba(var(--va-c-primary-rgb), 0.07);
+}
+
+.markdown-body .custom-block.info {
+  border-color: rgba(129, 140, 248, 0.42);
+  background-color: rgba(129, 140, 248, 0.07);
+}
+
+.markdown-body .custom-block.warning {
+  border-color: rgba(var(--star-amber-rgb), 0.45);
+  background-color: rgba(var(--star-amber-rgb), 0.08);
 }
 
 div[class*="language-"],
 pre[class*="language-"] {
-  border-radius: 12px !important;
+  border-radius: 13px !important;
+  box-shadow: 0 6px 22px rgba(2, 6, 23, 0.14);
+}
+
+html.dark div[class*="language-"],
+html.dark pre[class*="language-"] {
+  box-shadow:
+    inset 0 1px 0 rgba(186, 230, 253, 0.08),
+    0 10px 28px rgba(2, 6, 23, 0.48);
 }
 
 :not(pre) > code {
   background: rgba(var(--va-c-primary-rgb), 0.1);
   color: var(--va-c-primary-dark);
-  border-radius: 5px;
-  padding: 0.15em 0.42em;
+  border: 1px solid rgba(var(--va-c-primary-rgb), 0.14);
+  border-radius: 6px;
+  padding: 0.12em 0.42em;
   font-size: 0.88em;
 }
 
 html.dark :not(pre) > code {
   background: rgba(var(--va-c-primary-rgb), 0.14);
   color: var(--va-c-primary-light);
+  border-color: rgba(var(--va-c-primary-rgb), 0.22);
 }
 
 /* ============================================
@@ -272,7 +349,8 @@ a {
   .post-card-wrapper.yun-card:hover,
   .post-title-link,
   .post-tag,
-  .post-collapse .post-item {
+  .post-collapse .post-item,
+  .yun-link-item .yun-link-url {
     transition: none !important;
     transform: none !important;
   }

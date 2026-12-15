@@ -35,6 +35,9 @@ const safelist = [
   'i-ri-github-line',
   'i-ri-terminal-box-line',
   'i-ri-star-s-line',
+  'i-ri-shuffle-line',
+  'i-ri-refresh-line',
+  'i-ri-focus-3-line',
 ]
 
 /**
@@ -56,8 +59,19 @@ export default defineValaxyConfig<UserThemeConfig>({
       glass: 'always',
     },
 
+    bg_image: {
+      enable: true,
+    },
+
+    fireworks: {
+      enable: true,
+      colors: ['#66CCFF', '#38BDF8', '#818CF8', '#A78BFA', '#FBBF24'],
+    },
+
     banner: {
       enable: true,
+      navStyle: 'glass',
+      prologue: 'grouped',
       title: {
         'zh-CN': '星序流形',
         'en': ['Stellar', 'Manifold'],
