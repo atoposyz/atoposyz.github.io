@@ -4,12 +4,11 @@ You can override valaxy/theme layouts here.
 
 ## 文章 AI 生成披露
 
-在文章的 frontmatter 中选择 `post-ai` 版式，再开启 `aiDisclosure.enabled`。披露会显示在正文末尾，与 CC 声明共用一个区域。关闭版权声明时，AI 披露会单独显示。
+AI 生成披露已集成至全局 `components/YunMainContentAfter.vue`，在任意文章的 frontmatter 中开启 `aiDisclosure.enabled: true` 即可自动显示，无需再额外指定 `layout: post-ai`（原有 `layout: post-ai` 仍保留用于向后兼容）。披露会显示在正文末尾，与 CC 声明共用一个区域；关闭版权声明时，AI 披露会单独显示。
 
 ```yaml
 ---
 title: 示例文章
-layout: post-ai
 aiDisclosure:
   enabled: true
   details: |
