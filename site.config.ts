@@ -7,7 +7,7 @@ export default defineSiteConfig({
   title: '星序流形',
   subtitle: '$locale:site.subtitle',
   author: {
-    name: '拓扑星序',
+    name: 'Atoposyz',
     avatar: '/atoposyz.jpg',
     status: {
       emoji: '✦',
@@ -15,7 +15,7 @@ export default defineSiteConfig({
     },
     intro: '$locale:site.author_intro',
   },
-  description: '拓扑星序（Atoposyz）的个人博客「星序流形」，记录计算机体系结构、分布式系统、运维笔记、算法记忆与二次元生活随笔。',
+  description: 'Atoposyz的个人博客「星序流形」。',
   social: [
     {
       name: 'RSS',

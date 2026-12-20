@@ -27,7 +27,7 @@ const { locale } = useI18n()
 
 <YunLinks :links="frontmatter.links" :random="frontmatter.random" />
 
-<div v-if="locale === 'en'" class="tip custom-block">
+<!-- <div v-if="locale === 'en'" class="tip custom-block">
   <p class="custom-block-title">Link Exchange</p>
   <p>Feel free to reach out on GitHub or open a PR to update <code>public/links.json</code>:</p>
   <ul>
@@ -46,4 +46,4 @@ const { locale } = useI18n()
     <li><strong>头像</strong>：<code>https://atoposyz.github.io/atoposyz.jpg</code></li>
     <li><strong>简介</strong>：在流形的局部安放日常，于星序的深处遇见奇迹</li>
   </ul>
-</div>
+</div> -->

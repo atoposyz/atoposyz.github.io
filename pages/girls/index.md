@@ -18,12 +18,12 @@ import { useI18n } from 'vue-i18n'
 const { locale } = useI18n()
 </script>
 
-<blockquote v-if="locale === 'en'">
+<!-- <blockquote v-if="locale === 'en'">
   <p>A constellation of characters who brought warmth, light, and resonance across stories and music.</p>
 </blockquote>
 <blockquote v-else>
   <p>记录那些在星海与日常中闪闪发光、带来温暖与共鸣的角色们。</p>
-</blockquote>
+</blockquote> -->
 
 <ValaxyGirls
   :girls="frontmatter.girls"
@@ -33,7 +33,7 @@ const { locale } = useI18n()
   switchable
 />
 
-<div v-if="locale === 'en'" class="tip custom-block">
+<!-- <div v-if="locale === 'en'" class="tip custom-block">
   <p class="custom-block-title">How to Maintain This List</p>
   <p>Edit <code>public/girls.json</code> to add or update entries. Only <code>name</code> is required:</p>
   <ul>
@@ -54,4 +54,4 @@ const { locale } = useI18n()
     <li><code>reason</code>：喜欢她的理由或短评（选填）</li>
     <li><code>url</code>：角色资料链接（选填；留空时默认跳转萌娘百科）</li>
   </ul>
-</div>
+</div> -->
