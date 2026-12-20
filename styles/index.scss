@@ -195,6 +195,41 @@ html.dark #yun-banner {
 }
 
 /* ============================================
+ * Girls Gallery (valaxy-addon-girls via YunGirls)
+ * ============================================ */
+.markdown-body .valaxy-girls.not-prose {
+  --valaxy-girls-sky: var(--va-c-primary);
+  --valaxy-girls-sky-deep: var(--va-c-primary-dark);
+  --valaxy-girls-blush: #F472B6;
+  --valaxy-girls-paper: var(--deco-surface-glass);
+  --valaxy-girls-soft: rgba(var(--va-c-primary-rgb), 0.08);
+  --valaxy-girls-line: var(--yun-surface-line);
+  --valaxy-girls-ink: var(--va-c-text);
+  --valaxy-girls-muted: var(--va-c-text-2);
+}
+
+html.dark .markdown-body .valaxy-girls.not-prose {
+  --valaxy-girls-sky: var(--star-cyan);
+  --valaxy-girls-sky-deep: var(--va-c-primary-lighter);
+  --valaxy-girls-blush: #F472B6;
+  --valaxy-girls-paper: var(--deco-surface-glass);
+  --valaxy-girls-soft: rgba(var(--va-c-primary-rgb), 0.12);
+  --valaxy-girls-line: var(--yun-surface-line);
+  --valaxy-girls-ink: var(--va-c-text);
+  --valaxy-girls-muted: var(--va-c-text-2);
+}
+
+.markdown-body .valaxy-girls .valaxy-girl-card {
+  backdrop-filter: blur(12px);
+}
+
+.markdown-body .valaxy-girls img {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* ============================================
  * Footer
  * ============================================ */
 .yun-footer {

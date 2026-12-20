@@ -1,6 +1,7 @@
 import { defineValaxyConfig } from 'valaxy'
 import type { UserThemeConfig } from 'valaxy-theme-yun'
 import { addonComponents } from 'valaxy-addon-components'
+import { addonGirls } from 'valaxy-addon-girls'
 import { addonMermaid } from 'valaxy-addon-mermaid'
 // import { addonMeting } from 'valaxy-addon-meting'
 
@@ -38,6 +39,9 @@ const safelist = [
   'i-ri-shuffle-line',
   'i-ri-refresh-line',
   'i-ri-focus-3-line',
+  'i-ri-women-line',
+  'i-ri-bubble-chart-line',
+  'i-ri-heart-3-line',
 ]
 
 /**
@@ -151,6 +155,12 @@ export default defineValaxyConfig<UserThemeConfig>({
         color: '#60A5FA',
       },
       {
+        name: '$locale:sidebar.girls',
+        url: '/girls/',
+        icon: 'i-ri-women-line',
+        color: '#F472B6',
+      },
+      {
         name: '$locale:sidebar.projects',
         url: '/projects/',
         icon: 'i-ri-planet-line',
@@ -194,6 +204,7 @@ export default defineValaxyConfig<UserThemeConfig>({
   },
   addons: [
     addonComponents(),
+    addonGirls(),
     addonMermaid(),
     // addonMeting({
     //   global: true,
